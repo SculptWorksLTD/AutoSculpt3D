@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.219",
-  "notes": "Metalwork accessories chosen by hand from a list (with suggestions), with holes marked on the tubes; new profiles: angles, channels and IPE/HEA beams; telescopic and folding grilles, stairs with a central beam, canopies with gutters, gratings and covers; press brake; product video, client reviews, a better PDF quote, list of jobs; workshop network: orders from the portal, laser cutting and bending between workshops, automatic answers, offcuts of the network, photos of the client's place and a picture of how it will look; manual with pictures; light graphics for slow PCs.",
+  "latest": "1.3.220",
+  "notes": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
   "notes_i18n": {
-    "it": "Accessori della carpenteria scelti a mano da una tendina (con i consigliati) e fori indicati sui tubolari; nuovi profili: angolari, profili a U e travi IPE/HEA; inferriate estraibili e a fisarmonica, scale con trave centrale, pensiline con grondaia, grigliati e chiusini; piegatrice; video del prodotto, recensioni dei clienti, preventivo PDF curato, elenco delle commesse; rete delle officine: ordini dal portale, taglio laser e piegatura tra officine, risposte automatiche, sfridi della rete, foto del posto del cliente e immagine di come starà; manuale con immagini; grafica leggera per i PC lenti.",
-    "en": "Metalwork accessories chosen by hand from a list (with suggestions), with holes marked on the tubes; new profiles: angles, channels and IPE/HEA beams; telescopic and folding grilles, stairs with a central beam, canopies with gutters, gratings and covers; press brake; product video, client reviews, a better PDF quote, list of jobs; workshop network: orders from the portal, laser cutting and bending between workshops, automatic answers, offcuts of the network, photos of the client's place and a picture of how it will look; manual with pictures; light graphics for slow PCs.",
-    "de": "Zubehör der Metallarbeiten von Hand aus einer Liste gewählt (mit Vorschlägen), Bohrungen auf den Rohren angegeben; neue Profile: Winkel, U-Profile und IPE/HEA-Träger; ausziehbare und Scherengitter, Treppen mit Mittelträger, Vordächer mit Rinne, Gitterroste und Abdeckungen; Abkantpresse; Produktvideo, Kundenbewertungen, schöneres PDF-Angebot, Auftragsliste; Netz der Betriebe: Aufträge vom Portal, Laserschneiden und Biegen zwischen Betrieben, automatische Antworten, Reststücke des Netzes, Fotos vom Ort des Kunden und ein Bild, wie es aussehen wird; Handbuch mit Bildern; leichte Grafik für langsame PCs.",
-    "fr": "Accessoires de métallerie choisis à la main dans une liste (avec suggestions), perçages indiqués sur les tubes ; nouveaux profilés : cornières, U et poutres IPE/HEA ; grilles extensibles et en accordéon, escaliers à limon central, auvents avec gouttière, caillebotis et regards ; presse plieuse ; vidéo du produit, avis des clients, devis PDF soigné, liste des chantiers ; réseau d'ateliers : commandes du portail, découpe laser et pliage entre ateliers, réponses automatiques, chutes du réseau, photos du lieu du client et image du résultat ; manuel illustré ; graphisme léger pour les PC lents.",
-    "es": "Accesorios de cerrajería elegidos a mano de una lista (con sugerencias) y taladros indicados en los tubos; perfiles nuevos: angulares, perfiles en U y vigas IPE/HEA; rejas extensibles y de acordeón, escaleras con viga central, marquesinas con canalón, rejillas y tapas; plegadora; vídeo del producto, reseñas de clientes, presupuesto PDF cuidado, lista de trabajos; red de talleres: pedidos del portal, corte láser y plegado entre talleres, respuestas automáticas, retales de la red, fotos del lugar del cliente e imagen de cómo quedará; manual con imágenes; gráficos ligeros para PC lentos.",
-    "pt": "Acessórios de serralheria escolhidos à mão numa lista (com sugestões) e furos indicados nos tubos; novos perfis: cantoneiras, perfis U e vigas IPE/HEA; grades extensíveis e sanfonadas, escadas com viga central, coberturas com calha, grelhas e tampas; prensa dobradeira; vídeo do produto, avaliações dos clientes, orçamento PDF caprichado, lista de trabalhos; rede de oficinas: pedidos do portal, corte a laser e dobra entre oficinas, respostas automáticas, sobras da rede, fotos do local do cliente e imagem de como ficará; manual com imagens; gráficos leves para PCs lentos.",
-    "ja": "製缶の付属品を一覧から手で選択（おすすめ付き）、パイプに穴位置を表示。新しい形鋼：アングル、溝形鋼、IPE/HEA 梁。伸縮・アコーディオン式の面格子、中央桁の階段、雨どい付きひさし、グレーチングと蓋。プレスブレーキ。製品動画、お客様のレビュー、見やすい PDF 見積り、案件一覧。工場ネットワーク：ポータルからの注文、工場間のレーザー切断と曲げ、自動回答、ネットワークの端材、お客様の現場写真と完成イメージ。画像付きマニュアル。遅い PC 向けの軽いグラフィック。"
+    "it": "Nuovo strumento «Pesi e tagli veloci» (menu Strumenti): scrivi i pezzi da tagliare e il programma ti dice quante barre comprare, come tagliarle, i chili e il costo, con la scheda di taglio in PDF.",
+    "en": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
+    "de": "Neues Werkzeug «Gewichte und Zuschnitte schnell» (Menü Werkzeuge): Teile eingeben, und das Programm sagt, wie viele Stangen zu kaufen sind, wie sie zu schneiden sind, Gewicht und Kosten, mit Schneideplan als PDF.",
+    "fr": "Nouvel outil «Poids et coupes rapides» (menu Outils) : saisissez les pièces à couper et le programme indique combien de barres acheter, comment les couper, les kilos et le coût, avec une feuille de coupe en PDF.",
+    "es": "Nueva herramienta «Pesos y cortes rápidos» (menú Herramientas): escribe las piezas a cortar y el programa te dice cuántas barras comprar, cómo cortarlas, los kilos y el coste, con la hoja de corte en PDF.",
+    "pt": "Nova ferramenta «Pesos e cortes rápidos» (menu Ferramentas): escreva as peças a cortar e o programa diz quantas barras comprar, como cortá-las, os quilos e o custo, com a folha de corte em PDF.",
+    "ja": "新しいツール「重量と切断のクイック計算」（ツールメニュー）：切断する部品を入力すると、購入する定尺材の本数、切断方法、重量、費用を表示し、切断表をPDFで出力します。"
   },
   "history": [
+    {
+      "date": "2026-12-03T15:46:39Z",
+      "version": "1.3.220",
+      "notes": {
+        "it": "Nuovo strumento «Pesi e tagli veloci» (menu Strumenti): scrivi i pezzi da tagliare e il programma ti dice quante barre comprare, come tagliarle, i chili e il costo, con la scheda di taglio in PDF.",
+        "en": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
+        "de": "Neues Werkzeug «Gewichte und Zuschnitte schnell» (Menü Werkzeuge): Teile eingeben, und das Programm sagt, wie viele Stangen zu kaufen sind, wie sie zu schneiden sind, Gewicht und Kosten, mit Schneideplan als PDF.",
+        "fr": "Nouvel outil «Poids et coupes rapides» (menu Outils) : saisissez les pièces à couper et le programme indique combien de barres acheter, comment les couper, les kilos et le coût, avec une feuille de coupe en PDF.",
+        "es": "Nueva herramienta «Pesos y cortes rápidos» (menú Herramientas): escribe las piezas a cortar y el programa te dice cuántas barras comprar, cómo cortarlas, los kilos y el coste, con la hoja de corte en PDF.",
+        "pt": "Nova ferramenta «Pesos e cortes rápidos» (menu Ferramentas): escreva as peças a cortar e o programa diz quantas barras comprar, como cortá-las, os quilos e o custo, com a folha de corte em PDF.",
+        "ja": "新しいツール「重量と切断のクイック計算」（ツールメニュー）：切断する部品を入力すると、購入する定尺材の本数、切断方法、重量、費用を表示し、切断表をPDFで出力します。"
+      }
+    },
     {
       "date": "2026-11-28T15:35:29Z",
       "version": "1.3.219",
@@ -518,28 +531,15 @@
         "pt": "Edição do 3D: Alt + clique numa face acrescenta ali um canto; depois arraste-o para dar forma à face (focinhos, orelhas, patas).",
         "ja": "3D編集：面をAlt＋クリックするとそこに角が加わります。ドラッグして面の形を整えられます（鼻先、耳、足など）。"
       }
-    },
-    {
-      "date": "2026-11-24T00:37:25Z",
-      "version": "1.3.176",
-      "notes": {
-        "en": "Edit the 3D by hand: drop a corner on a corner next to it to join them (a face less), useful to remove small facets. Undo works as usual.",
-        "it": "Modifica il 3D a mano: lascia uno spigolo su uno spigolo vicino per unirli (una faccia in meno), utile per togliere faccette piccole. Annulla funziona come sempre.",
-        "de": "3D von Hand bearbeiten: eine Ecke auf eine benachbarte fallen lassen, um sie zu vereinen (eine Fläche weniger), gut gegen kleine Facetten. Rückgängig funktioniert wie immer.",
-        "fr": "Modifier la 3D à la main : lâchez un coin sur un coin voisin pour les réunir (une face de moins), utile pour retirer les petites facettes. Annuler fonctionne comme d'habitude.",
-        "es": "Editar el 3D a mano: suelta una esquina sobre una vecina para unirlas (una cara menos), útil para quitar facetas pequeñas. Deshacer funciona como siempre.",
-        "pt": "Editar o 3D à mão: solte um canto sobre um canto vizinho para uni-los (uma face a menos), útil para tirar facetas pequenas. Desfazer funciona como sempre.",
-        "ja": "3Dを手で編集：角を隣の角の上で離すと結合されます（面が1つ減ります）。小さな面の除去に便利です。元に戻すもいつも通り使えます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.219",
+    "version": "1.3.220",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "0def8e8214e33d7449a8480654fb54a37567c7bb2d57d26c1d9ae1a93ef3c983"
+        "sha256": "39005b46732776eda1fba784c1b9b7d531630c594d7dcbdbbee66755ae7babd5"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "00e95d96f3cbd4818b3ede0e44d079f32401bf53647fc11e4358e47bd24d5293"
+        "sha256": "99cd432dc4d713bf7fc0167bd4d5a2d87a67592e635d027b02b1c1a8cd953ffd"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "4a8aeff64ddae78b71fa3de80b973e857e089521703c5bbe9c8d54554bf8f2b3"
+          "sha256": "d00cea3fab4c6823237d300dfe1c94ca8d1a86cc7ffd2daa566698d5dc03a7ac"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "e06a9bb2d44ec9513555b74cdfd586a47e3f10bff824411bdf7ece9abe18018d"
+          "sha256": "c923baa8f7f9deb06f51c9cd5ce29aa6da224ca8ad1b363a50b7859cd08d3d2c"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "0e206ea258d6ab95ef2169aad6ad95f9efbca507f1d1f7795977bc2a6eeeeac9"
+          "sha256": "b9806591761ac6a99057b40be745de3a5602197ae983f6ea30227a66fe2249d2"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "5e3c1fd15bc1658495b178a9b35a9b987289b952dcc6363ebc93af2ce42bc487"
+          "sha256": "33a5daa08db0c378f59b31d2da526cc56ba861d36b76c414e4cbb5a51c286762"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "328b738c386325fb10bc880c9907a35a8ae6d1afb1e4d5bbd0d137bebc0c2a15"
+          "sha256": "b550b7c4d09c45a0c06444950ab4db7dfabfcf6ad1069ca27462089668397787"
         }
       ]
     }

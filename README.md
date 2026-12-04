@@ -9,7 +9,8 @@
 
 | | |
 |---|---|
-| **Mac** (chip Apple e Intel) | [**Scarica AutoSculpt 3D per Mac**](https://github.com/SculptWorksLTD/AutoSculpt3D/raw/main/download/AutoSculpt3D.pkg) |
+| **Mac con chip Apple** (M1, M2…, macOS 12 o più recente) | [**Scarica AutoSculpt 3D per Mac**](https://github.com/SculptWorksLTD/AutoSculpt3D/raw/main/download/AutoSculpt3D.pkg) |
+| **Mac con processore Intel** (macOS 10.15 Catalina o più recente) | [**Scarica AutoSculpt 3D per Mac Intel**](https://github.com/SculptWorksLTD/AutoSculpt3D/raw/main/download/AutoSculpt3D-Intel.pkg) |
 | **Windows 10/11** | [**Scarica AutoSculpt 3D per Windows**](https://github.com/SculptWorksLTD/AutoSculpt3D/raw/main/download/AutoSculpt3D-Setup.exe) |
 
 Dopo l'installazione il programma si aggiorna da solo all'ultima versione: al primo avvio lascialo collegato a internet e riavvialo quando lo chiede.

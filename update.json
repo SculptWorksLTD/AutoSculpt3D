@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.220",
-  "notes": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
+  "latest": "1.3.221",
+  "notes": "AutoSculpt 3D now also runs on Macs with an Intel processor, from macOS 10.15 Catalina on: there is a dedicated installer on the download page.",
   "notes_i18n": {
-    "it": "Nuovo strumento «Pesi e tagli veloci» (menu Strumenti): scrivi i pezzi da tagliare e il programma ti dice quante barre comprare, come tagliarle, i chili e il costo, con la scheda di taglio in PDF.",
-    "en": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
-    "de": "Neues Werkzeug «Gewichte und Zuschnitte schnell» (Menü Werkzeuge): Teile eingeben, und das Programm sagt, wie viele Stangen zu kaufen sind, wie sie zu schneiden sind, Gewicht und Kosten, mit Schneideplan als PDF.",
-    "fr": "Nouvel outil «Poids et coupes rapides» (menu Outils) : saisissez les pièces à couper et le programme indique combien de barres acheter, comment les couper, les kilos et le coût, avec une feuille de coupe en PDF.",
-    "es": "Nueva herramienta «Pesos y cortes rápidos» (menú Herramientas): escribe las piezas a cortar y el programa te dice cuántas barras comprar, cómo cortarlas, los kilos y el coste, con la hoja de corte en PDF.",
-    "pt": "Nova ferramenta «Pesos e cortes rápidos» (menu Ferramentas): escreva as peças a cortar e o programa diz quantas barras comprar, como cortá-las, os quilos e o custo, com a folha de corte em PDF.",
-    "ja": "新しいツール「重量と切断のクイック計算」（ツールメニュー）：切断する部品を入力すると、購入する定尺材の本数、切断方法、重量、費用を表示し、切断表をPDFで出力します。"
+    "it": "AutoSculpt 3D funziona anche sui Mac con processore Intel, da macOS 10.15 Catalina in poi: c'è un installer apposta nella pagina dei download.",
+    "en": "AutoSculpt 3D now also runs on Macs with an Intel processor, from macOS 10.15 Catalina on: there is a dedicated installer on the download page.",
+    "de": "AutoSculpt 3D läuft jetzt auch auf Macs mit Intel-Prozessor ab macOS 10.15 Catalina: auf der Download-Seite gibt es ein eigenes Installationsprogramm.",
+    "fr": "AutoSculpt 3D fonctionne aussi sur les Mac à processeur Intel, à partir de macOS 10.15 Catalina : un installeur dédié est sur la page de téléchargement.",
+    "es": "AutoSculpt 3D ahora también funciona en Mac con procesador Intel, desde macOS 10.15 Catalina: hay un instalador propio en la página de descargas.",
+    "pt": "O AutoSculpt 3D agora também funciona em Macs com processador Intel, a partir do macOS 10.15 Catalina: há um instalador próprio na página de downloads.",
+    "ja": "AutoSculpt 3D は Intel プロセッサ搭載の Mac（macOS 10.15 Catalina 以降）でも動作するようになりました。ダウンロードページに専用のインストーラーがあります。"
   },
   "history": [
+    {
+      "date": "2026-12-04T12:29:43Z",
+      "version": "1.3.221",
+      "notes": {
+        "it": "AutoSculpt 3D funziona anche sui Mac con processore Intel, da macOS 10.15 Catalina in poi: c'è un installer apposta nella pagina dei download.",
+        "en": "AutoSculpt 3D now also runs on Macs with an Intel processor, from macOS 10.15 Catalina on: there is a dedicated installer on the download page.",
+        "de": "AutoSculpt 3D läuft jetzt auch auf Macs mit Intel-Prozessor ab macOS 10.15 Catalina: auf der Download-Seite gibt es ein eigenes Installationsprogramm.",
+        "fr": "AutoSculpt 3D fonctionne aussi sur les Mac à processeur Intel, à partir de macOS 10.15 Catalina : un installeur dédié est sur la page de téléchargement.",
+        "es": "AutoSculpt 3D ahora también funciona en Mac con procesador Intel, desde macOS 10.15 Catalina: hay un instalador propio en la página de descargas.",
+        "pt": "O AutoSculpt 3D agora também funciona em Macs com processador Intel, a partir do macOS 10.15 Catalina: há um instalador próprio na página de downloads.",
+        "ja": "AutoSculpt 3D は Intel プロセッサ搭載の Mac（macOS 10.15 Catalina 以降）でも動作するようになりました。ダウンロードページに専用のインストーラーがあります。"
+      }
+    },
     {
       "date": "2026-12-03T15:46:39Z",
       "version": "1.3.220",
@@ -518,38 +531,25 @@
         "pt": "Edição do 3D: Ctrl + clique num canto (⌘ + clique no Mac), ou Delete com o ponteiro sobre ele, o remove; as faces em volta se unem mudando a forma o mínimo possível. Shift + Alt + clique perto de um lado gira a diagonal entre as suas duas faces: a dobra cai para o outro lado. Uma face inteira se arrasta pelo centro (com Shift reta para dentro ou para fora). Um arquivo ou link solto sobre o painel não pode mais tirar a janela do programa.",
         "ja": "3D編集：角をCtrl＋クリック（Macでは⌘＋クリック）、またはポインターを置いてDeleteキーで角を削除できます。周りの面は形の変化が最も小さくなるようにまとめられます。 辺の近くをShift＋Alt＋クリックすると2つの面の間の対角線が入れ替わり、折り目が逆向きになります。 面の中央からドラッグすると面全体を動かせます（Shiftで面に対してまっすぐ内外へ）。 パネルにファイルやリンクを落としても、ウィンドウがプログラムから離れることはなくなりました。"
       }
-    },
-    {
-      "date": "2026-11-24T01:05:25Z",
-      "version": "1.3.177",
-      "notes": {
-        "en": "3D editing: Alt + click on a face adds a corner there, then drag it to shape the face (muzzles, ears, feet).",
-        "it": "Modifica del 3D: Alt + clic su una faccia aggiunge lì uno spigolo, poi trascinalo per dare forma alla faccia (musi, orecchie, zampe).",
-        "de": "3D-Bearbeitung: Alt + Klick auf eine Fläche fügt dort eine Ecke hinzu; dann ziehen, um die Fläche zu formen (Schnauzen, Ohren, Füße).",
-        "fr": "Modification de la 3D : Alt + clic sur une face y ajoute un coin, puis faites-le glisser pour former la face (museaux, oreilles, pattes).",
-        "es": "Edición del 3D: Alt + clic en una cara añade ahí una esquina; luego arrástrala para dar forma a la cara (hocicos, orejas, patas).",
-        "pt": "Edição do 3D: Alt + clique numa face acrescenta ali um canto; depois arraste-o para dar forma à face (focinhos, orelhas, patas).",
-        "ja": "3D編集：面をAlt＋クリックするとそこに角が加わります。ドラッグして面の形を整えられます（鼻先、耳、足など）。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.220",
+    "version": "1.3.221",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "39005b46732776eda1fba784c1b9b7d531630c594d7dcbdbbee66755ae7babd5"
+        "sha256": "1f6b7ddc29c4913b0e234659c177095bcedf028ede4fc8c2f3585c48ccfbeb8d"
       }
     ]
   },
   "app": {
-    "version": "1.3.43",
+    "version": "1.3.44",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "99cd432dc4d713bf7fc0167bd4d5a2d87a67592e635d027b02b1c1a8cd953ffd"
+        "sha256": "f85aa478c6c8cfde68e689d243367ca476eedb7c84347e425e1202be306de6a6"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "d00cea3fab4c6823237d300dfe1c94ca8d1a86cc7ffd2daa566698d5dc03a7ac"
+          "sha256": "6ecd6b5f20fca1f76ca0c3c77fb4287bc2b0fc674fbccd8f8d44444da9eb1fa4"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "c923baa8f7f9deb06f51c9cd5ce29aa6da224ca8ad1b363a50b7859cd08d3d2c"
+          "sha256": "e56be816d296934ffec352d9df8e036ad8e0677b5fb6aa01062bf0d0026a7fdb"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "b9806591761ac6a99057b40be745de3a5602197ae983f6ea30227a66fe2249d2"
+          "sha256": "75ae005a20fc0921c46caa8fb320765032e9d8dafef23c7425873e4026f09b0a"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "33a5daa08db0c378f59b31d2da526cc56ba861d36b76c414e4cbb5a51c286762"
+          "sha256": "cd2a569ba5070f6a9f5306f4c97b45bafd23e543c94637643649aa179ffd8f93"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "b550b7c4d09c45a0c06444950ab4db7dfabfcf6ad1069ca27462089668397787"
+          "sha256": "c0da6d10ae9e0959db6bacfc8e57d4dfffd504e727eed85d15928c281286f2fe"
         }
       ]
     }

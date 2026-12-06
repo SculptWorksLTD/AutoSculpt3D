@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.221",
-  "notes": "AutoSculpt 3D now also runs on Macs with an Intel processor, from macOS 10.15 Catalina on: there is a dedicated installer on the download page.",
+  "latest": "1.3.222",
+  "notes": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
   "notes_i18n": {
-    "it": "AutoSculpt 3D funziona anche sui Mac con processore Intel, da macOS 10.15 Catalina in poi: c'è un installer apposta nella pagina dei download.",
-    "en": "AutoSculpt 3D now also runs on Macs with an Intel processor, from macOS 10.15 Catalina on: there is a dedicated installer on the download page.",
-    "de": "AutoSculpt 3D läuft jetzt auch auf Macs mit Intel-Prozessor ab macOS 10.15 Catalina: auf der Download-Seite gibt es ein eigenes Installationsprogramm.",
-    "fr": "AutoSculpt 3D fonctionne aussi sur les Mac à processeur Intel, à partir de macOS 10.15 Catalina : un installeur dédié est sur la page de téléchargement.",
-    "es": "AutoSculpt 3D ahora también funciona en Mac con procesador Intel, desde macOS 10.15 Catalina: hay un instalador propio en la página de descargas.",
-    "pt": "O AutoSculpt 3D agora também funciona em Macs com processador Intel, a partir do macOS 10.15 Catalina: há um instalador próprio na página de downloads.",
-    "ja": "AutoSculpt 3D は Intel プロセッサ搭載の Mac（macOS 10.15 Catalina 以降）でも動作するようになりました。ダウンロードページに専用のインストーラーがあります。"
+    "it": "Più sculture sulla stessa lamiera: la lamiera di serie ora è 1500 × 3000; «Riempi le lamiere che paghi» dice quante copie stanno sulle lamiere che paghi e le imposta con un clic; nella coda di taglio ogni lavoro ha le sue copie e un conto di quanto si risparmia e quanto paga ciascuno.",
+    "en": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
+    "de": "Mehrere Skulpturen auf demselben Blech: das Standardblech ist jetzt 1500 × 3000; «Die bezahlten Bleche füllen» zeigt, wie viele Exemplare auf die bezahlten Bleche passen, und stellt sie mit einem Klick ein; in der Schneidewarteschlange hat jede Arbeit ihre Exemplare und eine Rechnung, was gespart wird und was jede zahlt.",
+    "fr": "Plusieurs sculptures sur la même tôle : la tôle standard est désormais 1500 × 3000 ; «Remplir les tôles que vous payez» indique combien d'exemplaires tiennent sur les tôles payées et les règle d'un clic ; dans la file de découpe chaque travail a ses exemplaires et un compte de ce qu'on économise et de ce que chacun paie.",
+    "es": "Varias esculturas en la misma chapa: la chapa estándar ahora es 1500 × 3000; «Llenar las chapas que pagas» dice cuántas copias caben en las chapas que pagas y las fija con un clic; en la cola de corte cada trabajo tiene sus copias y una cuenta de lo que se ahorra y lo que paga cada uno.",
+    "pt": "Várias esculturas na mesma chapa: a chapa padrão agora é 1500 × 3000; «Preencher as chapas que você paga» diz quantas cópias cabem nas chapas pagas e as define com um clique; na fila de corte cada trabalho tem as suas cópias e uma conta do que se economiza e do que cada um paga.",
+    "ja": "同じ板に複数の彫刻：標準の板は 1500 × 3000 になりました。「支払う板を埋める」で支払う板にいくつ入るかを確認し、ワンクリックで個数を設定できます。切断キューでは各作品に個数があり、節約額と各作品の負担額を表示します。"
   },
   "history": [
+    {
+      "date": "2026-12-06T14:23:53Z",
+      "version": "1.3.222",
+      "notes": {
+        "it": "Più sculture sulla stessa lamiera: la lamiera di serie ora è 1500 × 3000; «Riempi le lamiere che paghi» dice quante copie stanno sulle lamiere che paghi e le imposta con un clic; nella coda di taglio ogni lavoro ha le sue copie e un conto di quanto si risparmia e quanto paga ciascuno.",
+        "en": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
+        "de": "Mehrere Skulpturen auf demselben Blech: das Standardblech ist jetzt 1500 × 3000; «Die bezahlten Bleche füllen» zeigt, wie viele Exemplare auf die bezahlten Bleche passen, und stellt sie mit einem Klick ein; in der Schneidewarteschlange hat jede Arbeit ihre Exemplare und eine Rechnung, was gespart wird und was jede zahlt.",
+        "fr": "Plusieurs sculptures sur la même tôle : la tôle standard est désormais 1500 × 3000 ; «Remplir les tôles que vous payez» indique combien d'exemplaires tiennent sur les tôles payées et les règle d'un clic ; dans la file de découpe chaque travail a ses exemplaires et un compte de ce qu'on économise et de ce que chacun paie.",
+        "es": "Varias esculturas en la misma chapa: la chapa estándar ahora es 1500 × 3000; «Llenar las chapas que pagas» dice cuántas copias caben en las chapas que pagas y las fija con un clic; en la cola de corte cada trabajo tiene sus copias y una cuenta de lo que se ahorra y lo que paga cada uno.",
+        "pt": "Várias esculturas na mesma chapa: a chapa padrão agora é 1500 × 3000; «Preencher as chapas que você paga» diz quantas cópias cabem nas chapas pagas e as define com um clique; na fila de corte cada trabalho tem as suas cópias e uma conta do que se economiza e do que cada um paga.",
+        "ja": "同じ板に複数の彫刻：標準の板は 1500 × 3000 になりました。「支払う板を埋める」で支払う板にいくつ入るかを確認し、ワンクリックで個数を設定できます。切断キューでは各作品に個数があり、節約額と各作品の負担額を表示します。"
+      }
+    },
     {
       "date": "2026-12-04T12:29:43Z",
       "version": "1.3.221",
@@ -518,28 +531,15 @@
         "pt": "Edição do 3D: Ctrl + Shift + clique numa face (⌘ + Shift no Mac) leva exatamente a um plano as faces em volta quase no seu plano, para lados, bases e placas planas e limpas.",
         "ja": "3D編集：面をCtrl＋Shift＋クリック（Macでは⌘＋Shift）すると、周りのほぼ同じ平面の面がぴったり1つの平面にそろい、側面や台座、プレートをきれいな平面にできます。"
       }
-    },
-    {
-      "date": "2026-11-24T09:27:46Z",
-      "version": "1.3.178",
-      "notes": {
-        "en": "3D editing: Ctrl + click on a corner (⌘ + click on the Mac), or Delete with the pointer on it, removes it; the faces around it are joined in the way that changes the shape the least. Shift + Alt + click near a side turns the diagonal between its two faces, so the fold falls the other way. A whole face can be dragged from its middle (with Shift straight in or out). A file or link dropped on the panel can no longer take the window away from the program.",
-        "it": "Modifica del 3D: Ctrl + clic su uno spigolo (⌘ + clic sul Mac), o Canc con il puntatore sopra, lo toglie; le facce attorno si uniscono nel modo che cambia meno la forma. Maiusc + Alt + clic vicino a un lato gira la diagonale tra le sue due facce: la piega cade dall'altra parte. Una faccia intera si trascina dal centro (con Maiusc dritta dentro o fuori). Un file o un collegamento lasciato cadere sul pannello non può più far uscire la finestra dal programma.",
-        "de": "3D-Bearbeitung: Strg + Klick auf eine Ecke (⌘ + Klick auf dem Mac) oder Entf mit dem Zeiger darauf entfernt sie; die Flächen ringsum werden so vereint, dass sich die Form am wenigsten ändert. Umschalt + Alt + Klick nahe einer Kante dreht die Diagonale zwischen ihren zwei Flächen: der Knick fällt andersherum. Eine ganze Fläche lässt sich aus der Mitte ziehen (mit Umschalt gerade hinein oder heraus). Eine auf das Bedienfeld fallen gelassene Datei oder ein Link kann das Fenster nicht mehr aus dem Programm führen.",
-        "fr": "Modification de la 3D : Ctrl + clic sur un coin (⌘ + clic sur Mac), ou Suppr avec le pointeur dessus, le retire ; les faces autour sont réunies en changeant la forme le moins possible. Maj + Alt + clic près d'un côté tourne la diagonale entre ses deux faces : le pli tombe de l'autre côté. Une face entière se tire par son milieu (avec Maj droit vers l'intérieur ou l'extérieur). Un fichier ou un lien lâché sur le panneau ne peut plus faire quitter le programme à la fenêtre.",
-        "es": "Edición del 3D: Ctrl + clic en una esquina (⌘ + clic en el Mac), o Supr con el puntero encima, la quita; las caras de alrededor se unen cambiando la forma lo menos posible. Mayús + Alt + clic cerca de un lado gira la diagonal entre sus dos caras: el pliegue cae hacia el otro lado. Una cara entera se arrastra desde el centro (con Mayús recta hacia dentro o fuera). Un archivo o enlace soltado sobre el panel ya no puede sacar la ventana del programa.",
-        "pt": "Edição do 3D: Ctrl + clique num canto (⌘ + clique no Mac), ou Delete com o ponteiro sobre ele, o remove; as faces em volta se unem mudando a forma o mínimo possível. Shift + Alt + clique perto de um lado gira a diagonal entre as suas duas faces: a dobra cai para o outro lado. Uma face inteira se arrasta pelo centro (com Shift reta para dentro ou para fora). Um arquivo ou link solto sobre o painel não pode mais tirar a janela do programa.",
-        "ja": "3D編集：角をCtrl＋クリック（Macでは⌘＋クリック）、またはポインターを置いてDeleteキーで角を削除できます。周りの面は形の変化が最も小さくなるようにまとめられます。 辺の近くをShift＋Alt＋クリックすると2つの面の間の対角線が入れ替わり、折り目が逆向きになります。 面の中央からドラッグすると面全体を動かせます（Shiftで面に対してまっすぐ内外へ）。 パネルにファイルやリンクを落としても、ウィンドウがプログラムから離れることはなくなりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.221",
+    "version": "1.3.222",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "1f6b7ddc29c4913b0e234659c177095bcedf028ede4fc8c2f3585c48ccfbeb8d"
+        "sha256": "455609207b23ddc3915b9e54d7e7f6a48ae96fd33527eb7a185c922cd6be0037"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "f85aa478c6c8cfde68e689d243367ca476eedb7c84347e425e1202be306de6a6"
+        "sha256": "3139f5defbecda390968ac84721f35793be9a4b557c4e02fd6704b787490b090"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "6ecd6b5f20fca1f76ca0c3c77fb4287bc2b0fc674fbccd8f8d44444da9eb1fa4"
+          "sha256": "6cc122ed5654717d093298832cc947a7446c94db1ca2d49f758d60f435d0e233"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "e56be816d296934ffec352d9df8e036ad8e0677b5fb6aa01062bf0d0026a7fdb"
+          "sha256": "5ab58b3c0f7d086dbf85327e283cba367a7643a82b90ec2a02cd41bef215dcaa"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "75ae005a20fc0921c46caa8fb320765032e9d8dafef23c7425873e4026f09b0a"
+          "sha256": "1ddcd61f06368fc21b642731ec98ee941e324188e61d8794aabfcc8fea0287d1"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "cd2a569ba5070f6a9f5306f4c97b45bafd23e543c94637643649aa179ffd8f93"
+          "sha256": "5e2ca2472351cd6892611385a7c13aeb79ffef0effcad457de3d8b48d34c123c"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "c0da6d10ae9e0959db6bacfc8e57d4dfffd504e727eed85d15928c281286f2fe"
+          "sha256": "c2066e30c4165a7d40c38af99f192bb2b6db50b6cd3d83d34b46d4f682cd8da8"
         }
       ]
     }

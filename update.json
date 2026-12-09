@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.226",
-  "notes": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
+  "latest": "1.3.227",
+  "notes": "Pipes and exhausts: silencers (round, oval), resonators, catalytic converters, reducers and flexible sections on the pipe; bought ones go in the shopping list, the ones made from sheet give the flat patterns to cut (shell, cones, perforated core) and their cost.",
   "notes_i18n": {
-    "en": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
-    "it": "Ringhiere: quando pilastri o corrimano non passano il controllo, il programma propone il profilo più leggero che regge, con un clic.",
-    "de": "Geländer: wenn Pfosten oder Handlauf die Prüfung nicht bestehen, schlägt das Programm mit einem Klick das leichteste Profil vor, das hält.",
-    "fr": "Garde-corps : quand les poteaux ou la main courante ne passent pas le contrôle, le programme propose en un clic le profilé le plus léger qui tient.",
-    "es": "Barandillas: cuando los pilares o el pasamanos no pasan el control, el programa propone con un clic el perfil más ligero que aguanta.",
-    "pt": "Guarda-corpos: quando os pilares ou o corrimão não passam na verificação, o programa propõe com um clique o perfil mais leve que aguenta.",
-    "ja": "手すり：支柱や手すりがチェックを通らないとき、耐える最も軽い形材をワンクリックで提案します。"
+    "en": "Pipes and exhausts: silencers (round, oval), resonators, catalytic converters, reducers and flexible sections on the pipe; bought ones go in the shopping list, the ones made from sheet give the flat patterns to cut (shell, cones, perforated core) and their cost.",
+    "it": "Tubi e scarichi: silenziatori (tondi, ovali), risuonatori, catalizzatori, riduzioni e tratti flessibili sul tubo; quelli comprati vanno nella lista da comprare, quelli fatti in lamiera danno gli sviluppi da tagliare (mantello, coni, anima forata) e il loro costo.",
+    "de": "Rohre und Auspuffe: Schalldämpfer (rund, oval), Resonatoren, Katalysatoren, Reduzierungen und Flexrohre am Rohr; gekaufte kommen in die Einkaufsliste, aus Blech gefertigte liefern die Abwicklungen zum Schneiden (Mantel, Kegel, gelochtes Innenrohr) und ihre Kosten.",
+    "fr": "Tubes et échappements : silencieux (ronds, ovales), résonateurs, catalyseurs, réductions et parties flexibles sur le tube ; achetés, ils vont dans la liste d'achats ; faits en tôle, ils donnent les développés à découper (enveloppe, cônes, tube perforé) et leur coût.",
+    "es": "Tubos y escapes: silenciadores (redondos, ovalados), resonadores, catalizadores, reducciones y tramos flexibles en el tubo; los comprados van a la lista de compra, los hechos de chapa dan los desarrollos a cortar (envolvente, conos, tubo perforado) y su coste.",
+    "pt": "Tubos e escapes: silenciadores (redondos, ovais), ressonadores, catalisadores, reduções e trechos flexíveis no tubo; os comprados vão para a lista de compras, os feitos de chapa dão as planificações a cortar (corpo, cones, tubo perfurado) e o seu custo.",
+    "ja": "管と排気：管にサイレンサー（丸型・楕円）、レゾネーター、触媒、レデューサー、フレキシブル管を配置。購入品は購入リストへ、板金製作品は切断用の展開図（外筒、コーン、多孔インナー管）と費用が出ます。"
   },
   "history": [
+    {
+      "date": "2026-12-09T23:58:41Z",
+      "version": "1.3.227",
+      "notes": {
+        "en": "Pipes and exhausts: silencers (round, oval), resonators, catalytic converters, reducers and flexible sections on the pipe; bought ones go in the shopping list, the ones made from sheet give the flat patterns to cut (shell, cones, perforated core) and their cost.",
+        "it": "Tubi e scarichi: silenziatori (tondi, ovali), risuonatori, catalizzatori, riduzioni e tratti flessibili sul tubo; quelli comprati vanno nella lista da comprare, quelli fatti in lamiera danno gli sviluppi da tagliare (mantello, coni, anima forata) e il loro costo.",
+        "de": "Rohre und Auspuffe: Schalldämpfer (rund, oval), Resonatoren, Katalysatoren, Reduzierungen und Flexrohre am Rohr; gekaufte kommen in die Einkaufsliste, aus Blech gefertigte liefern die Abwicklungen zum Schneiden (Mantel, Kegel, gelochtes Innenrohr) und ihre Kosten.",
+        "fr": "Tubes et échappements : silencieux (ronds, ovales), résonateurs, catalyseurs, réductions et parties flexibles sur le tube ; achetés, ils vont dans la liste d'achats ; faits en tôle, ils donnent les développés à découper (enveloppe, cônes, tube perforé) et leur coût.",
+        "es": "Tubos y escapes: silenciadores (redondos, ovalados), resonadores, catalizadores, reducciones y tramos flexibles en el tubo; los comprados van a la lista de compra, los hechos de chapa dan los desarrollos a cortar (envolvente, conos, tubo perforado) y su coste.",
+        "pt": "Tubos e escapes: silenciadores (redondos, ovais), ressonadores, catalisadores, reduções e trechos flexíveis no tubo; os comprados vão para a lista de compras, os feitos de chapa dão as planificações a cortar (corpo, cones, tubo perfurado) e o seu custo.",
+        "ja": "管と排気：管にサイレンサー（丸型・楕円）、レゾネーター、触媒、レデューサー、フレキシブル管を配置。購入品は購入リストへ、板金製作品は切断用の展開図（外筒、コーン、多孔インナー管）と費用が出ます。"
+      }
+    },
     {
       "date": "2026-12-09T23:50:21Z",
       "version": "1.3.226",
@@ -518,28 +531,15 @@
         "pt": "O SculptLock agora segura também as juntas internas: ali o dente fica na ponta da aba, é dobrado no esquadro, sai por uma fenda da peça vizinha e é rebatido como os outros. Sobram bem menos juntas que precisam de um ponto de solda.",
         "ja": "SculptLock が内側の継ぎ目にも対応しました。そこでは爪がタブの先端にあり、直角に曲げると隣の部品の切れ込みから出てくるので、ほかと同じように叩いて倒します。点溶接が必要な継ぎ目が大幅に減りました。"
       }
-    },
-    {
-      "date": "2026-11-24T11:53:14Z",
-      "version": "1.3.184",
-      "notes": {
-        "en": "SculptLock: a new way to join the pieces without welding. On every outer seam small teeth go through notches of the neighbouring piece and are hammered flat from outside with a mallet: nothing to reach from inside, no rivets, screws or glue.",
-        "it": "SculptLock: un modo nuovo di unire i pezzi senza saldare. Su ogni giunzione esterna piccoli denti passano nelle tacche del pezzo vicino e si ribattono da fuori col mazzuolo: niente da raggiungere dall'interno, niente rivetti, viti o colla.",
-        "de": "SculptLock: eine neue Art, die Teile ohne Schweißen zu verbinden. An jeder Außennaht gehen kleine Zähne durch Kerben des Nachbarteils und werden von außen mit dem Hammer flach geklopft: nichts von innen, keine Nieten, Schrauben oder Kleber.",
-        "fr": "SculptLock : une nouvelle façon d'assembler les pièces sans soudure. Sur chaque jointure extérieure de petites dents passent dans les encoches de la pièce voisine et se rabattent de l'extérieur au maillet : rien à atteindre par l'intérieur, ni rivets, ni vis, ni colle.",
-        "es": "SculptLock: una nueva forma de unir las piezas sin soldar. En cada unión exterior pequeños dientes pasan por las muescas de la pieza vecina y se remachan desde fuera con un mazo: nada que alcanzar por dentro, sin remaches, tornillos ni pegamento.",
-        "pt": "SculptLock: um novo jeito de unir as peças sem solda. Em cada junta externa pequenos dentes passam pelos entalhes da peça vizinha e são rebatidos por fora com um martelo de borracha: nada a alcançar por dentro, sem rebites, parafusos ou cola.",
-        "ja": "SculptLock：溶接なしで部品をつなぐ新しい方法。外側の各継ぎ目で小さな爪が隣の部品の切り欠きを通り、外から木槌で叩いて倒します。内側に手を入れる必要も、リベット・ネジ・接着剤もいりません。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.226",
+    "version": "1.3.227",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "c87a9851c529e935e9b6832396bf0b0a28a2196ba931a1e035083d2f68406974"
+        "sha256": "679ebdb18d4969cfed5f46a41eaa5b0a6b0e107d4cfb356f1639c67fbf689b60"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "5aad06882465de3a10aba09b556a67eed75eaa0df8c684db275b695578ba15b9"
+        "sha256": "83d2e0c25598c294614a1f71d30c688952656dd9452bd1c7ca5f524358900e0f"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "68d61de2f35a927eac7b8ca84030535a211466d37e15b59f36024835b0e25e0c"
+          "sha256": "b932f8c0ad89048ec5e5c3e35b9fdfc08273fcf77f10a697edabd2fbb93d55cc"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "252a9adb1da13947cc4139e816b88e64fccb7520ee4da69b974efd9c45a87ab6"
+          "sha256": "d849b48a695077d0750ec3c56ad212024ff27a759bfca13281981d4621376958"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "3c61501817981efb32c8d4c527f0755089ae0dd4466f11f3479d4cdd5c05c8db"
+          "sha256": "2a43d9f93aaac1ec65cc99f468856dc6a88a56e46f39dddcd085e688f3acb23c"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "dbdbc5e879138feb6c4aba702a63a95c1811727f3060dab2edafa8992b978d1f"
+          "sha256": "4a3a02f93d8be84153e020137ae04e16aec51f088cbc84601ea17fd41c85a984"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "4142057635ed8730b18d17f03262f3907b97116a11f9cc1b5015ebf0f703528a"
+          "sha256": "c98c99d78882cd29120e957d19c6710e9645fcd6f27d5e54ffee19e502619fdc"
         }
       ]
     }

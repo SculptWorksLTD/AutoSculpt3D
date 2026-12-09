@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.225",
-  "notes": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
+  "latest": "1.3.226",
+  "notes": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
   "notes_i18n": {
-    "en": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
-    "it": "Sculture: circa un quinto di pezzi in meno da saldare (i pezzi piccoli vicini si uniscono in uno). Ringhiere lungo una scala esistente: ogni pilastro sulla sua pedata, correnti inclinati tagliati all'angolo giusto. Tubi: segni delle curve sul tubo dritto e coda da tagliare dopo la piega.",
-    "de": "Skulpturen: etwa ein Fünftel weniger Teile zum Schweißen (kleine benachbarte Teile werden zusammengelegt). Geländer an einer bestehenden Treppe: jeder Pfosten auf seiner Stufe, geneigte Holme im richtigen Winkel geschnitten. Rohre: Biegemarken am geraden Rohr und Überlänge nach dem Biegen.",
-    "fr": "Sculptures : environ un cinquième de pièces en moins à souder (les petites pièces voisines sont réunies). Garde-corps le long d'un escalier existant : chaque poteau sur sa marche, lisses inclinées coupées au bon angle. Tubes : repères des cintrages sur le tube droit et surlongueur coupée après cintrage.",
-    "es": "Esculturas: cerca de un quinto menos de piezas que soldar (las piezas pequeñas vecinas se unen). Barandillas a lo largo de una escalera existente: cada pilar en su huella, largueros inclinados cortados al ángulo correcto. Tubos: marcas de las curvas en el tubo recto y sobrante a cortar tras curvar.",
-    "pt": "Esculturas: cerca de um quinto a menos de peças para soldar (as peças pequenas vizinhas se unem). Guarda-corpos ao longo de uma escada existente: cada pilar no seu piso, corrimãos inclinados cortados no ângulo certo. Tubos: marcas das curvas no tubo reto e sobra a cortar após curvar.",
-    "ja": "彫刻：溶接する部品が約5分の1減りました（隣り合う小さな部品をまとめます）。既存の階段に沿った手すり：各支柱を踏面に立て、傾斜した横材を正しい角度で切断。管：まっすぐな管上の曲げマークと曲げ後に切る余長。"
+    "en": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
+    "it": "Ringhiere: quando pilastri o corrimano non passano il controllo, il programma propone il profilo più leggero che regge, con un clic.",
+    "de": "Geländer: wenn Pfosten oder Handlauf die Prüfung nicht bestehen, schlägt das Programm mit einem Klick das leichteste Profil vor, das hält.",
+    "fr": "Garde-corps : quand les poteaux ou la main courante ne passent pas le contrôle, le programme propose en un clic le profilé le plus léger qui tient.",
+    "es": "Barandillas: cuando los pilares o el pasamanos no pasan el control, el programa propone con un clic el perfil más ligero que aguanta.",
+    "pt": "Guarda-corpos: quando os pilares ou o corrimão não passam na verificação, o programa propõe com um clique o perfil mais leve que aguenta.",
+    "ja": "手すり：支柱や手すりがチェックを通らないとき、耐える最も軽い形材をワンクリックで提案します。"
   },
   "history": [
+    {
+      "date": "2026-12-09T23:50:21Z",
+      "version": "1.3.226",
+      "notes": {
+        "en": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
+        "it": "Ringhiere: quando pilastri o corrimano non passano il controllo, il programma propone il profilo più leggero che regge, con un clic.",
+        "de": "Geländer: wenn Pfosten oder Handlauf die Prüfung nicht bestehen, schlägt das Programm mit einem Klick das leichteste Profil vor, das hält.",
+        "fr": "Garde-corps : quand les poteaux ou la main courante ne passent pas le contrôle, le programme propose en un clic le profilé le plus léger qui tient.",
+        "es": "Barandillas: cuando los pilares o el pasamanos no pasan el control, el programa propone con un clic el perfil más ligero que aguanta.",
+        "pt": "Guarda-corpos: quando os pilares ou o corrimão não passam na verificação, o programa propõe com um clique o perfil mais leve que aguenta.",
+        "ja": "手すり：支柱や手すりがチェックを通らないとき、耐える最も軽い形材をワンクリックで提案します。"
+      }
+    },
     {
       "date": "2026-12-09T23:43:22Z",
       "version": "1.3.225",
@@ -518,28 +531,15 @@
         "pt": "SculptLock: um novo jeito de unir as peças sem solda. Em cada junta externa pequenos dentes passam pelos entalhes da peça vizinha e são rebatidos por fora com um martelo de borracha: nada a alcançar por dentro, sem rebites, parafusos ou cola.",
         "ja": "SculptLock：溶接なしで部品をつなぐ新しい方法。外側の各継ぎ目で小さな爪が隣の部品の切り欠きを通り、外から木槌で叩いて倒します。内側に手を入れる必要も、リベット・ネジ・接着剤もいりません。"
       }
-    },
-    {
-      "date": "2026-11-24T11:16:56Z",
-      "version": "1.3.183",
-      "notes": {
-        "en": "New: assembly without welding (Quick assembly section). Every seam gets a tab with a hole and the neighbouring piece the matching hole: the sculpture is closed with blind rivets, for kits sold to people without a welder. The summary tells how many rivets, and the few seams where no tab fits.",
-        "it": "Novità: montaggio senza saldatura (sezione Montaggio rapido). Ogni giunzione ha una linguetta con un foro e il pezzo vicino il foro corrispondente: la scultura si chiude con rivetti a strappo, per i kit venduti a chi non ha la saldatrice. Il riepilogo dice quanti rivetti servono e le poche giunzioni dove una linguetta non entra.",
-        "de": "Neu: Montage ohne Schweißen (Bereich Schnellmontage). Jede Naht bekommt eine Lasche mit Loch, das Nachbarteil das passende Loch: die Skulptur wird mit Blindnieten geschlossen, für Bausätze an Kunden ohne Schweißgerät. Die Übersicht nennt die Zahl der Nieten und die wenigen Nähte ohne Platz für eine Lasche.",
-        "fr": "Nouveau : montage sans soudure (section Montage rapide). Chaque jonction a une patte percée et la pièce voisine le trou correspondant : la sculpture se ferme avec des rivets aveugles, pour les kits vendus à qui n'a pas de poste à souder. Le résumé indique le nombre de rivets et les quelques jonctions sans place pour une patte.",
-        "es": "Novedad: montaje sin soldadura (sección Montaje rápido). Cada unión lleva una pestaña con agujero y la pieza vecina el agujero correspondiente: la escultura se cierra con remaches ciegos, para kits vendidos a quien no tiene soldadora. El resumen indica cuántos remaches hacen falta y las pocas uniones sin sitio para una pestaña.",
-        "pt": "Novidade: montagem sem solda (seção Montagem rápida). Cada junção tem uma aba com furo e a peça vizinha o furo correspondente: a escultura se fecha com rebites de repuxo, para kits vendidos a quem não tem máquina de solda. O resumo diz quantos rebites são necessários e as poucas junções sem espaço para uma aba.",
-        "ja": "新機能：溶接なしの組立（クイック組立）。各継ぎ目に穴あきタブ、隣のパーツに対応する穴を付け、ブラインドリベットで彫刻を閉じます。溶接機を持たない方向けのキットに。概要にリベットの本数と、タブが入らない少数の継ぎ目を表示します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.225",
+    "version": "1.3.226",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "1fed0acf5e76189002236f25ce0f38d805bcfc61c54c4154205c0d0ce41438f0"
+        "sha256": "c87a9851c529e935e9b6832396bf0b0a28a2196ba931a1e035083d2f68406974"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "5314ff43b990f9de5ba028b8c04ee250209b997168b07fce60b576b5918159fd"
+        "sha256": "5aad06882465de3a10aba09b556a67eed75eaa0df8c684db275b695578ba15b9"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "00d8798b4eda576d065508c07a8e4d7af223437b888e7cef053a2b50eedefe52"
+          "sha256": "68d61de2f35a927eac7b8ca84030535a211466d37e15b59f36024835b0e25e0c"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "fdcfcb7b6780c2e6fd8644465bb802e4e70d3475b95ccf579a5e8bd2e1ce2ce3"
+          "sha256": "252a9adb1da13947cc4139e816b88e64fccb7520ee4da69b974efd9c45a87ab6"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "ec97ee98cf6fdbc39389180590c2668e0ba424dc731fe07f1ea1f8a829aecc37"
+          "sha256": "3c61501817981efb32c8d4c527f0755089ae0dd4466f11f3479d4cdd5c05c8db"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "e859b5bc0eeacf1c6b845f6d11ab22b514f1ef6865265886a132c863f323fdcf"
+          "sha256": "dbdbc5e879138feb6c4aba702a63a95c1811727f3060dab2edafa8992b978d1f"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "4b6fdb44eba43d7c8900f7564d1a449874c24d0175839e37418b6b7869d8d3fe"
+          "sha256": "4142057635ed8730b18d17f03262f3907b97116a11f9cc1b5015ebf0f703528a"
         }
       ]
     }

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.224",
-  "notes": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
+  "latest": "1.3.225",
+  "notes": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
   "notes_i18n": {
-    "en": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
-    "it": "Ringhiere: controllo di altezze, aperture e carichi (indicativo). Documenti EN 1090, colate dei materiali, saldatori ed elenco saldature. Misure in cantiere da una foto, file STEP dei clienti, avanzamento dei pezzi con QR, fattura elettronica, preventivo web e realtà aumentata per la carpenteria. Sculture: tabella di piega, meno pezzi, dividi con un clic, ordine di saldatura. Tubi: raggio per ogni curva, colonne per la curvatubi, collettori a lunghezze uguali, misure di collettori e camere di espansione, dime. Aiuto › Note e limiti.",
-    "de": "Geländer: Prüfung von Höhen, Öffnungen und Lasten (Richtwert). EN-1090-Unterlagen, Chargen, Schweißer und Nahtliste. Aufmaß vor Ort aus einem Foto, STEP-Dateien der Kunden, Fortschritt der Teile mit QR, E-Rechnung, Web-Angebot und AR für den Metallbau. Skulpturen: Biegetabelle, weniger Teile, mit einem Klick teilen, Schweißfolge. Rohre: Radius je Bogen, Spalten für die Biegemaschine, Sammler mit gleichen Längen, Maße für Krümmer und Resonanzauspuff, Vorrichtungen. Hilfe › Hinweise und Grenzen.",
-    "fr": "Garde-corps : contrôle des hauteurs, ouvertures et charges (indicatif). Documents EN 1090, coulées, soudeurs et liste des soudures. Mesures sur chantier depuis une photo, fichiers STEP des clients, avancement des pièces par QR, facture électronique, devis web et réalité augmentée pour la métallerie. Sculptures : table de pliage, moins de pièces, diviser d'un clic, ordre de soudage. Tubes : rayon par coude, colonnes pour la cintreuse, collecteurs de même longueur, dimensions des collecteurs et chambres de détente, gabarits. Aide › Notes et limites.",
-    "es": "Barandillas: control de alturas, huecos y cargas (orientativo). Documentos EN 1090, coladas, soldadores y lista de soldaduras. Medidas en obra desde una foto, archivos STEP de clientes, avance de las piezas con QR, factura electrónica, presupuesto web y realidad aumentada para cerrajería. Esculturas: tabla de plegado, menos piezas, dividir con un clic, orden de soldadura. Tubos: radio por curva, columnas para la curvadora, colectores de igual longitud, medidas de colectores y cámaras de expansión, plantillas. Ayuda › Notas y límites.",
-    "pt": "Guarda-corpos: verificação de alturas, aberturas e cargas (indicativa). Documentos EN 1090, corridas, soldadores e lista de soldas. Medidas na obra a partir de foto, arquivos STEP dos clientes, andamento das peças com QR, fatura eletrônica, orçamento web e realidade aumentada para serralheria. Esculturas: tabela de dobra, menos peças, dividir com um clique, ordem de soldagem. Tubos: raio por curva, colunas para a curvadora, coletores de comprimentos iguais, medidas de coletores e câmaras de expansão, gabaritos. Ajuda › Notas e limites.",
-    "ja": "手すり：高さ、隙間、荷重のチェック（目安）。EN 1090の書類、ヒート番号、溶接士と溶接リスト。写真からの現場寸法、顧客のSTEPファイル、QRによる部品の進捗、電子請求書、金物のWeb見積とAR。彫刻：曲げ表、部品を減らす、クリックで分割、溶接順序。管：曲げごとの半径、ベンダー用の列、等長の集合管、エキマニとチャンバーの寸法、治具。ヘルプ › 注意事項と限界。"
+    "en": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
+    "it": "Sculture: circa un quinto di pezzi in meno da saldare (i pezzi piccoli vicini si uniscono in uno). Ringhiere lungo una scala esistente: ogni pilastro sulla sua pedata, correnti inclinati tagliati all'angolo giusto. Tubi: segni delle curve sul tubo dritto e coda da tagliare dopo la piega.",
+    "de": "Skulpturen: etwa ein Fünftel weniger Teile zum Schweißen (kleine benachbarte Teile werden zusammengelegt). Geländer an einer bestehenden Treppe: jeder Pfosten auf seiner Stufe, geneigte Holme im richtigen Winkel geschnitten. Rohre: Biegemarken am geraden Rohr und Überlänge nach dem Biegen.",
+    "fr": "Sculptures : environ un cinquième de pièces en moins à souder (les petites pièces voisines sont réunies). Garde-corps le long d'un escalier existant : chaque poteau sur sa marche, lisses inclinées coupées au bon angle. Tubes : repères des cintrages sur le tube droit et surlongueur coupée après cintrage.",
+    "es": "Esculturas: cerca de un quinto menos de piezas que soldar (las piezas pequeñas vecinas se unen). Barandillas a lo largo de una escalera existente: cada pilar en su huella, largueros inclinados cortados al ángulo correcto. Tubos: marcas de las curvas en el tubo recto y sobrante a cortar tras curvar.",
+    "pt": "Esculturas: cerca de um quinto a menos de peças para soldar (as peças pequenas vizinhas se unem). Guarda-corpos ao longo de uma escada existente: cada pilar no seu piso, corrimãos inclinados cortados no ângulo certo. Tubos: marcas das curvas no tubo reto e sobra a cortar após curvar.",
+    "ja": "彫刻：溶接する部品が約5分の1減りました（隣り合う小さな部品をまとめます）。既存の階段に沿った手すり：各支柱を踏面に立て、傾斜した横材を正しい角度で切断。管：まっすぐな管上の曲げマークと曲げ後に切る余長。"
   },
   "history": [
+    {
+      "date": "2026-12-09T23:43:22Z",
+      "version": "1.3.225",
+      "notes": {
+        "en": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
+        "it": "Sculture: circa un quinto di pezzi in meno da saldare (i pezzi piccoli vicini si uniscono in uno). Ringhiere lungo una scala esistente: ogni pilastro sulla sua pedata, correnti inclinati tagliati all'angolo giusto. Tubi: segni delle curve sul tubo dritto e coda da tagliare dopo la piega.",
+        "de": "Skulpturen: etwa ein Fünftel weniger Teile zum Schweißen (kleine benachbarte Teile werden zusammengelegt). Geländer an einer bestehenden Treppe: jeder Pfosten auf seiner Stufe, geneigte Holme im richtigen Winkel geschnitten. Rohre: Biegemarken am geraden Rohr und Überlänge nach dem Biegen.",
+        "fr": "Sculptures : environ un cinquième de pièces en moins à souder (les petites pièces voisines sont réunies). Garde-corps le long d'un escalier existant : chaque poteau sur sa marche, lisses inclinées coupées au bon angle. Tubes : repères des cintrages sur le tube droit et surlongueur coupée après cintrage.",
+        "es": "Esculturas: cerca de un quinto menos de piezas que soldar (las piezas pequeñas vecinas se unen). Barandillas a lo largo de una escalera existente: cada pilar en su huella, largueros inclinados cortados al ángulo correcto. Tubos: marcas de las curvas en el tubo recto y sobrante a cortar tras curvar.",
+        "pt": "Esculturas: cerca de um quinto a menos de peças para soldar (as peças pequenas vizinhas se unem). Guarda-corpos ao longo de uma escada existente: cada pilar no seu piso, corrimãos inclinados cortados no ângulo certo. Tubos: marcas das curvas no tubo reto e sobra a cortar após curvar.",
+        "ja": "彫刻：溶接する部品が約5分の1減りました（隣り合う小さな部品をまとめます）。既存の階段に沿った手すり：各支柱を踏面に立て、傾斜した横材を正しい角度で切断。管：まっすぐな管上の曲げマークと曲げ後に切る余長。"
+      }
+    },
     {
       "date": "2026-12-09T22:55:35Z",
       "version": "1.3.224",
@@ -518,28 +531,15 @@
         "pt": "Novidade: montagem sem solda (seção Montagem rápida). Cada junção tem uma aba com furo e a peça vizinha o furo correspondente: a escultura se fecha com rebites de repuxo, para kits vendidos a quem não tem máquina de solda. O resumo diz quantos rebites são necessários e as poucas junções sem espaço para uma aba.",
         "ja": "新機能：溶接なしの組立（クイック組立）。各継ぎ目に穴あきタブ、隣のパーツに対応する穴を付け、ブラインドリベットで彫刻を閉じます。溶接機を持たない方向けのキットに。概要にリベットの本数と、タブが入らない少数の継ぎ目を表示します。"
       }
-    },
-    {
-      "date": "2026-11-24T11:05:30Z",
-      "version": "1.3.182",
-      "notes": {
-        "en": "Hand bending: new projects get dashed bend lines cut by the laser beam alone (with small bridges) instead of wide slots: they bend by hand the same, close up when bent and hardly show on the finished sculpture. The kind is chosen in Hand bending; projects saved earlier keep their slots.",
-        "it": "Piega a mano: nei progetti nuovi le linee di piega sono un tratteggio tagliato dal solo raggio laser (con piccoli ponticelli) al posto delle asole larghe: si piegano a mano allo stesso modo, piegando si chiudono e sulla scultura finita quasi non si vedono. Il tipo si sceglie in Piega a mano; i progetti salvati prima tengono le asole.",
-        "de": "Biegen von Hand: Neue Projekte erhalten statt breiter Langlöcher vom Laserstrahl geschnittene Strichlinien (mit kleinen Stegen): sie biegen sich gleich von Hand, schließen sich beim Biegen und sind an der fertigen Skulptur kaum zu sehen. Die Art wählst du unter Biegen von Hand; früher gespeicherte Projekte behalten ihre Langlöcher.",
-        "fr": "Pliage à la main : les nouveaux projets ont des lignes de pliage en pointillé découpées par le seul faisceau laser (avec de petits ponts) au lieu de fentes larges : elles se plient pareil à la main, se referment au pliage et se voient à peine sur la sculpture finie. Le type se choisit dans Pliage à la main ; les projets enregistrés avant gardent leurs fentes.",
-        "es": "Plegado a mano: los proyectos nuevos tienen líneas de plegado discontinuas cortadas solo por el haz láser (con pequeños puentes) en lugar de ranuras anchas: se pliegan igual a mano, se cierran al plegar y casi no se ven en la escultura terminada. El tipo se elige en Plegado a mano; los proyectos guardados antes conservan sus ranuras.",
-        "pt": "Dobra à mão: os projetos novos têm linhas de dobra tracejadas cortadas só pelo feixe do laser (com pequenas pontes) no lugar de rasgos largos: dobram igual à mão, fecham-se ao dobrar e quase não se veem na escultura pronta. O tipo se escolhe em Dobra à mão; os projetos salvos antes mantêm os rasgos.",
-        "ja": "手曲げ：新しいプロジェクトでは、幅のある長穴の代わりにレーザー光だけで切る破線（小さなブリッジ付き）の折り線になります。同じように手で折れ、折ると閉じて完成した彫刻ではほとんど目立ちません。種類は「手曲げ」で選べます。以前に保存したプロジェクトは長穴のままです。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.224",
+    "version": "1.3.225",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "11ca8912e49fa3f8d64434a3c820c28e650933a817df50f1ee74a24c49115737"
+        "sha256": "1fed0acf5e76189002236f25ce0f38d805bcfc61c54c4154205c0d0ce41438f0"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "b15b06494b63fcc716395277b5f1a323ad6bebb6047bd04ac8647b7fd41e6f9b"
+        "sha256": "5314ff43b990f9de5ba028b8c04ee250209b997168b07fce60b576b5918159fd"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "acc306807c492fe793bd4b6ce86d6bfeca3bdd0547645bf8ac71b5f7f9ffdc15"
+          "sha256": "00d8798b4eda576d065508c07a8e4d7af223437b888e7cef053a2b50eedefe52"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "b3a302787fb6e31a94f0d6206207dc1c6db4e36113e8b0e18550e2537bb8aaff"
+          "sha256": "fdcfcb7b6780c2e6fd8644465bb802e4e70d3475b95ccf579a5e8bd2e1ce2ce3"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "2b92528dc2bee171e2731280ccb7c4c3c9edd51b3055217839ca71d0d9e19a67"
+          "sha256": "ec97ee98cf6fdbc39389180590c2668e0ba424dc731fe07f1ea1f8a829aecc37"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "56cb8b24e4d0b07eadf1b438c662b9743edc5cf99e010e26b42174973c79eeab"
+          "sha256": "e859b5bc0eeacf1c6b845f6d11ab22b514f1ef6865265886a132c863f323fdcf"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "498dee6602d856b82491dba794f5ca89164cd8c4e721694b6bd483d2490cd938"
+          "sha256": "4b6fdb44eba43d7c8900f7564d1a449874c24d0175839e37418b6b7869d8d3fe"
         }
       ]
     }

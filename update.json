@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.222",
-  "notes": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
+  "latest": "1.3.223",
+  "notes": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
   "notes_i18n": {
-    "it": "Più sculture sulla stessa lamiera: la lamiera di serie ora è 1500 × 3000; «Riempi le lamiere che paghi» dice quante copie stanno sulle lamiere che paghi e le imposta con un clic; nella coda di taglio ogni lavoro ha le sue copie e un conto di quanto si risparmia e quanto paga ciascuno.",
-    "en": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
-    "de": "Mehrere Skulpturen auf demselben Blech: das Standardblech ist jetzt 1500 × 3000; «Die bezahlten Bleche füllen» zeigt, wie viele Exemplare auf die bezahlten Bleche passen, und stellt sie mit einem Klick ein; in der Schneidewarteschlange hat jede Arbeit ihre Exemplare und eine Rechnung, was gespart wird und was jede zahlt.",
-    "fr": "Plusieurs sculptures sur la même tôle : la tôle standard est désormais 1500 × 3000 ; «Remplir les tôles que vous payez» indique combien d'exemplaires tiennent sur les tôles payées et les règle d'un clic ; dans la file de découpe chaque travail a ses exemplaires et un compte de ce qu'on économise et de ce que chacun paie.",
-    "es": "Varias esculturas en la misma chapa: la chapa estándar ahora es 1500 × 3000; «Llenar las chapas que pagas» dice cuántas copias caben en las chapas que pagas y las fija con un clic; en la cola de corte cada trabajo tiene sus copias y una cuenta de lo que se ahorra y lo que paga cada uno.",
-    "pt": "Várias esculturas na mesma chapa: a chapa padrão agora é 1500 × 3000; «Preencher as chapas que você paga» diz quantas cópias cabem nas chapas pagas e as define com um clique; na fila de corte cada trabalho tem as suas cópias e uma conta do que se economiza e do que cada um paga.",
-    "ja": "同じ板に複数の彫刻：標準の板は 1500 × 3000 になりました。「支払う板を埋める」で支払う板にいくつ入るかを確認し、ワンクリックで個数を設定できます。切断キューでは各作品に個数があり、節約額と各作品の負担額を表示します。"
+    "en": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
+    "it": "Nuova area «Tubi e scarichi»: apri la scansione 3D del motore, metti la flangia con tre clic sulla luce di scarico, clicca le curve e trascinale nel 3D. Raggio delle curve, lunghezze, pezzi da saldare (curve a mandrino comprate o spicchi), tabella per la curvatubi CNC, cosa comprare, flangia in DXF, dime degli spicchi in scala 1:1, interferenze con il motore, preventivo e scheda di lavorazione.",
+    "de": "Neuer Bereich «Auspuffe und Rohre»: den 3D-Scan des Motors öffnen, den Flansch mit drei Klicks am Auslass setzen, die Bögen klicken und im 3D ziehen. Biegeradius, Längen, zu schweißende Teile (gekaufte Dornbögen oder Segmente), Tabelle für die CNC-Biegemaschine, Einkaufsliste, Flansch als DXF, Segmentschablonen 1:1, Kollision mit dem Motor, Angebot und Arbeitsblatt.",
+    "fr": "Nouvel espace «Échappements et tubes» : ouvrez le scan 3D du moteur, placez la bride en trois clics sur la sortie, cliquez les coudes et faites-les glisser en 3D. Rayon, longueurs, pièces à souder (coudes mandrinés achetés ou segments), table pour la cintreuse CNC, achats, bride en DXF, gabarits des segments à l'échelle 1:1, interférences avec le moteur, devis et fiche de travail.",
+    "es": "Nueva área «Escapes y tubos»: abre el escaneo 3D del motor, coloca la brida con tres clics en la lumbrera, haz clic en las curvas y arrástralas en 3D. Radio, longitudes, piezas a soldar (curvas de mandril compradas o gajos), tabla para la curvadora CNC, compras, brida en DXF, plantillas de gajos a escala 1:1, interferencias con el motor, presupuesto y hoja de trabajo.",
+    "pt": "Nova área «Escapamentos e tubos»: abra o escaneamento 3D do motor, coloque o flange com três cliques na janela, clique as curvas e arraste-as no 3D. Raio, comprimentos, peças a soldar (curvas de mandril compradas ou gomos), tabela para a curvadora CNC, compras, flange em DXF, gabaritos dos gomos em escala 1:1, interferências com o motor, orçamento e ficha de trabalho.",
+    "ja": "新機能「排気管とパイプ」：エンジンの3Dスキャンを開き、排気ポートを3回クリックしてフランジを置き、曲げ点をクリックして3Dでドラッグ。曲げ半径、長さ、溶接する部品（購入マンドレルベンドまたはパイカット）、CNCベンダー用の表、購入品、フランジのDXF、原寸のパイカット型紙、エンジンとの干渉、見積と作業票。"
   },
   "history": [
+    {
+      "date": "2026-12-09T14:42:08Z",
+      "version": "1.3.223",
+      "notes": {
+        "en": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
+        "it": "Nuova area «Tubi e scarichi»: apri la scansione 3D del motore, metti la flangia con tre clic sulla luce di scarico, clicca le curve e trascinale nel 3D. Raggio delle curve, lunghezze, pezzi da saldare (curve a mandrino comprate o spicchi), tabella per la curvatubi CNC, cosa comprare, flangia in DXF, dime degli spicchi in scala 1:1, interferenze con il motore, preventivo e scheda di lavorazione.",
+        "de": "Neuer Bereich «Auspuffe und Rohre»: den 3D-Scan des Motors öffnen, den Flansch mit drei Klicks am Auslass setzen, die Bögen klicken und im 3D ziehen. Biegeradius, Längen, zu schweißende Teile (gekaufte Dornbögen oder Segmente), Tabelle für die CNC-Biegemaschine, Einkaufsliste, Flansch als DXF, Segmentschablonen 1:1, Kollision mit dem Motor, Angebot und Arbeitsblatt.",
+        "fr": "Nouvel espace «Échappements et tubes» : ouvrez le scan 3D du moteur, placez la bride en trois clics sur la sortie, cliquez les coudes et faites-les glisser en 3D. Rayon, longueurs, pièces à souder (coudes mandrinés achetés ou segments), table pour la cintreuse CNC, achats, bride en DXF, gabarits des segments à l'échelle 1:1, interférences avec le moteur, devis et fiche de travail.",
+        "es": "Nueva área «Escapes y tubos»: abre el escaneo 3D del motor, coloca la brida con tres clics en la lumbrera, haz clic en las curvas y arrástralas en 3D. Radio, longitudes, piezas a soldar (curvas de mandril compradas o gajos), tabla para la curvadora CNC, compras, brida en DXF, plantillas de gajos a escala 1:1, interferencias con el motor, presupuesto y hoja de trabajo.",
+        "pt": "Nova área «Escapamentos e tubos»: abra o escaneamento 3D do motor, coloque o flange com três cliques na janela, clique as curvas e arraste-as no 3D. Raio, comprimentos, peças a soldar (curvas de mandril compradas ou gomos), tabela para a curvadora CNC, compras, flange em DXF, gabaritos dos gomos em escala 1:1, interferências com o motor, orçamento e ficha de trabalho.",
+        "ja": "新機能「排気管とパイプ」：エンジンの3Dスキャンを開き、排気ポートを3回クリックしてフランジを置き、曲げ点をクリックして3Dでドラッグ。曲げ半径、長さ、溶接する部品（購入マンドレルベンドまたはパイカット）、CNCベンダー用の表、購入品、フランジのDXF、原寸のパイカット型紙、エンジンとの干渉、見積と作業票。"
+      }
+    },
     {
       "date": "2026-12-06T14:23:53Z",
       "version": "1.3.222",
@@ -518,28 +531,15 @@
         "pt": "Novidade: Pacote para vender (seção Guia de montagem e menu Arquivo). Um ZIP com o que você pode vender a outras oficinas no lugar da escultura pronta: o DXF, um dossiê de dobra com um desenho por peça (dobras em vermelho e azul, numeradas na ordem sugerida, as peças a soldar em cada borda), o guia de montagem, uma imagem de conjunto com uma cor por peça, uma ficha de produto e uma licença de fabricação. A imagem pequena do guia de montagem agora mostra toda a escultura. Edição do 3D: Shift + clique escolhe vários cantos (em verde); arrastando um, movem-se todos juntos. Esc limpa a escolha.",
         "ja": "新機能：販売用パッケージ（組立ガイドの項目とファイルメニュー）。完成した彫刻の代わりにほかの工房へ販売できるものを1つのZIPにまとめます：DXF、パーツごとの図の折り加工資料（折り線は赤と青、推奨の順番で番号付き、各辺に溶接するパーツ）、組立ガイド、パーツごとに色分けした全体図、製品シート、製作ライセンス。組立ガイドの小さな画像に彫刻全体が表示されるようになりました。 3D編集：Shift＋クリックで複数の角を選べます（緑色）。そのうち1つをドラッグするとすべて一緒に動きます。Escで選択を解除します。"
       }
-    },
-    {
-      "date": "2026-11-24T10:06:33Z",
-      "version": "1.3.179",
-      "notes": {
-        "en": "3D editing: Ctrl + Shift + click on a face (⌘ + Shift on the Mac) puts the faces around it that are almost on its plane exactly on one plane, for clean flat sides, bases and plaques.",
-        "it": "Modifica del 3D: Ctrl + Maiusc + clic su una faccia (⌘ + Maiusc sul Mac) porta esattamente su un piano le facce attorno che sono quasi sul suo piano, per fianchi, basi e targhe piane e pulite.",
-        "de": "3D-Bearbeitung: Strg + Umschalt + Klick auf eine Fläche (⌘ + Umschalt auf dem Mac) bringt die Flächen ringsum, die fast in ihrer Ebene liegen, genau in eine Ebene – für saubere ebene Seiten, Sockel und Schilder.",
-        "fr": "Modification de la 3D : Ctrl + Maj + clic sur une face (⌘ + Maj sur Mac) met exactement sur un plan les faces autour presque sur le sien, pour des flancs, socles et plaques bien plans.",
-        "es": "Edición del 3D: Ctrl + Mayús + clic en una cara (⌘ + Mayús en el Mac) lleva exactamente a un plano las caras de alrededor casi en su plano, para lados, bases y placas planas y limpias.",
-        "pt": "Edição do 3D: Ctrl + Shift + clique numa face (⌘ + Shift no Mac) leva exatamente a um plano as faces em volta quase no seu plano, para lados, bases e placas planas e limpas.",
-        "ja": "3D編集：面をCtrl＋Shift＋クリック（Macでは⌘＋Shift）すると、周りのほぼ同じ平面の面がぴったり1つの平面にそろい、側面や台座、プレートをきれいな平面にできます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.222",
+    "version": "1.3.223",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "455609207b23ddc3915b9e54d7e7f6a48ae96fd33527eb7a185c922cd6be0037"
+        "sha256": "d2b15bd05eb751ed594378b5c668562e10480810483b77cab19731fa5549f542"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "3139f5defbecda390968ac84721f35793be9a4b557c4e02fd6704b787490b090"
+        "sha256": "928999591eb958d4f51e62afd558edad33a6e8547cac59204ff3c5fe08e1284b"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "6cc122ed5654717d093298832cc947a7446c94db1ca2d49f758d60f435d0e233"
+          "sha256": "c58b72e423efd5e415a22087987749c8de0f9d2995ca83c0192273a656ced34a"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "5ab58b3c0f7d086dbf85327e283cba367a7643a82b90ec2a02cd41bef215dcaa"
+          "sha256": "eb84e5c0de5dbcc5e604e3439ace4bcd4914c3715cb1e08cffce489d0ef57ed7"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "1ddcd61f06368fc21b642731ec98ee941e324188e61d8794aabfcc8fea0287d1"
+          "sha256": "0fff76c3af6123b27a670127b44a4876a374e64f3e81ecf47d856f0803d821a4"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "5e2ca2472351cd6892611385a7c13aeb79ffef0effcad457de3d8b48d34c123c"
+          "sha256": "502a650f750668e31766c5ee32c0f1d9dedd53719e5809b72b84b01f39b76801"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "c2066e30c4165a7d40c38af99f192bb2b6db50b6cd3d83d34b46d4f682cd8da8"
+          "sha256": "3b0431011615f1b0c3d8028b460776d20de8d257e5df34c547797c477451fd88"
         }
       ]
     }

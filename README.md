@@ -34,6 +34,7 @@ Tutti i calcoli (sfaccettatura, sviluppo dei pezzi, annidamento, file per il las
 - **Taglio laser** – dispone i pezzi sulle lamiere e prepara i file DXF per il taglio.
 - **Mockup** – mostra la scultura finita nel materiale scelto (acciaio inox, ferro, ottone, rame, alluminio), con sfondi da studio, paesaggi, la tua foto o carta millimetrata, vista da tutti i lati.
 - **Carpenteria** – un catalogo di modelli su misura: cancelli, ringhiere, scale a rampa e a chiocciola, inferriate fisse o apribili a una o due ante, pensiline, gazebo, scaffalature, arredo urbano, mobili e lamiere ornamentali con disegni tagliati al laser: distinta di taglio dei profili, barre da ordinare, parti in lamiera in DXF, preventivo e scheda di lavorazione in PDF. Si sceglie passo per passo: che cosa, come si apre, le misure, i profili.
+- **Tubi e scarichi** – scarichi e tubi curvati su misura sulla scansione 3D del motore: la flangia con tre clic sulla luce, le curve cliccate e trascinate nel 3D, raggio e lunghezze, pezzi da saldare (curve a mandrino comprate o spicchi), tabella per la curvatubi CNC, cosa comprare, flangia in DXF, dime degli spicchi in scala 1:1, interferenze con il motore, preventivo e scheda di lavorazione.
 - **Disegno 2D (CAD)** – pezzi piani a misura per il laser: linee, cerchi, archi, polilinee, asole, testi e quote, misure scritte a mano, agganci, sposta/copia/ruota/specchia, offset, taglia e raccordi; apre e salva DXF (e apre SVG), conta pezzi, metri di taglio e costo, annida sulla lamiera. Con una serie di pezzi pronti: piastre, flange, staffe, rondelle, targhe.
   Come nei CAD professionali: comandi scritti (L, C, TR, EX…), agganci perpendicolare e tangente, estendi, spezza, smusso, layer da nascondere o bloccare, quote automatiche e tavola PDF con cartiglio e scala; per il laser attacchi, microgiunzioni, ordine di taglio e tempo macchina. Per la carpenteria il disegno quotato in tre viste.
 - **Preventivo e montaggio** – calcola materiale e costi e prepara la guida di montaggio passo per passo.
@@ -54,6 +55,9 @@ Start from a 3D model (made with the free **AutoSculpt Studio**, or with any pro
 
 The same window also does everyday **metalwork**: gates, window grilles, canopies and furniture made to measure,
 with the cutting list, the sheet parts for the laser and the quote.
+
+It designs **exhausts and bent pipes** on the 3D scan of the engine: the flange placed with three clicks on the port, the bends clicked and dragged in 3D,
+the pieces to weld (bought mandrel bends or pie cuts), the table for the CNC bender, what to buy, the flange in DXF, pie templates at 1:1 and the clash with the engine.
 
 And it is a **2D CAD** for flat laser parts: draw to measure (or open a DXF or SVG), get parts, cut length and cost,
 nest them on the sheet and export the DXF, with typed commands, perpendicular and tangent snaps, layers, automatic

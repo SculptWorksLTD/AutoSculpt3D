@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.223",
-  "notes": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
+  "latest": "1.3.224",
+  "notes": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
   "notes_i18n": {
-    "en": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
-    "it": "Nuova area «Tubi e scarichi»: apri la scansione 3D del motore, metti la flangia con tre clic sulla luce di scarico, clicca le curve e trascinale nel 3D. Raggio delle curve, lunghezze, pezzi da saldare (curve a mandrino comprate o spicchi), tabella per la curvatubi CNC, cosa comprare, flangia in DXF, dime degli spicchi in scala 1:1, interferenze con il motore, preventivo e scheda di lavorazione.",
-    "de": "Neuer Bereich «Auspuffe und Rohre»: den 3D-Scan des Motors öffnen, den Flansch mit drei Klicks am Auslass setzen, die Bögen klicken und im 3D ziehen. Biegeradius, Längen, zu schweißende Teile (gekaufte Dornbögen oder Segmente), Tabelle für die CNC-Biegemaschine, Einkaufsliste, Flansch als DXF, Segmentschablonen 1:1, Kollision mit dem Motor, Angebot und Arbeitsblatt.",
-    "fr": "Nouvel espace «Échappements et tubes» : ouvrez le scan 3D du moteur, placez la bride en trois clics sur la sortie, cliquez les coudes et faites-les glisser en 3D. Rayon, longueurs, pièces à souder (coudes mandrinés achetés ou segments), table pour la cintreuse CNC, achats, bride en DXF, gabarits des segments à l'échelle 1:1, interférences avec le moteur, devis et fiche de travail.",
-    "es": "Nueva área «Escapes y tubos»: abre el escaneo 3D del motor, coloca la brida con tres clics en la lumbrera, haz clic en las curvas y arrástralas en 3D. Radio, longitudes, piezas a soldar (curvas de mandril compradas o gajos), tabla para la curvadora CNC, compras, brida en DXF, plantillas de gajos a escala 1:1, interferencias con el motor, presupuesto y hoja de trabajo.",
-    "pt": "Nova área «Escapamentos e tubos»: abra o escaneamento 3D do motor, coloque o flange com três cliques na janela, clique as curvas e arraste-as no 3D. Raio, comprimentos, peças a soldar (curvas de mandril compradas ou gomos), tabela para a curvadora CNC, compras, flange em DXF, gabaritos dos gomos em escala 1:1, interferências com o motor, orçamento e ficha de trabalho.",
-    "ja": "新機能「排気管とパイプ」：エンジンの3Dスキャンを開き、排気ポートを3回クリックしてフランジを置き、曲げ点をクリックして3Dでドラッグ。曲げ半径、長さ、溶接する部品（購入マンドレルベンドまたはパイカット）、CNCベンダー用の表、購入品、フランジのDXF、原寸のパイカット型紙、エンジンとの干渉、見積と作業票。"
+    "en": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
+    "it": "Ringhiere: controllo di altezze, aperture e carichi (indicativo). Documenti EN 1090, colate dei materiali, saldatori ed elenco saldature. Misure in cantiere da una foto, file STEP dei clienti, avanzamento dei pezzi con QR, fattura elettronica, preventivo web e realtà aumentata per la carpenteria. Sculture: tabella di piega, meno pezzi, dividi con un clic, ordine di saldatura. Tubi: raggio per ogni curva, colonne per la curvatubi, collettori a lunghezze uguali, misure di collettori e camere di espansione, dime. Aiuto › Note e limiti.",
+    "de": "Geländer: Prüfung von Höhen, Öffnungen und Lasten (Richtwert). EN-1090-Unterlagen, Chargen, Schweißer und Nahtliste. Aufmaß vor Ort aus einem Foto, STEP-Dateien der Kunden, Fortschritt der Teile mit QR, E-Rechnung, Web-Angebot und AR für den Metallbau. Skulpturen: Biegetabelle, weniger Teile, mit einem Klick teilen, Schweißfolge. Rohre: Radius je Bogen, Spalten für die Biegemaschine, Sammler mit gleichen Längen, Maße für Krümmer und Resonanzauspuff, Vorrichtungen. Hilfe › Hinweise und Grenzen.",
+    "fr": "Garde-corps : contrôle des hauteurs, ouvertures et charges (indicatif). Documents EN 1090, coulées, soudeurs et liste des soudures. Mesures sur chantier depuis une photo, fichiers STEP des clients, avancement des pièces par QR, facture électronique, devis web et réalité augmentée pour la métallerie. Sculptures : table de pliage, moins de pièces, diviser d'un clic, ordre de soudage. Tubes : rayon par coude, colonnes pour la cintreuse, collecteurs de même longueur, dimensions des collecteurs et chambres de détente, gabarits. Aide › Notes et limites.",
+    "es": "Barandillas: control de alturas, huecos y cargas (orientativo). Documentos EN 1090, coladas, soldadores y lista de soldaduras. Medidas en obra desde una foto, archivos STEP de clientes, avance de las piezas con QR, factura electrónica, presupuesto web y realidad aumentada para cerrajería. Esculturas: tabla de plegado, menos piezas, dividir con un clic, orden de soldadura. Tubos: radio por curva, columnas para la curvadora, colectores de igual longitud, medidas de colectores y cámaras de expansión, plantillas. Ayuda › Notas y límites.",
+    "pt": "Guarda-corpos: verificação de alturas, aberturas e cargas (indicativa). Documentos EN 1090, corridas, soldadores e lista de soldas. Medidas na obra a partir de foto, arquivos STEP dos clientes, andamento das peças com QR, fatura eletrônica, orçamento web e realidade aumentada para serralheria. Esculturas: tabela de dobra, menos peças, dividir com um clique, ordem de soldagem. Tubos: raio por curva, colunas para a curvadora, coletores de comprimentos iguais, medidas de coletores e câmaras de expansão, gabaritos. Ajuda › Notas e limites.",
+    "ja": "手すり：高さ、隙間、荷重のチェック（目安）。EN 1090の書類、ヒート番号、溶接士と溶接リスト。写真からの現場寸法、顧客のSTEPファイル、QRによる部品の進捗、電子請求書、金物のWeb見積とAR。彫刻：曲げ表、部品を減らす、クリックで分割、溶接順序。管：曲げごとの半径、ベンダー用の列、等長の集合管、エキマニとチャンバーの寸法、治具。ヘルプ › 注意事項と限界。"
   },
   "history": [
+    {
+      "date": "2026-12-09T22:55:35Z",
+      "version": "1.3.224",
+      "notes": {
+        "en": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
+        "it": "Ringhiere: controllo di altezze, aperture e carichi (indicativo). Documenti EN 1090, colate dei materiali, saldatori ed elenco saldature. Misure in cantiere da una foto, file STEP dei clienti, avanzamento dei pezzi con QR, fattura elettronica, preventivo web e realtà aumentata per la carpenteria. Sculture: tabella di piega, meno pezzi, dividi con un clic, ordine di saldatura. Tubi: raggio per ogni curva, colonne per la curvatubi, collettori a lunghezze uguali, misure di collettori e camere di espansione, dime. Aiuto › Note e limiti.",
+        "de": "Geländer: Prüfung von Höhen, Öffnungen und Lasten (Richtwert). EN-1090-Unterlagen, Chargen, Schweißer und Nahtliste. Aufmaß vor Ort aus einem Foto, STEP-Dateien der Kunden, Fortschritt der Teile mit QR, E-Rechnung, Web-Angebot und AR für den Metallbau. Skulpturen: Biegetabelle, weniger Teile, mit einem Klick teilen, Schweißfolge. Rohre: Radius je Bogen, Spalten für die Biegemaschine, Sammler mit gleichen Längen, Maße für Krümmer und Resonanzauspuff, Vorrichtungen. Hilfe › Hinweise und Grenzen.",
+        "fr": "Garde-corps : contrôle des hauteurs, ouvertures et charges (indicatif). Documents EN 1090, coulées, soudeurs et liste des soudures. Mesures sur chantier depuis une photo, fichiers STEP des clients, avancement des pièces par QR, facture électronique, devis web et réalité augmentée pour la métallerie. Sculptures : table de pliage, moins de pièces, diviser d'un clic, ordre de soudage. Tubes : rayon par coude, colonnes pour la cintreuse, collecteurs de même longueur, dimensions des collecteurs et chambres de détente, gabarits. Aide › Notes et limites.",
+        "es": "Barandillas: control de alturas, huecos y cargas (orientativo). Documentos EN 1090, coladas, soldadores y lista de soldaduras. Medidas en obra desde una foto, archivos STEP de clientes, avance de las piezas con QR, factura electrónica, presupuesto web y realidad aumentada para cerrajería. Esculturas: tabla de plegado, menos piezas, dividir con un clic, orden de soldadura. Tubos: radio por curva, columnas para la curvadora, colectores de igual longitud, medidas de colectores y cámaras de expansión, plantillas. Ayuda › Notas y límites.",
+        "pt": "Guarda-corpos: verificação de alturas, aberturas e cargas (indicativa). Documentos EN 1090, corridas, soldadores e lista de soldas. Medidas na obra a partir de foto, arquivos STEP dos clientes, andamento das peças com QR, fatura eletrônica, orçamento web e realidade aumentada para serralheria. Esculturas: tabela de dobra, menos peças, dividir com um clique, ordem de soldagem. Tubos: raio por curva, colunas para a curvadora, coletores de comprimentos iguais, medidas de coletores e câmaras de expansão, gabaritos. Ajuda › Notas e limites.",
+        "ja": "手すり：高さ、隙間、荷重のチェック（目安）。EN 1090の書類、ヒート番号、溶接士と溶接リスト。写真からの現場寸法、顧客のSTEPファイル、QRによる部品の進捗、電子請求書、金物のWeb見積とAR。彫刻：曲げ表、部品を減らす、クリックで分割、溶接順序。管：曲げごとの半径、ベンダー用の列、等長の集合管、エキマニとチャンバーの寸法、治具。ヘルプ › 注意事項と限界。"
+      }
+    },
     {
       "date": "2026-12-09T14:42:08Z",
       "version": "1.3.223",
@@ -518,28 +531,15 @@
         "pt": "Dobra à mão: os projetos novos têm linhas de dobra tracejadas cortadas só pelo feixe do laser (com pequenas pontes) no lugar de rasgos largos: dobram igual à mão, fecham-se ao dobrar e quase não se veem na escultura pronta. O tipo se escolhe em Dobra à mão; os projetos salvos antes mantêm os rasgos.",
         "ja": "手曲げ：新しいプロジェクトでは、幅のある長穴の代わりにレーザー光だけで切る破線（小さなブリッジ付き）の折り線になります。同じように手で折れ、折ると閉じて完成した彫刻ではほとんど目立ちません。種類は「手曲げ」で選べます。以前に保存したプロジェクトは長穴のままです。"
       }
-    },
-    {
-      "date": "2026-11-24T10:47:27Z",
-      "version": "1.3.181",
-      "notes": {
-        "en": "New: Package for sale (Assembly guide section, and File menu). One ZIP with what you can sell to other workshops instead of the finished sculpture: the DXF, a folding dossier with one drawing per piece (bends in red and blue, numbered in the suggested order, the pieces to weld on each edge), the assembly guide, an overview picture with one colour per piece, a product sheet and a manufacturing licence. The small picture in the assembly guide now shows the whole sculpture. 3D editing: Shift + click picks several corners (shown in green); dragging one of them moves them all together. Esc clears the choice.",
-        "it": "Novità: Pacchetto da vendere (sezione Guida di montaggio e menu File). Uno ZIP con ciò che puoi vendere ad altre officine al posto della scultura finita: il DXF, le schede di piegatura con un disegno per pezzo (pieghe in rosso e blu, numerate nell'ordine consigliato, i pezzi da saldare su ogni lato), la guida di montaggio, un'immagine d'insieme con un colore per pezzo, una scheda prodotto e una licenza di fabbricazione. Il riquadro piccolo della guida di montaggio ora mostra tutta la scultura. Modifica del 3D: Maiusc + clic sceglie più spigoli (in verde); trascinandone uno si muovono tutti insieme. Esc toglie la scelta.",
-        "de": "Neu: Verkaufspaket (Bereich Montageanleitung und Menü Datei). Ein ZIP mit dem, was du statt der fertigen Skulptur an andere Werkstätten verkaufen kannst: die DXF, eine Biegemappe mit einer Zeichnung pro Teil (Biegungen rot und blau, in empfohlener Reihenfolge nummeriert, die an jeder Kante anzuschweißenden Teile), die Montageanleitung, ein Übersichtsbild mit einer Farbe pro Teil, ein Produktblatt und eine Fertigungslizenz. Das kleine Bild in der Montageanleitung zeigt jetzt die ganze Skulptur. 3D-Bearbeitung: Umschalt + Klick wählt mehrere Ecken (grün); zieht man eine, bewegen sich alle zusammen. Esc hebt die Wahl auf.",
-        "fr": "Nouveau : Pack à vendre (section Guide d'assemblage et menu Fichier). Un ZIP avec ce que vous pouvez vendre à d'autres ateliers à la place de la sculpture finie : le DXF, un dossier de pliage avec un dessin par pièce (plis en rouge et bleu, numérotés dans l'ordre conseillé, les pièces à souder sur chaque bord), le guide d'assemblage, une vue d'ensemble avec une couleur par pièce, une fiche produit et une licence de fabrication. La petite image du guide d'assemblage montre maintenant toute la sculpture. Modification de la 3D : Maj + clic choisit plusieurs coins (en vert) ; en tirant l'un d'eux, tous bougent ensemble. Échap annule le choix.",
-        "es": "Novedad: Paquete para vender (sección Guía de montaje y menú Archivo). Un ZIP con lo que puedes vender a otros talleres en lugar de la escultura terminada: el DXF, un dosier de plegado con un dibujo por pieza (pliegues en rojo y azul, numerados en el orden aconsejado, las piezas que se sueldan en cada lado), la guía de montaje, una imagen de conjunto con un color por pieza, una ficha de producto y una licencia de fabricación. La imagen pequeña de la guía de montaje ahora muestra toda la escultura. Edición del 3D: Mayús + clic elige varias esquinas (en verde); al arrastrar una se mueven todas juntas. Esc quita la elección.",
-        "pt": "Novidade: Pacote para vender (seção Guia de montagem e menu Arquivo). Um ZIP com o que você pode vender a outras oficinas no lugar da escultura pronta: o DXF, um dossiê de dobra com um desenho por peça (dobras em vermelho e azul, numeradas na ordem sugerida, as peças a soldar em cada borda), o guia de montagem, uma imagem de conjunto com uma cor por peça, uma ficha de produto e uma licença de fabricação. A imagem pequena do guia de montagem agora mostra toda a escultura. Edição do 3D: Shift + clique escolhe vários cantos (em verde); arrastando um, movem-se todos juntos. Esc limpa a escolha.",
-        "ja": "新機能：販売用パッケージ（組立ガイドの項目とファイルメニュー）。完成した彫刻の代わりにほかの工房へ販売できるものを1つのZIPにまとめます：DXF、パーツごとの図の折り加工資料（折り線は赤と青、推奨の順番で番号付き、各辺に溶接するパーツ）、組立ガイド、パーツごとに色分けした全体図、製品シート、製作ライセンス。組立ガイドの小さな画像に彫刻全体が表示されるようになりました。 3D編集：Shift＋クリックで複数の角を選べます（緑色）。そのうち1つをドラッグするとすべて一緒に動きます。Escで選択を解除します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.223",
+    "version": "1.3.224",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "d2b15bd05eb751ed594378b5c668562e10480810483b77cab19731fa5549f542"
+        "sha256": "11ca8912e49fa3f8d64434a3c820c28e650933a817df50f1ee74a24c49115737"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "928999591eb958d4f51e62afd558edad33a6e8547cac59204ff3c5fe08e1284b"
+        "sha256": "b15b06494b63fcc716395277b5f1a323ad6bebb6047bd04ac8647b7fd41e6f9b"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "c58b72e423efd5e415a22087987749c8de0f9d2995ca83c0192273a656ced34a"
+          "sha256": "acc306807c492fe793bd4b6ce86d6bfeca3bdd0547645bf8ac71b5f7f9ffdc15"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "eb84e5c0de5dbcc5e604e3439ace4bcd4914c3715cb1e08cffce489d0ef57ed7"
+          "sha256": "b3a302787fb6e31a94f0d6206207dc1c6db4e36113e8b0e18550e2537bb8aaff"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "0fff76c3af6123b27a670127b44a4876a374e64f3e81ecf47d856f0803d821a4"
+          "sha256": "2b92528dc2bee171e2731280ccb7c4c3c9edd51b3055217839ca71d0d9e19a67"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "502a650f750668e31766c5ee32c0f1d9dedd53719e5809b72b84b01f39b76801"
+          "sha256": "56cb8b24e4d0b07eadf1b438c662b9743edc5cf99e010e26b42174973c79eeab"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "3b0431011615f1b0c3d8028b460776d20de8d257e5df34c547797c477451fd88"
+          "sha256": "498dee6602d856b82491dba794f5ca89164cd8c4e721694b6bd483d2490cd938"
         }
       ]
     }

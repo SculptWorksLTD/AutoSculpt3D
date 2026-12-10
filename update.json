@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.230",
-  "notes": "Railings along a stair: the handrail can go on level past the first and the last step (for example 300 mm), with the mitre cuts on the bisector, the extensions in the cutting list and the caps at the new ends.",
+  "latest": "1.3.231",
+  "notes": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
   "notes_i18n": {
-    "en": "Railings along a stair: the handrail can go on level past the first and the last step (for example 300 mm), with the mitre cuts on the bisector, the extensions in the cutting list and the caps at the new ends.",
-    "it": "Ringhiere lungo una scala: il corrimano può proseguire in piano oltre il primo e l'ultimo gradino (per esempio 300 mm), con i quartabuoni sulla bisettrice, le prolunghe nella distinta e i tappi alle nuove estremità.",
-    "de": "Geländer entlang einer Treppe: der Handlauf kann waagerecht über die erste und letzte Stufe hinausgehen (zum Beispiel 300 mm), mit Gehrungsschnitten auf der Winkelhalbierenden, den Verlängerungen in der Schnittliste und den Kappen an den neuen Enden.",
-    "fr": "Garde-corps le long d'un escalier : la main courante peut continuer à plat au-delà de la première et de la dernière marche (par exemple 300 mm), avec les coupes d'onglet sur la bissectrice, les prolongements dans la liste de débit et les embouts aux nouvelles extrémités.",
-    "es": "Barandillas a lo largo de una escalera: el pasamanos puede seguir en horizontal más allá del primer y último peldaño (por ejemplo 300 mm), con los ingletes en la bisectriz, las prolongaciones en la lista de corte y los tapones en los nuevos extremos.",
-    "pt": "Guarda-corpos ao longo de uma escada: o corrimão pode continuar na horizontal além do primeiro e do último degrau (por exemplo 300 mm), com as meias-esquadrias na bissetriz, os prolongamentos na lista de corte e as tampas nas novas pontas.",
-    "ja": "階段沿いの手すり：手すりを最初と最後の段より先へ水平に延ばせるようになりました（例：300 mm）。留め切りは二等分線上、延長部は切断リストに入り、キャップは新しい端に付きます。"
+    "en": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
+    "it": "Tubi: dopo una riduzione il tubo prosegue col diametro più piccolo — 3D, barre da ordinare, peso, pezzi e tubi da curvare (uno per diametro).",
+    "de": "Rohre: nach einer Reduzierung geht das Rohr mit dem kleineren Durchmesser weiter — 3D, zu bestellende Stangen, Gewicht, Teile und Biegerohre (eines je Durchmesser).",
+    "fr": "Tubes : après une réduction le tube continue avec le plus petit diamètre — 3D, barres à commander, poids, pièces et tubes à cintrer (un par diamètre).",
+    "es": "Tubos: después de una reducción el tubo sigue con el diámetro menor — 3D, barras a pedir, peso, piezas y tubos a curvar (uno por diámetro).",
+    "pt": "Tubos: depois de uma redução o tubo continua com o diâmetro menor — 3D, barras a encomendar, peso, peças e tubos a curvar (um por diâmetro).",
+    "ja": "パイプ：レデューサー以降は小さい径で続きます — 3D、注文する定尺材、重量、部材、曲げ管（径ごとに1本）。"
   },
   "history": [
+    {
+      "date": "2026-12-10T05:58:58Z",
+      "version": "1.3.231",
+      "notes": {
+        "en": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
+        "it": "Tubi: dopo una riduzione il tubo prosegue col diametro più piccolo — 3D, barre da ordinare, peso, pezzi e tubi da curvare (uno per diametro).",
+        "de": "Rohre: nach einer Reduzierung geht das Rohr mit dem kleineren Durchmesser weiter — 3D, zu bestellende Stangen, Gewicht, Teile und Biegerohre (eines je Durchmesser).",
+        "fr": "Tubes : après une réduction le tube continue avec le plus petit diamètre — 3D, barres à commander, poids, pièces et tubes à cintrer (un par diamètre).",
+        "es": "Tubos: después de una reducción el tubo sigue con el diámetro menor — 3D, barras a pedir, peso, piezas y tubos a curvar (uno por diámetro).",
+        "pt": "Tubos: depois de uma redução o tubo continua com o diâmetro menor — 3D, barras a encomendar, peso, peças e tubos a curvar (um por diâmetro).",
+        "ja": "パイプ：レデューサー以降は小さい径で続きます — 3D、注文する定尺材、重量、部材、曲げ管（径ごとに1本）。"
+      }
+    },
     {
       "date": "2026-12-10T03:52:36Z",
       "version": "1.3.230",
@@ -518,28 +531,15 @@
         "pt": "Guarda-corpos com portinhola (alto da escada, sacada, mezanino): escolha largura e posição; o corrimão para nos postes da portinhola, que fecha sozinha com a mola. Quatro guarda-corpos novos no catálogo; também em palavras.",
         "ja": "扉付き手すり(階段の上、バルコニー、中二階):幅と位置を選ぶと、手すりは扉の支柱で止まり、扉はばねで自動的に閉まります。カタログに新しい手すり 4 種。言葉でも依頼できます。"
       }
-    },
-    {
-      "date": "2026-11-25T22:45:29Z",
-      "version": "1.3.188",
-      "notes": {
-        "en": "Gates with a pedestrian gate beside them, swing or sliding: the program adds the third post, the leaf with hinges, lock, handles and closer, in the 3D, the lists and the order of work. Six new gates in the catalogue; \"driveway gate 4 m with a pedestrian gate\" works in words too. The parts of the pedestrian gate now have their names in the cutting list.",
-        "it": "Cancelli con cancelletto pedonale accanto, a battente o scorrevoli: il programma aggiunge il terzo pilastro, l'anta con cerniere, serratura, maniglie e chiudiporta, nel 3D, nelle liste e nell'ordine di costruzione. Sei cancelli nuovi nel catalogo; funziona anche a parole («cancello carraio scorrevole 4 m con pedonale»). I pezzi del cancelletto ora hanno il loro nome nella distinta di taglio.",
-        "de": "Tore mit Gartentür daneben, Dreh- oder Schiebetor: das Programm fügt den dritten Pfosten und den Flügel mit Bändern, Schloss, Griffen und Schließer hinzu, im 3D, in den Listen und in der Arbeitsfolge. Sechs neue Tore im Katalog; auch in Worten („Einfahrtstor 4 m mit Gartentür“). Die Teile der Gartentür haben jetzt ihren Namen in der Zuschnittliste.",
-        "fr": "Portails avec portillon à côté, battants ou coulissants : le programme ajoute le troisième poteau et le vantail avec paumelles, serrure, poignées et ferme-portail, en 3D, dans les listes et dans l'ordre de fabrication. Six nouveaux portails au catalogue ; aussi en mots (« portail 4 m avec portillon »). Les pièces du portillon ont maintenant leur nom dans la liste de débit.",
-        "es": "Puertas con puerta peatonal al lado, batientes o correderas: el programa añade el tercer poste y la hoja con bisagras, cerradura, manillas y cierrapuertas, en el 3D, en las listas y en el orden de fabricación. Seis puertas nuevas en el catálogo; también con palabras («puerta de garaje 4 m con puerta peatonal»). Las piezas de la puerta peatonal tienen ahora su nombre en la lista de corte.",
-        "pt": "Portões com portão de pedestre ao lado, de abrir ou de correr: o programa acrescenta o terceiro poste e a folha com dobradiças, fechadura, puxadores e mola, no 3D, nas listas e na ordem de fabricação. Seis portões novos no catálogo; também em palavras («portão de garagem 4 m com portão de pedestre»). As peças do portão de pedestre agora têm nome na lista de corte.",
-        "ja": "横に通用門付きの門扉(開き戸・引き戸):3 本目の支柱と、丁番・錠・取っ手・クローザー付きの扉を追加し、3D、各リスト、製作手順に反映します。カタログに新しい門扉 6 種。言葉でも依頼できます。通用門の部材は切断リストに名前が表示されるようになりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.230",
+    "version": "1.3.231",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "16e8692e9614117edb8d3e587ce8bbd84df0a93b0b84e101f188fe3e597e6045"
+        "sha256": "896ca03bd953cb4db70f4bdd1e2fe0e66c5f9715892d43cafbe9c055b80f6893"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "2bb6b3876a4c3a2c1238240cf0c17ce18e4645823ff1390ef9a9a19b29314e65"
+        "sha256": "ced2b33a8bb50db1ffa0b94a0e2cd9e110caa0435b0f6f3baf7b07ea8a699471"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "6d8b164e98ea637c8726c2052821a03037d473263751903c4946ce0624c5ed65"
+          "sha256": "480e8f402bb84e6afac31c3961280699df445819c9af897060f911f27b050448"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "6ac799c3bc2ae1af8bb77c83f1dfe8c85bf22057b53cf82c9741823232cb49c9"
+          "sha256": "3d40b8c2afc9d4277d1d9128fea559cdb31afe099bf9967d1c9680ecd6d859eb"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "6132579cd9a83d6799de8b68958e26079ddaa92b699c20be34412b450b85ce71"
+          "sha256": "188943e4150b153ab3989f156d0e9c0f5ebe1a2229a5f61c4c41c9f32fa50d79"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "7f7e87cb4fd2febf63fc82a4eb69ae46b3bdcfe34c8304ca6e246e0530249219"
+          "sha256": "01c5dd9598fdd8447732ad523d232801ced483b96700d6120cc30591ec72a521"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "67972ba297c9f5ea7cfdd846026fc1d0af1d3196c887515a3adb9546c11c5b84"
+          "sha256": "21882524e6df82c8d2581335cc3219cc4db4096dc7017ead0886357b4cbefe27"
         }
       ]
     }

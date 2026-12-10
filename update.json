@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.228",
-  "notes": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
+  "latest": "1.3.229",
+  "notes": "Metalwork: round posts and uprights that end on a round handrail are now cut as fish-mouths: the cutting list gives the saddle, the length to its tip and the 1:1 templates to print (PDF); a post bigger than the handrail gets a cap plate.",
   "notes_i18n": {
-    "en": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
-    "it": "Strumento nuovo: dima a bocca di pesce per tubi tondi (qualsiasi diametro, angolo e scostamento), stampata in scala 1:1 da avvolgere attorno al tubo, o in DXF per il laser tubo.",
-    "de": "Neues Werkzeug: Schablone für Rohrausschnitte an Rundrohren (beliebige Durchmesser, Winkel und Versatz), 1:1 gedruckt zum Umwickeln oder als DXF für den Rohrlaser.",
-    "fr": "Nouvel outil : gabarit en gueule de loup pour tubes ronds (tous diamètres, angle et décalage), imprimé à 1:1 pour l'enrouler autour du tube, ou en DXF pour le laser tube.",
-    "es": "Herramienta nueva: plantilla de boca de pez para tubos redondos (cualquier diámetro, ángulo y desplazamiento), impresa a escala 1:1 para envolver el tubo, o en DXF para el láser de tubo.",
-    "pt": "Ferramenta nova: gabarito boca de peixe para tubos redondos (qualquer diâmetro, ângulo e deslocamento), impresso em 1:1 para enrolar no tubo, ou em DXF para o laser de tubo.",
-    "ja": "新しいツール：丸管用フィッシュマウス型紙（任意の径・角度・軸ずれ）。原寸で印刷して管に巻くか、パイプレーザー用のDXFで出力。"
+    "en": "Metalwork: round posts and uprights that end on a round handrail are now cut as fish-mouths: the cutting list gives the saddle, the length to its tip and the 1:1 templates to print (PDF); a post bigger than the handrail gets a cap plate.",
+    "it": "Carpenteria: i montanti tondi che finiscono su un corrimano tondo ora sono tagliati a bocca di pesce: la distinta indica la sella, la lunghezza fino alla punta e le dime 1:1 da stampare (PDF); un montante più grosso del corrimano riceve una piastrina in testa.",
+    "de": "Metallbau: runde Pfosten, die an einem runden Handlauf enden, werden jetzt als Fischmaul ausgeklinkt: die Schnittliste nennt den Sattel, die Länge bis zur Spitze und die Schablonen 1:1 zum Drucken (PDF); ein Pfosten, der dicker als der Handlauf ist, bekommt eine Kappenplatte.",
+    "fr": "Serrurerie : les montants ronds qui finissent sur une main courante ronde sont maintenant coupés en gueule de loup : la liste de débit donne la selle, la longueur jusqu'à la pointe et les gabarits 1:1 à imprimer (PDF) ; un montant plus gros que la main courante reçoit une plaquette.",
+    "es": "Carpintería metálica: los montantes redondos que terminan en un pasamanos redondo se cortan ahora en boca de pez: la lista de corte indica la silla, la longitud hasta la punta y las plantillas 1:1 para imprimir (PDF); un montante más grueso que el pasamanos lleva una chapa en la cabeza.",
+    "pt": "Serralharia: os montantes redondos que terminam num corrimão redondo agora são cortados em boca de lobo: a lista de corte indica a sela, o comprimento até à ponta e os gabaritos 1:1 para imprimir (PDF); um montante mais grosso que o corrimão recebe uma chapinha na ponta.",
+    "ja": "金物：丸い手すりで終わる丸い支柱は鞍形（フィッシュマウス）に切断されるようになりました。切断リストに鞍形、先端までの長さ、印刷用の原寸型紙（PDF）が出ます。手すりより太い支柱には上端の当て板が付きます。"
   },
   "history": [
+    {
+      "date": "2026-12-10T01:54:22Z",
+      "version": "1.3.229",
+      "notes": {
+        "en": "Metalwork: round posts and uprights that end on a round handrail are now cut as fish-mouths: the cutting list gives the saddle, the length to its tip and the 1:1 templates to print (PDF); a post bigger than the handrail gets a cap plate.",
+        "it": "Carpenteria: i montanti tondi che finiscono su un corrimano tondo ora sono tagliati a bocca di pesce: la distinta indica la sella, la lunghezza fino alla punta e le dime 1:1 da stampare (PDF); un montante più grosso del corrimano riceve una piastrina in testa.",
+        "de": "Metallbau: runde Pfosten, die an einem runden Handlauf enden, werden jetzt als Fischmaul ausgeklinkt: die Schnittliste nennt den Sattel, die Länge bis zur Spitze und die Schablonen 1:1 zum Drucken (PDF); ein Pfosten, der dicker als der Handlauf ist, bekommt eine Kappenplatte.",
+        "fr": "Serrurerie : les montants ronds qui finissent sur une main courante ronde sont maintenant coupés en gueule de loup : la liste de débit donne la selle, la longueur jusqu'à la pointe et les gabarits 1:1 à imprimer (PDF) ; un montant plus gros que la main courante reçoit une plaquette.",
+        "es": "Carpintería metálica: los montantes redondos que terminan en un pasamanos redondo se cortan ahora en boca de pez: la lista de corte indica la silla, la longitud hasta la punta y las plantillas 1:1 para imprimir (PDF); un montante más grueso que el pasamanos lleva una chapa en la cabeza.",
+        "pt": "Serralharia: os montantes redondos que terminam num corrimão redondo agora são cortados em boca de lobo: a lista de corte indica a sela, o comprimento até à ponta e os gabaritos 1:1 para imprimir (PDF); um montante mais grosso que o corrimão recebe uma chapinha na ponta.",
+        "ja": "金物：丸い手すりで終わる丸い支柱は鞍形（フィッシュマウス）に切断されるようになりました。切断リストに鞍形、先端までの長さ、印刷用の原寸型紙（PDF）が出ます。手すりより太い支柱には上端の当て板が付きます。"
+      }
+    },
     {
       "date": "2026-12-10T00:04:58Z",
       "version": "1.3.228",
@@ -518,28 +531,15 @@
         "pt": "Cercas com portão de pedestre: escolha largura e posição (início, meio ou fim); o programa divide o resto em vãos e acrescenta dobradiças, fechadura, puxadores e mola, também no 3D, na lista de compras e na ordem de fabricação. Seis cercas novas no catálogo; também dá para pedir em palavras («cerca de 8 m com portão de pedestre»).",
         "ja": "通用門付きフェンス:幅と位置(始端・中央・終端)を選ぶと、残りをスパンに分け、丁番・錠・取っ手・クローザーを追加します(3D、買い物リスト、製作手順にも反映)。カタログに新しいフェンス 6 種。言葉でも依頼できます(「通用門付きフェンス 8 m」)。"
       }
-    },
-    {
-      "date": "2026-11-25T15:02:30Z",
-      "version": "1.3.186",
-      "notes": {
-        "en": "From a description, with Google Gemini: write or dictate what to sculpt, Gemini writes the prompt (you can read and change it), draws the pictures and the other three sides, and AutoSculpt 3D builds the 3D model. Metalwork jobs can be asked in words too, typed or dictated. New window grilles with one or two opening leaves, with hinges, lock and bolts. The model and photo searches have been removed.",
-        "it": "Da una descrizione, con Google Gemini: scrivi o detta cosa scolpire, Gemini scrive il prompt (puoi leggerlo e cambiarlo), disegna le immagini e gli altri tre lati e AutoSculpt 3D costruisce il modello 3D. Anche i lavori di carpenteria si possono chiedere a parole, scritte o dette. Nuove inferriate con una o due ante apribili, con cerniere, serratura e catenacci. Tolte le ricerche di modelli e di foto.",
-        "de": "Aus einer Beschreibung, mit Google Gemini: Schreiben oder diktieren Sie, was entstehen soll; Gemini schreibt den Prompt (Sie können ihn lesen und ändern), zeichnet die Bilder und die anderen drei Seiten, und AutoSculpt 3D erstellt das 3D-Modell. Auch Metallbauarbeiten lassen sich in Worten anfragen, getippt oder diktiert. Neue Fenstergitter mit einem oder zwei Öffnungsflügeln, mit Bändern, Schloss und Riegeln. Die Suche nach Modellen und Fotos wurde entfernt.",
-        "fr": "À partir d'une description, avec Google Gemini : écrivez ou dictez ce qu'il faut sculpter, Gemini écrit le prompt (vous pouvez le lire et le modifier), dessine les images et les trois autres côtés, et AutoSculpt 3D construit le modèle 3D. Les ouvrages de serrurerie peuvent aussi être demandés en mots, tapés ou dictés. Nouvelles grilles à un ou deux vantaux ouvrants, avec paumelles, serrure et verrous. Les recherches de modèles et de photos ont été retirées.",
-        "es": "Desde una descripción, con Google Gemini: escribe o dicta qué esculpir, Gemini escribe el prompt (puedes leerlo y cambiarlo), dibuja las imágenes y los otros tres lados, y AutoSculpt 3D construye el modelo 3D. Los trabajos de cerrajería también se pueden pedir con palabras, escritas o dictadas. Nuevas rejas con una o dos hojas abatibles, con bisagras, cerradura y pasadores. Se han quitado las búsquedas de modelos y de fotos.",
-        "pt": "A partir de uma descrição, com o Google Gemini: escreva ou dite o que esculpir, o Gemini escreve o prompt (você pode ler e mudar), desenha as imagens e os outros três lados, e o AutoSculpt 3D constrói o modelo 3D. Os trabalhos de serralheria também podem ser pedidos em palavras, digitadas ou ditadas. Novas grades com uma ou duas folhas de abrir, com dobradiças, fechadura e ferrolhos. As buscas de modelos e de fotos foram retiradas.",
-        "ja": "説明から、Google Gemini で:彫りたいものを入力または音声入力すると、Gemini がプロンプトを書き(読んで変更できます)、画像と他の 3 面を描き、AutoSculpt 3D が 3D モデルを作ります。金物工事も言葉で(入力または音声で)依頼できます。丁番・錠・フランス落とし付きの片開き/両開きの開閉式面格子を追加。モデルと写真の検索は削除しました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.228",
+    "version": "1.3.229",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "fa8dea8ca332464e60c01ab32bcfc00f73cea7f31075d1b0ed8a1eb520fcbfd5"
+        "sha256": "64274497d81f2e932d1d2e7b7745ddb25ed23552c586a976f42cca7ebb94b8a6"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "24af35a7ed0e263796ffc169d7fa0d6f57e3014b7b31594a1645266ac54a2f6a"
+        "sha256": "a1c4af89bc7211b7a7c8786af06274aa0b73d37d713e2600e2cdf3d4295415db"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "f2ef2df6f523b40faeb65555610be5c7a85d51d07a934bf4b40e1a239b260d6a"
+          "sha256": "b91df6f277c50a05331cc4e116da6069b482961faaac1512f258e08b6eb99ce9"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "06368b0412c9eca4256800f3cfdef740421f9b8f882add2dbede941651accbd8"
+          "sha256": "30a9e055286b47144edcb4a20f81768d490fc985803a5d1e4c5394458d7ffc91"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "f04d6b3eb9fa9a53adf119bbedd6e003a6e035c104aac44923d6ff1cf4538dc7"
+          "sha256": "c29eafb1c39cd434233e038cff20c5bc860a9c977b32d5d8ef4837a5ce8a3370"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "176d5ade125a4c9094685df048d9bc056c886115e6ecaae67cf8fcfb44ccfabc"
+          "sha256": "64ba4b4ee97013fa5a2663e1705cae1f2e92f5c6e439a48e9a8531cd579964e0"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "4370f20833d5103be42f0f149ed72ec73e47253807cc757eb0b7dd85c71e1dce"
+          "sha256": "83d6ed33d1b3cecfe92dcb32c58bef88bf21141519a41558d5c46211992d3d3c"
         }
       ]
     }

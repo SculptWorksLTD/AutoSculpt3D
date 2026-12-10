@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.227",
-  "notes": "Pipes and exhausts: silencers (round, oval), resonators, catalytic converters, reducers and flexible sections on the pipe; bought ones go in the shopping list, the ones made from sheet give the flat patterns to cut (shell, cones, perforated core) and their cost.",
+  "latest": "1.3.228",
+  "notes": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
   "notes_i18n": {
-    "en": "Pipes and exhausts: silencers (round, oval), resonators, catalytic converters, reducers and flexible sections on the pipe; bought ones go in the shopping list, the ones made from sheet give the flat patterns to cut (shell, cones, perforated core) and their cost.",
-    "it": "Tubi e scarichi: silenziatori (tondi, ovali), risuonatori, catalizzatori, riduzioni e tratti flessibili sul tubo; quelli comprati vanno nella lista da comprare, quelli fatti in lamiera danno gli sviluppi da tagliare (mantello, coni, anima forata) e il loro costo.",
-    "de": "Rohre und Auspuffe: Schalldämpfer (rund, oval), Resonatoren, Katalysatoren, Reduzierungen und Flexrohre am Rohr; gekaufte kommen in die Einkaufsliste, aus Blech gefertigte liefern die Abwicklungen zum Schneiden (Mantel, Kegel, gelochtes Innenrohr) und ihre Kosten.",
-    "fr": "Tubes et échappements : silencieux (ronds, ovales), résonateurs, catalyseurs, réductions et parties flexibles sur le tube ; achetés, ils vont dans la liste d'achats ; faits en tôle, ils donnent les développés à découper (enveloppe, cônes, tube perforé) et leur coût.",
-    "es": "Tubos y escapes: silenciadores (redondos, ovalados), resonadores, catalizadores, reducciones y tramos flexibles en el tubo; los comprados van a la lista de compra, los hechos de chapa dan los desarrollos a cortar (envolvente, conos, tubo perforado) y su coste.",
-    "pt": "Tubos e escapes: silenciadores (redondos, ovais), ressonadores, catalisadores, reduções e trechos flexíveis no tubo; os comprados vão para a lista de compras, os feitos de chapa dão as planificações a cortar (corpo, cones, tubo perfurado) e o seu custo.",
-    "ja": "管と排気：管にサイレンサー（丸型・楕円）、レゾネーター、触媒、レデューサー、フレキシブル管を配置。購入品は購入リストへ、板金製作品は切断用の展開図（外筒、コーン、多孔インナー管）と費用が出ます。"
+    "en": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
+    "it": "Strumento nuovo: dima a bocca di pesce per tubi tondi (qualsiasi diametro, angolo e scostamento), stampata in scala 1:1 da avvolgere attorno al tubo, o in DXF per il laser tubo.",
+    "de": "Neues Werkzeug: Schablone für Rohrausschnitte an Rundrohren (beliebige Durchmesser, Winkel und Versatz), 1:1 gedruckt zum Umwickeln oder als DXF für den Rohrlaser.",
+    "fr": "Nouvel outil : gabarit en gueule de loup pour tubes ronds (tous diamètres, angle et décalage), imprimé à 1:1 pour l'enrouler autour du tube, ou en DXF pour le laser tube.",
+    "es": "Herramienta nueva: plantilla de boca de pez para tubos redondos (cualquier diámetro, ángulo y desplazamiento), impresa a escala 1:1 para envolver el tubo, o en DXF para el láser de tubo.",
+    "pt": "Ferramenta nova: gabarito boca de peixe para tubos redondos (qualquer diâmetro, ângulo e deslocamento), impresso em 1:1 para enrolar no tubo, ou em DXF para o laser de tubo.",
+    "ja": "新しいツール：丸管用フィッシュマウス型紙（任意の径・角度・軸ずれ）。原寸で印刷して管に巻くか、パイプレーザー用のDXFで出力。"
   },
   "history": [
+    {
+      "date": "2026-12-10T00:04:58Z",
+      "version": "1.3.228",
+      "notes": {
+        "en": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
+        "it": "Strumento nuovo: dima a bocca di pesce per tubi tondi (qualsiasi diametro, angolo e scostamento), stampata in scala 1:1 da avvolgere attorno al tubo, o in DXF per il laser tubo.",
+        "de": "Neues Werkzeug: Schablone für Rohrausschnitte an Rundrohren (beliebige Durchmesser, Winkel und Versatz), 1:1 gedruckt zum Umwickeln oder als DXF für den Rohrlaser.",
+        "fr": "Nouvel outil : gabarit en gueule de loup pour tubes ronds (tous diamètres, angle et décalage), imprimé à 1:1 pour l'enrouler autour du tube, ou en DXF pour le laser tube.",
+        "es": "Herramienta nueva: plantilla de boca de pez para tubos redondos (cualquier diámetro, ángulo y desplazamiento), impresa a escala 1:1 para envolver el tubo, o en DXF para el láser de tubo.",
+        "pt": "Ferramenta nova: gabarito boca de peixe para tubos redondos (qualquer diâmetro, ângulo e deslocamento), impresso em 1:1 para enrolar no tubo, ou em DXF para o laser de tubo.",
+        "ja": "新しいツール：丸管用フィッシュマウス型紙（任意の径・角度・軸ずれ）。原寸で印刷して管に巻くか、パイプレーザー用のDXFで出力。"
+      }
+    },
     {
       "date": "2026-12-09T23:58:41Z",
       "version": "1.3.227",
@@ -518,28 +531,15 @@
         "pt": "A partir de uma descrição, com o Google Gemini: escreva ou dite o que esculpir, o Gemini escreve o prompt (você pode ler e mudar), desenha as imagens e os outros três lados, e o AutoSculpt 3D constrói o modelo 3D. Os trabalhos de serralheria também podem ser pedidos em palavras, digitadas ou ditadas. Novas grades com uma ou duas folhas de abrir, com dobradiças, fechadura e ferrolhos. As buscas de modelos e de fotos foram retiradas.",
         "ja": "説明から、Google Gemini で:彫りたいものを入力または音声入力すると、Gemini がプロンプトを書き(読んで変更できます)、画像と他の 3 面を描き、AutoSculpt 3D が 3D モデルを作ります。金物工事も言葉で(入力または音声で)依頼できます。丁番・錠・フランス落とし付きの片開き/両開きの開閉式面格子を追加。モデルと写真の検索は削除しました。"
       }
-    },
-    {
-      "date": "2026-11-24T18:05:04Z",
-      "version": "1.3.185",
-      "notes": {
-        "en": "SculptLock now holds the inner seams too: there the tooth is at the tip of the tab, is bent up square and comes out of a slit in the neighbouring piece, to be hammered flat like the others. Far fewer seams are left needing a spot of weld.",
-        "it": "SculptLock ora tiene anche le giunzioni interne: lì il dente sta in punta alla linguetta, si piega a squadra ed esce da una fessura del pezzo vicino, poi si ribatte come gli altri. Restano molte meno giunzioni da fissare con un punto di saldatura.",
-        "de": "SculptLock hält jetzt auch die Innennähte: dort sitzt der Zahn an der Spitze der Lasche, wird rechtwinklig gebogen, kommt aus einem Schlitz des Nachbarteils und wird wie die anderen flach geklopft. Viel weniger Nähte brauchen noch einen Schweißpunkt.",
-        "fr": "SculptLock tient maintenant aussi les jointures rentrantes : la dent est au bout de la languette, se plie à l'équerre, sort par une fente de la pièce voisine et se rabat comme les autres. Beaucoup moins de jointures demandent encore un point de soudure.",
-        "es": "SculptLock ahora sujeta también las uniones interiores: allí el diente va en la punta de la pestaña, se dobla a escuadra, sale por una ranura de la pieza vecina y se remacha como los demás. Quedan muchas menos uniones que necesiten un punto de soldadura.",
-        "pt": "O SculptLock agora segura também as juntas internas: ali o dente fica na ponta da aba, é dobrado no esquadro, sai por uma fenda da peça vizinha e é rebatido como os outros. Sobram bem menos juntas que precisam de um ponto de solda.",
-        "ja": "SculptLock が内側の継ぎ目にも対応しました。そこでは爪がタブの先端にあり、直角に曲げると隣の部品の切れ込みから出てくるので、ほかと同じように叩いて倒します。点溶接が必要な継ぎ目が大幅に減りました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.227",
+    "version": "1.3.228",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "679ebdb18d4969cfed5f46a41eaa5b0a6b0e107d4cfb356f1639c67fbf689b60"
+        "sha256": "fa8dea8ca332464e60c01ab32bcfc00f73cea7f31075d1b0ed8a1eb520fcbfd5"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "83d2e0c25598c294614a1f71d30c688952656dd9452bd1c7ca5f524358900e0f"
+        "sha256": "24af35a7ed0e263796ffc169d7fa0d6f57e3014b7b31594a1645266ac54a2f6a"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "b932f8c0ad89048ec5e5c3e35b9fdfc08273fcf77f10a697edabd2fbb93d55cc"
+          "sha256": "f2ef2df6f523b40faeb65555610be5c7a85d51d07a934bf4b40e1a239b260d6a"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "d849b48a695077d0750ec3c56ad212024ff27a759bfca13281981d4621376958"
+          "sha256": "06368b0412c9eca4256800f3cfdef740421f9b8f882add2dbede941651accbd8"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "2a43d9f93aaac1ec65cc99f468856dc6a88a56e46f39dddcd085e688f3acb23c"
+          "sha256": "f04d6b3eb9fa9a53adf119bbedd6e003a6e035c104aac44923d6ff1cf4538dc7"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "4a3a02f93d8be84153e020137ae04e16aec51f088cbc84601ea17fd41c85a984"
+          "sha256": "176d5ade125a4c9094685df048d9bc056c886115e6ecaae67cf8fcfb44ccfabc"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "c98c99d78882cd29120e957d19c6710e9645fcd6f27d5e54ffee19e502619fdc"
+          "sha256": "4370f20833d5103be42f0f149ed72ec73e47253807cc757eb0b7dd85c71e1dce"
         }
       ]
     }

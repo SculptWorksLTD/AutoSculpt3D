@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.233",
-  "notes": "Metalwork: more warnings fix themselves with one click — the comfortable going for a stair, and bar gaps back to 100 mm on gates, fences and railings.",
+  "latest": "1.3.234",
+  "notes": "Metalwork: five more warnings fix themselves with one click — gap under cantilever and folding gates, railing height, bar gaps on grilles, stair width.",
   "notes_i18n": {
-    "en": "Metalwork: more warnings fix themselves with one click — the comfortable going for a stair, and bar gaps back to 100 mm on gates, fences and railings.",
-    "it": "Carpenteria: altri avvisi si correggono con un clic — la pedata comoda per le scale e lo spazio tra le barre riportato a 100 mm su cancelli, recinzioni e ringhiere.",
-    "de": "Metallbau: weitere Hinweise lassen sich mit einem Klick beheben – der bequeme Auftritt für Treppen und Stababstände zurück auf 100 mm bei Toren, Zäunen und Geländern.",
-    "fr": "Serrurerie : d'autres avertissements se corrigent en un clic — le giron confortable des escaliers et l'écart entre barreaux ramené à 100 mm sur portails, clôtures et garde-corps.",
-    "es": "Cerrajería: más avisos se corrigen con un clic — la huella cómoda de las escaleras y el hueco entre barrotes vuelto a 100 mm en cancelas, vallas y barandillas.",
-    "pt": "Serralharia: mais avisos corrigem-se com um clique — o piso confortável das escadas e o espaço entre barras de volta a 100 mm em portões, vedações e guarda-corpos.",
-    "ja": "金物：さらに多くの警告がワンクリックで直せます — 階段の楽な踏面、門・フェンス・手すりの格子間隔を100 mmに。"
+    "en": "Metalwork: five more warnings fix themselves with one click — gap under cantilever and folding gates, railing height, bar gaps on grilles, stair width.",
+    "it": "Carpenteria: altri cinque avvisi si correggono con un clic — luce sotto i cancelli autoportanti e a libro, altezza delle ringhiere, spazio tra le barre delle inferriate, larghezza delle scale.",
+    "de": "Metallbau: fünf weitere Hinweise lassen sich mit einem Klick beheben – Bodenfreiheit bei freitragenden und Falttoren, Geländerhöhe, Stababstand bei Gittern, Treppenbreite.",
+    "fr": "Serrurerie : cinq autres avertissements se corrigent en un clic — garde au sol des portails autoportants et pliants, hauteur des garde-corps, écart des barreaux des grilles, largeur des escaliers.",
+    "es": "Cerrajería: otros cinco avisos se corrigen con un clic — hueco bajo las cancelas autoportantes y plegables, altura de barandillas, hueco entre barrotes de rejas, ancho de escaleras.",
+    "pt": "Serralharia: mais cinco avisos corrigem-se com um clique — folga sob portões autoportantes e de fole, altura dos guarda-corpos, espaço entre barras das grades, largura das escadas.",
+    "ja": "金物：さらに5つの警告がワンクリックで直せます — 片持ち門・折りたたみ門の地面とのすき間、手すりの高さ、格子の間隔、階段の幅。"
   },
   "history": [
+    {
+      "date": "2026-12-10T09:53:01Z",
+      "version": "1.3.234",
+      "notes": {
+        "en": "Metalwork: five more warnings fix themselves with one click — gap under cantilever and folding gates, railing height, bar gaps on grilles, stair width.",
+        "it": "Carpenteria: altri cinque avvisi si correggono con un clic — luce sotto i cancelli autoportanti e a libro, altezza delle ringhiere, spazio tra le barre delle inferriate, larghezza delle scale.",
+        "de": "Metallbau: fünf weitere Hinweise lassen sich mit einem Klick beheben – Bodenfreiheit bei freitragenden und Falttoren, Geländerhöhe, Stababstand bei Gittern, Treppenbreite.",
+        "fr": "Serrurerie : cinq autres avertissements se corrigent en un clic — garde au sol des portails autoportants et pliants, hauteur des garde-corps, écart des barreaux des grilles, largeur des escaliers.",
+        "es": "Cerrajería: otros cinco avisos se corrigen con un clic — hueco bajo las cancelas autoportantes y plegables, altura de barandillas, hueco entre barrotes de rejas, ancho de escaleras.",
+        "pt": "Serralharia: mais cinco avisos corrigem-se com um clique — folga sob portões autoportantes e de fole, altura dos guarda-corpos, espaço entre barras das grades, largura das escadas.",
+        "ja": "金物：さらに5つの警告がワンクリックで直せます — 片持ち門・折りたたみ門の地面とのすき間、手すりの高さ、格子の間隔、階段の幅。"
+      }
+    },
     {
       "date": "2026-12-10T07:51:49Z",
       "version": "1.3.233",
@@ -518,28 +531,15 @@
         "pt": "Serralheria: novo «Configurar passo a passo» — escolha o que construir (portão, grade para porta, cerca, escada…), como abre e de que lado ficam as dobradiças, as medidas, e um guia leva você por enchimento, acessórios, perfis, material e fixação. Cada lista de perfis aceita qualquer medida («Outra medida…»). Portões e cercas podem ter chapa embaixo. Corrigido: na 1.3.191 mesas e bancos perdiam a escolha do tampo.",
         "ja": "金属加工：新しい「ステップごとに設定」— 作るもの（門扉、ドア用格子、フェンス、階段…）、開き方と丁番の側、寸法を選ぶと、充填・付属品・形材・材料・固定を順に案内します。各形材リストで任意のサイズを入力可能（「その他のサイズ…」）。門扉とフェンスに下部の板を追加。修正：1.3.191 でテーブルとベンチの天板の選択が失われていた問題。"
       }
-    },
-    {
-      "date": "2026-11-26T10:15:31Z",
-      "version": "1.3.191",
-      "notes": {
-        "en": "Swing gates can now have an arched top (higher in the middle) or a dipped one (lower in the middle): the top rails are pieces to roll with their radius, stiles and bars reach the curve with the right cut, also with spear tips. New catalogue group «Arched or dipped».",
-        "it": "I cancelli a battente possono avere la parte alta ad arco (più alta al centro) o a gola (più bassa al centro): i traversi alti diventano pezzi da calandrare con il loro raggio, montanti e barre arrivano sulla curva con il taglio giusto, anche con le punte a lancia. Nuovo gruppo nel catalogo «Ad arco o a gola».",
-        "de": "Drehtore können jetzt oben einen Bogen (in der Mitte höher) oder eine eingezogene Form (in der Mitte tiefer) haben: die oberen Riegel werden mit ihrem Radius gebogen, Pfosten und Stäbe enden mit dem richtigen Schnitt auf der Kurve, auch mit Lanzenspitzen. Neue Katalog-Gruppe «Bogen oder eingezogen».",
-        "fr": "Les portails battants peuvent avoir un haut cintré (plus haut au milieu) ou en chapeau inversé (plus bas au milieu) : les traverses hautes sont des pièces à cintrer avec leur rayon, montants et barreaux arrivent sur la courbe avec la bonne coupe, même avec des pointes de lance. Nouveau groupe au catalogue.",
-        "es": "Las cancelas batientes pueden tener la parte superior en arco (más alta en el centro) o invertida (más baja en el centro): los travesaños superiores son piezas a curvar con su radio, montantes y barrotes llegan a la curva con el corte correcto, también con puntas de lanza. Nuevo grupo en el catálogo.",
-        "pt": "Os portões de abrir podem ter o topo em arco (mais alto no meio) ou invertido (mais baixo no meio): as travessas superiores são peças a calandrar com o seu raio, montantes e barras chegam à curva com o corte certo, também com pontas de lança. Novo grupo no catálogo.",
-        "ja": "開き戸門扉の上部をアーチ（中央が高い）または逆アーチ（中央が低い）にできるようになりました。上枠は半径付きの曲げ部材になり、縦枠とバーは正しい切断で曲線に届きます（槍先付きでも）。カタログに新しいグループを追加。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.233",
+    "version": "1.3.234",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "976a2812791137d4c351824677b11a9108fef538892c2f2a847961fd5cd161de"
+        "sha256": "f89bebc6537b91cfd1e4d55490b1530f3c85a8f298a06527e9865832f4f67ac9"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "65c10b255922d1300f127098c56f41a152c2fbab9d77dc1f8e9d421f6dd3ce44"
+        "sha256": "aa01f77304b423cc6a62399674f7b2ff9bd9fc7ea1898ab536e584ffa74c2508"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "16326fd83473ea85afedc8b34a3b41cb644bf45200c4da07f3c9d43ff24f0461"
+          "sha256": "66b01db511a96cce6396d9933ab9693855a6879f5cc1a750013e17e28d745f9c"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "f43cbea56ec2cc85a42ff431a8e0ca16dc9eb0446d01563b53a75bd5df9bb9f2"
+          "sha256": "f45f651bede4f1864e44a0fe2b2872d191b0c1eaa404b3097db578542dd37706"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "cfe87383f883bdf0f317a40f0d5f59588a351ffe43f0105351a1be7621b34906"
+          "sha256": "34ccf12e383dcc108f0c29a1ee2c5c8d4b72633b4304fc2355f01b3d11b4d7fc"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "3916a16e65f96f0e81c071a27ec8fe95cfea665e64dd87a42cae8bab373a099f"
+          "sha256": "e6cf2a2fd820dc2056812f66b20df637d93376b656f4e3c82ee556e4ff133f26"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "13bd08f3b8dafaeffa5108ca1e81908ef0a47e1097d2cc3454ff7291cf97ec5e"
+          "sha256": "55845643cd73ad13e2818d0f453a5e630623e2b6e99911043e27232b34075a44"
         }
       ]
     }

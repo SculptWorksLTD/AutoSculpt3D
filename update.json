@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.236",
-  "notes": "Pipes and exhausts: when two bends overlap, the program now gives the largest radius that fits (a library bend for mandrel bends) and applies it with one click.",
+  "latest": "1.3.237",
+  "notes": "Pipes and exhausts: when a straight is too short for the bender to grip, the program now gives the radius that leaves it room and applies it with one click.",
   "notes_i18n": {
-    "en": "Pipes and exhausts: when two bends overlap, the program now gives the largest radius that fits (a library bend for mandrel bends) and applies it with one click.",
-    "it": "Tubi e scarichi: quando due curve si sovrappongono, il programma indica il raggio più grande che ci sta (una curva di libreria per le curve a mandrino) e lo applica con un clic.",
-    "de": "Rohre und Auspuffanlagen: Wenn sich zwei Bögen überschneiden, nennt das Programm den größten Radius, der passt (bei Dornbögen einen Bogen aus der Bibliothek), und übernimmt ihn mit einem Klick.",
-    "fr": "Tubes et échappements : quand deux coudes se chevauchent, le programme indique le plus grand rayon qui tient (un coude de la bibliothèque pour les coudes cintrés sur mandrin) et l'applique d'un clic.",
-    "es": "Tubos y escapes: cuando dos curvas se solapan, el programa indica el radio más grande que cabe (una curva de biblioteca para las curvas con mandril) y lo aplica con un clic.",
-    "pt": "Tubos e escapamentos: quando duas curvas se sobrepõem, o programa indica o maior raio que cabe (uma curva da biblioteca para curvas com mandril) e o aplica com um clique.",
-    "ja": "パイプと排気管：2つの曲げが重なると、収まる最大の半径（マンドレル曲げではライブラリの曲げ）を示し、ワンクリックで適用します。"
+    "en": "Pipes and exhausts: when a straight is too short for the bender to grip, the program now gives the radius that leaves it room and applies it with one click.",
+    "it": "Tubi e scarichi: quando un tratto è troppo corto perché la curvatubi lo afferri, il programma indica il raggio che le lascia spazio e lo applica con un clic.",
+    "de": "Rohre und Auspuffanlagen: Wenn ein gerades Stück für die Biegemaschine zu kurz ist, nennt das Programm den Radius, der ihr Platz lässt, und übernimmt ihn mit einem Klick.",
+    "fr": "Tubes et échappements : quand une partie droite est trop courte pour la cintreuse, le programme indique le rayon qui lui laisse la place et l'applique d'un clic.",
+    "es": "Tubos y escapes: cuando un tramo recto es demasiado corto para que la curvadora lo sujete, el programa indica el radio que le deja espacio y lo aplica con un clic.",
+    "pt": "Tubos e escapamentos: quando um trecho reto é curto demais para a curvadora segurar, o programa indica o raio que lhe deixa espaço e o aplica com um clique.",
+    "ja": "パイプと排気管：直線部がベンダーでつかむには短すぎるとき、余裕ができる半径を示し、ワンクリックで適用します。"
   },
   "history": [
+    {
+      "date": "2026-12-10T15:59:04Z",
+      "version": "1.3.237",
+      "notes": {
+        "en": "Pipes and exhausts: when a straight is too short for the bender to grip, the program now gives the radius that leaves it room and applies it with one click.",
+        "it": "Tubi e scarichi: quando un tratto è troppo corto perché la curvatubi lo afferri, il programma indica il raggio che le lascia spazio e lo applica con un clic.",
+        "de": "Rohre und Auspuffanlagen: Wenn ein gerades Stück für die Biegemaschine zu kurz ist, nennt das Programm den Radius, der ihr Platz lässt, und übernimmt ihn mit einem Klick.",
+        "fr": "Tubes et échappements : quand une partie droite est trop courte pour la cintreuse, le programme indique le rayon qui lui laisse la place et l'applique d'un clic.",
+        "es": "Tubos y escapes: cuando un tramo recto es demasiado corto para que la curvadora lo sujete, el programa indica el radio que le deja espacio y lo aplica con un clic.",
+        "pt": "Tubos e escapamentos: quando um trecho reto é curto demais para a curvadora segurar, o programa indica o raio que lhe deixa espaço e o aplica com um clique.",
+        "ja": "パイプと排気管：直線部がベンダーでつかむには短すぎるとき、余裕ができる半径を示し、ワンクリックで適用します。"
+      }
+    },
     {
       "date": "2026-12-10T13:58:37Z",
       "version": "1.3.236",
@@ -518,28 +531,15 @@
         "pt": "A partir de uma descrição, agora as três vistas da imagem são usadas: com uma chave online, o serviço que lê todas é escolhido primeiro; o motor deste computador constrói pela frente e depois corrige o modelo com as silhuetas de perfil e de três quartos (proporções e contorno).",
         "ja": "説明からの作成で、画像の3つのビューをすべて使うようになりました。オンラインのキーがあれば3つすべてを読むサービスを優先し、このコンピューターのエンジンは正面から作成した後、側面と斜めのシルエットでモデル(比率と輪郭)を補正します。"
       }
-    },
-    {
-      "date": "2026-11-26T12:34:21Z",
-      "version": "1.3.194",
-      "notes": {
-        "en": "From a description: Google Gemini now follows your reference sheet — one picture with the subject seen from the side, three-quarter and front, on white, in uniform grey — symmetric or not as you choose. The program splits the picture into its three views for the 3D model.",
-        "it": "Da una descrizione: Google Gemini ora segue la tua scheda di riferimento — un'unica immagine con il soggetto di profilo, di tre quarti e di fronte, su fondo bianco, in grigio uniforme — simmetrica o no come scegli. Il programma divide l'immagine nelle tre viste per il modello 3D.",
-        "de": "Aus einer Beschreibung: Google Gemini folgt jetzt deinem Referenzblatt — ein Bild mit dem Motiv von der Seite, im Dreiviertelprofil und von vorne, auf Weiß, in gleichmäßigem Grau — symmetrisch oder nicht, wie du wählst. Das Programm teilt das Bild für das 3D-Modell in seine drei Ansichten.",
-        "fr": "À partir d'une description : Google Gemini suit maintenant votre fiche de référence — une seule image avec le sujet de profil, de trois quarts et de face, sur fond blanc, en gris uniforme — symétrique ou non selon votre choix. Le programme découpe l'image en ses trois vues pour le modèle 3D.",
-        "es": "Desde una descripción: Google Gemini ahora sigue tu hoja de referencia — una sola imagen con el sujeto de perfil, de tres cuartos y de frente, sobre blanco, en gris uniforme — simétrica o no, como elijas. El programa divide la imagen en sus tres vistas para el modelo 3D.",
-        "pt": "A partir de uma descrição: o Google Gemini agora segue a sua folha de referência — uma única imagem com o tema de perfil, de três quartos e de frente, sobre branco, em cinza uniforme — simétrica ou não, como escolher. O programa divide a imagem em suas três vistas para o modelo 3D.",
-        "ja": "説明から作成：Google Gemini があなたの参照シートに従うようになりました。対象を横・斜め・正面から描いた1枚の画像（白背景、均一なグレー）で、対称・非対称を選べます。プログラムが画像を3つのビューに分けて3Dモデルに使います。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.236",
+    "version": "1.3.237",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "9a8eebe27d3be409a8380889168ecf4fc3a32d75b8feb5cdf3628da3ef9c00c4"
+        "sha256": "c306dfec4e2b3048e9025891085df588dc6738a06658c7c061b5b786ff94d57e"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "3d59516b871a8da1c4a13cee51998ca9af9d9823ba2b996d2646b02bdd7a9a7c"
+        "sha256": "3ea7cc573aa4b05cdfc0327b46ec5a492a9c9ef619d2f9fb2c7b862bb36627f1"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "ddbdf1e93aa04ac3d9530cee9d5d982a5ff24ffdd2ad2e624aec167f864ba42f"
+          "sha256": "09acb68b1b8b7fbc58e16d64e9276413e933ce279e5d0d3ea3438b224dfbe98d"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "ad23f419805dee7fab984b86f20e2d21636215c99a670292ebcafbe06e653023"
+          "sha256": "e2527a2a90661238e97e3dd56cb3d3a55bbbb1d39bc6526e43bf1bcecd651e49"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "8483f918eb363fbe558efb77b5f5c4f3ff5391d053f28a5314651653255f8259"
+          "sha256": "10574b2a86e79acb540ec2eeffb0e40f1d9db85500702d599433568b6757a438"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "96a61381beeb8b37503f63fb84f4ef2528206ffd9c8fcbcf43ad2c2099af0b20"
+          "sha256": "af5d231f5d57241ca4dfefa2ebe42ffcf41912138f7093d9aae625130133686e"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "987842f3913a5d2f8a351e462aa84e97ba0ee8877c76431b4c06f1781430006b"
+          "sha256": "1f86cd9d139e1a187a34f3e183645ecff7465ef114e4645a62d001519ebc90eb"
         }
       ]
     }

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.231",
-  "notes": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
+  "latest": "1.3.232",
+  "notes": "Swing gates on a rising drive: give the rise where the leaves open and the program tells you how high the leaves must clear the ground, with one click to use it.",
   "notes_i18n": {
-    "en": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
-    "it": "Tubi: dopo una riduzione il tubo prosegue col diametro più piccolo — 3D, barre da ordinare, peso, pezzi e tubi da curvare (uno per diametro).",
-    "de": "Rohre: nach einer Reduzierung geht das Rohr mit dem kleineren Durchmesser weiter — 3D, zu bestellende Stangen, Gewicht, Teile und Biegerohre (eines je Durchmesser).",
-    "fr": "Tubes : après une réduction le tube continue avec le plus petit diamètre — 3D, barres à commander, poids, pièces et tubes à cintrer (un par diamètre).",
-    "es": "Tubos: después de una reducción el tubo sigue con el diámetro menor — 3D, barras a pedir, peso, piezas y tubos a curvar (uno por diámetro).",
-    "pt": "Tubos: depois de uma redução o tubo continua com o diâmetro menor — 3D, barras a encomendar, peso, peças e tubos a curvar (um por diâmetro).",
-    "ja": "パイプ：レデューサー以降は小さい径で続きます — 3D、注文する定尺材、重量、部材、曲げ管（径ごとに1本）。"
+    "en": "Swing gates on a rising drive: give the rise where the leaves open and the program tells you how high the leaves must clear the ground, with one click to use it.",
+    "it": "Cancelli a battente su un vialetto in salita: indica la pendenza dove si aprono le ante e il programma dice quanto devono stare alte da terra, con un clic per usarlo.",
+    "de": "Drehtore auf ansteigender Zufahrt: Steigung im Öffnungsbereich angeben, das Programm sagt, wie hoch die Flügel über dem Boden sein müssen – mit einem Klick übernehmen.",
+    "fr": "Portails battants sur une allée en montée : indiquez la pente là où s'ouvrent les vantaux et le programme dit à quelle hauteur du sol ils doivent être, en un clic.",
+    "es": "Cancelas batientes en un acceso en subida: indica la pendiente donde se abren las hojas y el programa dice a qué altura del suelo deben estar, con un clic.",
+    "pt": "Portões de abrir numa entrada a subir: indique a inclinação onde as folhas abrem e o programa diz a que altura do chão devem ficar, com um clique.",
+    "ja": "上り坂の開き門：扉が開く範囲の勾配を入れると、地面からの必要な高さを表示し、ワンクリックで設定できます。"
   },
   "history": [
+    {
+      "date": "2026-12-10T06:05:19Z",
+      "version": "1.3.232",
+      "notes": {
+        "en": "Swing gates on a rising drive: give the rise where the leaves open and the program tells you how high the leaves must clear the ground, with one click to use it.",
+        "it": "Cancelli a battente su un vialetto in salita: indica la pendenza dove si aprono le ante e il programma dice quanto devono stare alte da terra, con un clic per usarlo.",
+        "de": "Drehtore auf ansteigender Zufahrt: Steigung im Öffnungsbereich angeben, das Programm sagt, wie hoch die Flügel über dem Boden sein müssen – mit einem Klick übernehmen.",
+        "fr": "Portails battants sur une allée en montée : indiquez la pente là où s'ouvrent les vantaux et le programme dit à quelle hauteur du sol ils doivent être, en un clic.",
+        "es": "Cancelas batientes en un acceso en subida: indica la pendiente donde se abren las hojas y el programa dice a qué altura del suelo deben estar, con un clic.",
+        "pt": "Portões de abrir numa entrada a subir: indique a inclinação onde as folhas abrem e o programa diz a que altura do chão devem ficar, com um clique.",
+        "ja": "上り坂の開き門：扉が開く範囲の勾配を入れると、地面からの必要な高さを表示し、ワンクリックで設定できます。"
+      }
+    },
     {
       "date": "2026-12-10T05:58:58Z",
       "version": "1.3.231",
@@ -518,28 +531,15 @@
         "pt": "Portões e cercas de barras verticais podem ter pontas de lança ou esferas: a travessa superior é furada e as ponteiras aparecem no 3D, na lista de corte e na lista de compras. Novos grupos no catálogo e descrições como «cerca com pontas de lança».",
         "ja": "縦格子の門扉とフェンスに槍先またはボールを付けられるようになりました。上枠に穴をあけ、先端飾りは 3D、切断リスト、買い物リストに表示されます。カタログの新しいグループと「槍先付きフェンス」のような説明に対応。"
       }
-    },
-    {
-      "date": "2026-11-25T23:00:44Z",
-      "version": "1.3.189",
-      "notes": {
-        "en": "Railings with a gate (top of a stair, balcony, mezzanine): choose width and position; the handrail stops at the gate posts and the gate closes by itself with its spring. Four new railings in the catalogue; \"railing 4 m with a gate\" works in words too.",
-        "it": "Ringhiere con cancelletto (in cima a una scala, su un balcone o un soppalco): scegli larghezza e posizione; il corrimano si ferma ai pilastri del cancelletto, che si chiude da solo con la molla. Quattro ringhiere nuove nel catalogo; funziona anche a parole («ringhiera di 4 metri con cancelletto»).",
-        "de": "Geländer mit Tür (oben an der Treppe, Balkon, Bühne): Breite und Lage wählen; der Handlauf endet an den Türpfosten und die Tür schließt von selbst mit ihrer Feder. Vier neue Geländer im Katalog; auch in Worten.",
-        "fr": "Garde-corps avec portillon (haut d'escalier, balcon, mezzanine) : choisissez largeur et position ; la main courante s'arrête aux poteaux du portillon, qui se ferme seul avec son ressort. Quatre nouveaux garde-corps au catalogue ; aussi en mots.",
-        "es": "Barandillas con portilla (arriba de una escalera, balcón, altillo): elige ancho y posición; el pasamanos se detiene en los postes de la portilla, que se cierra sola con su muelle. Cuatro barandillas nuevas en el catálogo; también con palabras.",
-        "pt": "Guarda-corpos com portinhola (alto da escada, sacada, mezanino): escolha largura e posição; o corrimão para nos postes da portinhola, que fecha sozinha com a mola. Quatro guarda-corpos novos no catálogo; também em palavras.",
-        "ja": "扉付き手すり(階段の上、バルコニー、中二階):幅と位置を選ぶと、手すりは扉の支柱で止まり、扉はばねで自動的に閉まります。カタログに新しい手すり 4 種。言葉でも依頼できます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.231",
+    "version": "1.3.232",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "896ca03bd953cb4db70f4bdd1e2fe0e66c5f9715892d43cafbe9c055b80f6893"
+        "sha256": "87ec57805851b9064d0c661aca01f4a9f0d3263ab6858608f104e4e7c75b3575"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "ced2b33a8bb50db1ffa0b94a0e2cd9e110caa0435b0f6f3baf7b07ea8a699471"
+        "sha256": "f2ea2e719bc24c3dcaea920a60609718516f8279168795fdad999cdb19af08a4"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "480e8f402bb84e6afac31c3961280699df445819c9af897060f911f27b050448"
+          "sha256": "5932206ed66463ffd8be788d460c5bfa861516c6f5205214bdd56ec448a84df6"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "3d40b8c2afc9d4277d1d9128fea559cdb31afe099bf9967d1c9680ecd6d859eb"
+          "sha256": "69db941dfc50fdc6d0c56ab79543faacba6776ea8b640e1babd49e45dd06e1a3"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "188943e4150b153ab3989f156d0e9c0f5ebe1a2229a5f61c4c41c9f32fa50d79"
+          "sha256": "6578a416c51c6234502e9a067a7cc50893bc623500c119383543ef5495d6cc77"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "01c5dd9598fdd8447732ad523d232801ced483b96700d6120cc30591ec72a521"
+          "sha256": "8c72642def2877ccba4deca4b56840728639fa339c519aec7ce6638d9761122b"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "21882524e6df82c8d2581335cc3219cc4db4096dc7017ead0886357b4cbefe27"
+          "sha256": "1d79709f5385332cd9941aaddb3557cf2b4bd2056f599e10a532a74fdef9a32a"
         }
       ]
     }

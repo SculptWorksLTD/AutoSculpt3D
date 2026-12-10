@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.235",
-  "notes": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
+  "latest": "1.3.236",
+  "notes": "Pipes and exhausts: when two bends overlap, the program now gives the largest radius that fits (a library bend for mandrel bends) and applies it with one click.",
   "notes_i18n": {
-    "en": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
-    "it": "Carpenteria: quando una trave o un arcareccio si flette troppo con il carico di prova, il riepilogo propone il profilo più leggero dell'elenco che regge, da usare con un clic (controllo indicativo, non è un calcolo strutturale).",
-    "de": "Metallbau: Wenn sich ein Träger oder eine Pfette unter der Prüflast zu stark biegt, schlägt die Übersicht das leichteste Profil der Liste vor, das hält – mit einem Klick übernehmen (nur Richtwert, keine statische Berechnung).",
-    "fr": "Serrurerie : quand une poutre ou une panne fléchit trop sous la charge d'essai, le résumé propose le profilé le plus léger de la liste qui tient, à utiliser d'un clic (contrôle indicatif, pas un calcul de structure).",
-    "es": "Cerrajería: cuando una viga o una correa se flecta demasiado con la carga de prueba, el resumen propone el perfil más ligero de la lista que aguanta, para usarlo con un clic (control orientativo, no es un cálculo estructural).",
-    "pt": "Serralharia: quando uma viga ou uma terça flete demais com a carga de teste, o resumo sugere o perfil mais leve da lista que aguenta, para usar com um clique (verificação indicativa, não é um cálculo estrutural).",
-    "ja": "金属加工：試験荷重で梁や母屋がたわみすぎるとき、概要に一覧の中で持ちこたえる最も軽い形材が表示され、ワンクリックで使えます（目安であり、構造計算ではありません）。"
+    "en": "Pipes and exhausts: when two bends overlap, the program now gives the largest radius that fits (a library bend for mandrel bends) and applies it with one click.",
+    "it": "Tubi e scarichi: quando due curve si sovrappongono, il programma indica il raggio più grande che ci sta (una curva di libreria per le curve a mandrino) e lo applica con un clic.",
+    "de": "Rohre und Auspuffanlagen: Wenn sich zwei Bögen überschneiden, nennt das Programm den größten Radius, der passt (bei Dornbögen einen Bogen aus der Bibliothek), und übernimmt ihn mit einem Klick.",
+    "fr": "Tubes et échappements : quand deux coudes se chevauchent, le programme indique le plus grand rayon qui tient (un coude de la bibliothèque pour les coudes cintrés sur mandrin) et l'applique d'un clic.",
+    "es": "Tubos y escapes: cuando dos curvas se solapan, el programa indica el radio más grande que cabe (una curva de biblioteca para las curvas con mandril) y lo aplica con un clic.",
+    "pt": "Tubos e escapamentos: quando duas curvas se sobrepõem, o programa indica o maior raio que cabe (uma curva da biblioteca para curvas com mandril) e o aplica com um clique.",
+    "ja": "パイプと排気管：2つの曲げが重なると、収まる最大の半径（マンドレル曲げではライブラリの曲げ）を示し、ワンクリックで適用します。"
   },
   "history": [
+    {
+      "date": "2026-12-10T13:58:37Z",
+      "version": "1.3.236",
+      "notes": {
+        "en": "Pipes and exhausts: when two bends overlap, the program now gives the largest radius that fits (a library bend for mandrel bends) and applies it with one click.",
+        "it": "Tubi e scarichi: quando due curve si sovrappongono, il programma indica il raggio più grande che ci sta (una curva di libreria per le curve a mandrino) e lo applica con un clic.",
+        "de": "Rohre und Auspuffanlagen: Wenn sich zwei Bögen überschneiden, nennt das Programm den größten Radius, der passt (bei Dornbögen einen Bogen aus der Bibliothek), und übernimmt ihn mit einem Klick.",
+        "fr": "Tubes et échappements : quand deux coudes se chevauchent, le programme indique le plus grand rayon qui tient (un coude de la bibliothèque pour les coudes cintrés sur mandrin) et l'applique d'un clic.",
+        "es": "Tubos y escapes: cuando dos curvas se solapan, el programa indica el radio más grande que cabe (una curva de biblioteca para las curvas con mandril) y lo aplica con un clic.",
+        "pt": "Tubos e escapamentos: quando duas curvas se sobrepõem, o programa indica o maior raio que cabe (uma curva da biblioteca para curvas com mandril) e o aplica com um clique.",
+        "ja": "パイプと排気管：2つの曲げが重なると、収まる最大の半径（マンドレル曲げではライブラリの曲げ）を示し、ワンクリックで適用します。"
+      }
+    },
     {
       "date": "2026-12-10T11:59:01Z",
       "version": "1.3.235",
@@ -518,28 +531,15 @@
         "pt": "A partir de uma descrição: o Google Gemini agora segue a sua folha de referência — uma única imagem com o tema de perfil, de três quartos e de frente, sobre branco, em cinza uniforme — simétrica ou não, como escolher. O programa divide a imagem em suas três vistas para o modelo 3D.",
         "ja": "説明から作成：Google Gemini があなたの参照シートに従うようになりました。対象を横・斜め・正面から描いた1枚の画像（白背景、均一なグレー）で、対称・非対称を選べます。プログラムが画像を3つのビューに分けて3Dモデルに使います。"
       }
-    },
-    {
-      "date": "2026-11-26T11:31:09Z",
-      "version": "1.3.193",
-      "notes": {
-        "en": "Metalwork: the 45° mitres of frames now always close the outer corner (on railings and fences with several bays half of them were turned the wrong way). Diagonal braces, stair stringers, struts and the bars under an arch are cut flat against the face they meet, and their length in the cutting list is the real long side. The bays of railings and fences are now fixed to the posts with welded lugs.",
-        "it": "Carpenteria: i quartabuoni a 45° dei telai ora chiudono sempre l'angolo esterno (nelle ringhiere e nelle recinzioni a più campate metà erano girati al contrario). Saette, cosciali delle scale, puntoni e barre sotto l'arco sono tagliati in piano contro la faccia su cui appoggiano, e la loro lunghezza in distinta è il vero lato lungo. Le campate di ringhiere e recinzioni ora sono fissate ai pilastri con piastrine saldate.",
-        "de": "Metallbau: Die 45°-Gehrungen der Rahmen schließen jetzt immer die Außenecke (bei Geländern und Zäunen mit mehreren Feldern war die Hälfte falsch herum). Streben, Treppenwangen, Stützen und die Stäbe unter einem Bogen sind plan gegen die Fläche geschnitten, an der sie anliegen, und ihre Länge in der Schnittliste ist die echte lange Seite. Die Felder von Geländern und Zäunen sind jetzt mit angeschweißten Laschen an den Pfosten befestigt.",
-        "fr": "Métallerie : les coupes d'onglet à 45° des cadres ferment maintenant toujours l'angle extérieur (sur les garde-corps et les clôtures à plusieurs travées, la moitié étaient inversées). Écharpes, limons d'escalier, jambes de force et barreaux sous un cintre sont coupés à plat contre la face où ils s'appuient, et leur longueur dans la liste de débit est le vrai grand côté. Les travées des garde-corps et des clôtures sont maintenant fixées aux poteaux par des pattes soudées.",
-        "es": "Carpintería metálica: los ingletes a 45° de los marcos ahora cierran siempre la esquina exterior (en barandillas y vallas de varios tramos la mitad estaban al revés). Tirantes, zancas de escalera, puntales y barrotes bajo un arco se cortan a ras contra la cara en la que apoyan, y su longitud en la lista de corte es el lado largo real. Los tramos de barandillas y vallas ahora se fijan a los postes con pletinas soldadas.",
-        "pt": "Serralheria: os cortes em meia-esquadria de 45° dos quadros agora sempre fecham o canto externo (em guarda-corpos e cercas com vários vãos metade estava invertida). Mãos-francesas, longarinas de escada, escoras e barras sob um arco são cortadas rentes à face em que se apoiam, e o comprimento na lista de corte é o lado longo real. Os vãos de guarda-corpos e cercas agora são fixados aos postes com chapinhas soldadas.",
-        "ja": "金物：枠の45°留め切りは常に外側の角を閉じるようになりました（複数スパンの手すりやフェンスでは半分が逆向きでした）。筋交い、階段の側桁、方杖、アーチ下の縦格子は当たる面に沿って平らに切断され、切断リストの長さは実際の長辺になりました。手すりとフェンスの各スパンは溶接したプレートで支柱に固定されます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.235",
+    "version": "1.3.236",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "d756b1adde4d0f30556ee1bd4819ec215bd49247c211bc11c0bc6c334c859478"
+        "sha256": "9a8eebe27d3be409a8380889168ecf4fc3a32d75b8feb5cdf3628da3ef9c00c4"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d941839dd0c4a8f2b2d00a47caaff1324b017efcaff3b2bb8f02a36c3bc138a3"
+        "sha256": "3d59516b871a8da1c4a13cee51998ca9af9d9823ba2b996d2646b02bdd7a9a7c"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "44d5bf922a47ed4eede778268db826105583c11303de4950558a3b910ce054fd"
+          "sha256": "ddbdf1e93aa04ac3d9530cee9d5d982a5ff24ffdd2ad2e624aec167f864ba42f"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "c407c03250d7b8bf2439f4635801e4cbd94b7dc180090b999e6c7d23c11eeea7"
+          "sha256": "ad23f419805dee7fab984b86f20e2d21636215c99a670292ebcafbe06e653023"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "d70a93cfd6e046570a4a5bd75a47554a3912de7cba4323dcf3be77460e7eb9a9"
+          "sha256": "8483f918eb363fbe558efb77b5f5c4f3ff5391d053f28a5314651653255f8259"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "c7d8b05dc8a30659a72be980c29bb9809f9af71492b5a2ffa8ede991f5628d46"
+          "sha256": "96a61381beeb8b37503f63fb84f4ef2528206ffd9c8fcbcf43ad2c2099af0b20"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "773bd1cf37e94895f2c92b829cc84f8b5f2955c10cf1fb7d0a2ae01d58ffec87"
+          "sha256": "987842f3913a5d2f8a351e462aa84e97ba0ee8877c76431b4c06f1781430006b"
         }
       ]
     }

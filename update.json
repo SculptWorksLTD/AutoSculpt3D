@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.234",
-  "notes": "Metalwork: five more warnings fix themselves with one click — gap under cantilever and folding gates, railing height, bar gaps on grilles, stair width.",
+  "latest": "1.3.235",
+  "notes": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
   "notes_i18n": {
-    "en": "Metalwork: five more warnings fix themselves with one click — gap under cantilever and folding gates, railing height, bar gaps on grilles, stair width.",
-    "it": "Carpenteria: altri cinque avvisi si correggono con un clic — luce sotto i cancelli autoportanti e a libro, altezza delle ringhiere, spazio tra le barre delle inferriate, larghezza delle scale.",
-    "de": "Metallbau: fünf weitere Hinweise lassen sich mit einem Klick beheben – Bodenfreiheit bei freitragenden und Falttoren, Geländerhöhe, Stababstand bei Gittern, Treppenbreite.",
-    "fr": "Serrurerie : cinq autres avertissements se corrigent en un clic — garde au sol des portails autoportants et pliants, hauteur des garde-corps, écart des barreaux des grilles, largeur des escaliers.",
-    "es": "Cerrajería: otros cinco avisos se corrigen con un clic — hueco bajo las cancelas autoportantes y plegables, altura de barandillas, hueco entre barrotes de rejas, ancho de escaleras.",
-    "pt": "Serralharia: mais cinco avisos corrigem-se com um clique — folga sob portões autoportantes e de fole, altura dos guarda-corpos, espaço entre barras das grades, largura das escadas.",
-    "ja": "金物：さらに5つの警告がワンクリックで直せます — 片持ち門・折りたたみ門の地面とのすき間、手すりの高さ、格子の間隔、階段の幅。"
+    "en": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
+    "it": "Carpenteria: quando una trave o un arcareccio si flette troppo con il carico di prova, il riepilogo propone il profilo più leggero dell'elenco che regge, da usare con un clic (controllo indicativo, non è un calcolo strutturale).",
+    "de": "Metallbau: Wenn sich ein Träger oder eine Pfette unter der Prüflast zu stark biegt, schlägt die Übersicht das leichteste Profil der Liste vor, das hält – mit einem Klick übernehmen (nur Richtwert, keine statische Berechnung).",
+    "fr": "Serrurerie : quand une poutre ou une panne fléchit trop sous la charge d'essai, le résumé propose le profilé le plus léger de la liste qui tient, à utiliser d'un clic (contrôle indicatif, pas un calcul de structure).",
+    "es": "Cerrajería: cuando una viga o una correa se flecta demasiado con la carga de prueba, el resumen propone el perfil más ligero de la lista que aguanta, para usarlo con un clic (control orientativo, no es un cálculo estructural).",
+    "pt": "Serralharia: quando uma viga ou uma terça flete demais com a carga de teste, o resumo sugere o perfil mais leve da lista que aguenta, para usar com um clique (verificação indicativa, não é um cálculo estrutural).",
+    "ja": "金属加工：試験荷重で梁や母屋がたわみすぎるとき、概要に一覧の中で持ちこたえる最も軽い形材が表示され、ワンクリックで使えます（目安であり、構造計算ではありません）。"
   },
   "history": [
+    {
+      "date": "2026-12-10T11:59:01Z",
+      "version": "1.3.235",
+      "notes": {
+        "en": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
+        "it": "Carpenteria: quando una trave o un arcareccio si flette troppo con il carico di prova, il riepilogo propone il profilo più leggero dell'elenco che regge, da usare con un clic (controllo indicativo, non è un calcolo strutturale).",
+        "de": "Metallbau: Wenn sich ein Träger oder eine Pfette unter der Prüflast zu stark biegt, schlägt die Übersicht das leichteste Profil der Liste vor, das hält – mit einem Klick übernehmen (nur Richtwert, keine statische Berechnung).",
+        "fr": "Serrurerie : quand une poutre ou une panne fléchit trop sous la charge d'essai, le résumé propose le profilé le plus léger de la liste qui tient, à utiliser d'un clic (contrôle indicatif, pas un calcul de structure).",
+        "es": "Cerrajería: cuando una viga o una correa se flecta demasiado con la carga de prueba, el resumen propone el perfil más ligero de la lista que aguanta, para usarlo con un clic (control orientativo, no es un cálculo estructural).",
+        "pt": "Serralharia: quando uma viga ou uma terça flete demais com a carga de teste, o resumo sugere o perfil mais leve da lista que aguenta, para usar com um clique (verificação indicativa, não é um cálculo estrutural).",
+        "ja": "金属加工：試験荷重で梁や母屋がたわみすぎるとき、概要に一覧の中で持ちこたえる最も軽い形材が表示され、ワンクリックで使えます（目安であり、構造計算ではありません）。"
+      }
+    },
     {
       "date": "2026-12-10T09:53:01Z",
       "version": "1.3.234",
@@ -518,28 +531,15 @@
         "pt": "Serralheria: os cortes em meia-esquadria de 45° dos quadros agora sempre fecham o canto externo (em guarda-corpos e cercas com vários vãos metade estava invertida). Mãos-francesas, longarinas de escada, escoras e barras sob um arco são cortadas rentes à face em que se apoiam, e o comprimento na lista de corte é o lado longo real. Os vãos de guarda-corpos e cercas agora são fixados aos postes com chapinhas soldadas.",
         "ja": "金物：枠の45°留め切りは常に外側の角を閉じるようになりました（複数スパンの手すりやフェンスでは半分が逆向きでした）。筋交い、階段の側桁、方杖、アーチ下の縦格子は当たる面に沿って平らに切断され、切断リストの長さは実際の長辺になりました。手すりとフェンスの各スパンは溶接したプレートで支柱に固定されます。"
       }
-    },
-    {
-      "date": "2026-11-26T10:40:34Z",
-      "version": "1.3.192",
-      "notes": {
-        "en": "Metalwork: new «Configure step by step» — choose what to build (gate, grille for a door, fence, stairs…), how it opens and on which side the hinges are, the sizes, then a guide walks you through infill, extras, profiles, material and fixing. Every profile list takes any size («Other size…»). Gates and fences can have a sheet at the bottom. Fixed: tables and benches lost their top setting in 1.3.191.",
-        "it": "Carpenteria: nuovo «Configura passo per passo» — scegli cosa costruire (cancello, inferriata per porta, recinzione, scale…), come si apre e da che parte sono le cerniere, le misure, poi una guida ti porta tra riempimento, accessori, profili, materiale e fissaggi. Ogni elenco dei profili accetta qualsiasi misura («Altra misura…»). Cancelli e recinzioni possono avere la lamiera in basso. Corretto: nella 1.3.191 tavoli e panche perdevano la scelta del piano.",
-        "de": "Metallbau: neu «Schritt für Schritt einrichten» — wähle, was du baust (Tor, Türgitter, Zaun, Treppe…), wie es öffnet und wo die Scharniere sind, die Maße, dann führt dich eine Anleitung durch Füllung, Zubehör, Profile, Material und Befestigung. Jede Profilliste nimmt jede Größe («Andere Größe…»). Tore und Zäune können unten ein Blech haben. Behoben: in 1.3.191 verloren Tische und Bänke die Wahl der Platte.",
-        "fr": "Métallerie : nouveau «Configurer pas à pas» — choisissez quoi construire (portail, grille de porte, clôture, escalier…), comment il s'ouvre et de quel côté sont les charnières, les dimensions, puis un guide vous mène au remplissage, accessoires, profils, matériau et fixation. Chaque liste de profils accepte toute dimension («Autre dimension…»). Portails et clôtures peuvent avoir une tôle en bas. Corrigé : en 1.3.191 tables et bancs perdaient le choix du plateau.",
-        "es": "Cerrajería: nuevo «Configurar paso a paso» — elige qué construir (cancela, reja para puerta, valla, escalera…), cómo se abre y de qué lado van las bisagras, las medidas, y luego una guía te lleva por relleno, accesorios, perfiles, material y fijación. Cada lista de perfiles acepta cualquier medida («Otra medida…»). Cancelas y vallas pueden llevar chapa abajo. Corregido: en 1.3.191 mesas y bancos perdían la elección del tablero.",
-        "pt": "Serralheria: novo «Configurar passo a passo» — escolha o que construir (portão, grade para porta, cerca, escada…), como abre e de que lado ficam as dobradiças, as medidas, e um guia leva você por enchimento, acessórios, perfis, material e fixação. Cada lista de perfis aceita qualquer medida («Outra medida…»). Portões e cercas podem ter chapa embaixo. Corrigido: na 1.3.191 mesas e bancos perdiam a escolha do tampo.",
-        "ja": "金属加工：新しい「ステップごとに設定」— 作るもの（門扉、ドア用格子、フェンス、階段…）、開き方と丁番の側、寸法を選ぶと、充填・付属品・形材・材料・固定を順に案内します。各形材リストで任意のサイズを入力可能（「その他のサイズ…」）。門扉とフェンスに下部の板を追加。修正：1.3.191 でテーブルとベンチの天板の選択が失われていた問題。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.234",
+    "version": "1.3.235",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "f89bebc6537b91cfd1e4d55490b1530f3c85a8f298a06527e9865832f4f67ac9"
+        "sha256": "d756b1adde4d0f30556ee1bd4819ec215bd49247c211bc11c0bc6c334c859478"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "aa01f77304b423cc6a62399674f7b2ff9bd9fc7ea1898ab536e584ffa74c2508"
+        "sha256": "d941839dd0c4a8f2b2d00a47caaff1324b017efcaff3b2bb8f02a36c3bc138a3"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "66b01db511a96cce6396d9933ab9693855a6879f5cc1a750013e17e28d745f9c"
+          "sha256": "44d5bf922a47ed4eede778268db826105583c11303de4950558a3b910ce054fd"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "f45f651bede4f1864e44a0fe2b2872d191b0c1eaa404b3097db578542dd37706"
+          "sha256": "c407c03250d7b8bf2439f4635801e4cbd94b7dc180090b999e6c7d23c11eeea7"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "34ccf12e383dcc108f0c29a1ee2c5c8d4b72633b4304fc2355f01b3d11b4d7fc"
+          "sha256": "d70a93cfd6e046570a4a5bd75a47554a3912de7cba4323dcf3be77460e7eb9a9"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "e6cf2a2fd820dc2056812f66b20df637d93376b656f4e3c82ee556e4ff133f26"
+          "sha256": "c7d8b05dc8a30659a72be980c29bb9809f9af71492b5a2ffa8ede991f5628d46"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "55845643cd73ad13e2818d0f453a5e630623e2b6e99911043e27232b34075a44"
+          "sha256": "773bd1cf37e94895f2c92b829cc84f8b5f2955c10cf1fb7d0a2ae01d58ffec87"
         }
       ]
     }

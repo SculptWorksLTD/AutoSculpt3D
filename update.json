@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.239",
-  "notes": "Ornamental sheets: new «Regenerate the pattern» button. The same design is drawn again in another way (other random placements, the pattern moved or turned), as many times as you like, always with solid bridges; «First version» goes back to the original. The chosen version is saved in the project.",
+  "latest": "1.3.240",
+  "notes": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
   "notes_i18n": {
-    "en": "Ornamental sheets: new «Regenerate the pattern» button. The same design is drawn again in another way (other random placements, the pattern moved or turned), as many times as you like, always with solid bridges; «First version» goes back to the original. The chosen version is saved in the project.",
-    "it": "Lamiere ornamentali: nuovo pulsante «Rigenera il disegno». Lo stesso disegno viene rifatto in un altro modo (altre posizioni casuali, motivo spostato o ruotato), tutte le volte che vuoi, sempre con ponti solidi; «Prima versione» torna all'originale. La versione scelta resta salvata nel progetto.",
-    "de": "Zierbleche: neue Schaltfläche «Muster neu erzeugen». Dasselbe Muster wird anders gezeichnet (andere zufällige Anordnung, Motiv verschoben oder gedreht), so oft du willst, immer mit stabilen Stegen; «Erste Version» kehrt zum Original zurück. Die gewählte Version wird im Projekt gespeichert.",
-    "fr": "Tôles décoratives : nouveau bouton « Régénérer le motif ». Le même motif est redessiné autrement (autres positions au hasard, motif déplacé ou tourné), autant de fois que vous voulez, toujours avec des ponts solides ; « Première version » revient à l'original. La version choisie est enregistrée dans le projet.",
-    "es": "Chapas decorativas: nuevo botón «Regenerar el diseño». El mismo diseño se dibuja de otra manera (otras posiciones al azar, motivo desplazado o girado), todas las veces que quieras, siempre con puentes sólidos; «Primera versión» vuelve al original. La versión elegida queda guardada en el proyecto.",
-    "pt": "Chapas decorativas: novo botão «Gerar o desenho de novo». O mesmo desenho é refeito de outro jeito (outras posições ao acaso, motivo deslocado ou girado), quantas vezes quiser, sempre com pontes sólidas; «Primeira versão» volta ao original. A versão escolhida fica salva no projeto.",
-    "ja": "装飾板に「柄を作り直す」ボタンを追加。同じ柄を別の形で描き直します（ランダムな配置、ずらした・回転した模様）。何度でも可能で、つなぎは常に丈夫です。「最初の版」で元に戻ります。選んだ版はプロジェクトに保存されます。"
+    "en": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
+    "it": "Lamiere ornamentali: nuova opzione dei bordi piegati. I quattro bordi si piegano all'indietro alla pressa, per imbullonare il pannello a un telaio o a quello accanto, oppure come pannello a cassetta appeso a guide, senza fissaggi in vista. Sviluppo calcolato, linee di piega nel DXF e piegatura nel preventivo.",
+    "de": "Ornamentbleche: neue Option abgekantete Ränder. Die vier Ränder werden an der Abkantpresse nach hinten gebogen, zum Verschrauben an einem Rahmen oder am Nachbarpaneel, oder als Kassettenpaneel an Schienen eingehängt, ohne sichtbare Befestigung. Abwicklung, Biegelinien im DXF und Abkanten im Angebot.",
+    "fr": "Tôles ornementales : nouvelle option bords pliés. Les quatre bords sont pliés vers l'arrière à la presse, pour boulonner le panneau à un cadre ou au voisin, ou en panneau cassette accroché sur rails, sans fixation visible. Flan développé, lignes de pli dans le DXF et pliage dans le devis.",
+    "es": "Chapas ornamentales: nueva opción de bordes plegados. Los cuatro bordes se pliegan hacia atrás en la plegadora, para atornillar el panel a un bastidor o al vecino, o como panel de casete colgado en rieles, sin fijaciones a la vista. Desarrollo calculado, líneas de pliegue en el DXF y plegado en el presupuesto.",
+    "pt": "Chapas ornamentais: nova opção de bordas dobradas. As quatro bordas dobram-se para trás na prensa, para aparafusar o painel a um quadro ou ao vizinho, ou como painel cassete pendurado em trilhos, sem fixações à vista. Planificação calculada, linhas de dobra no DXF e dobragem no orçamento.",
+    "ja": "装飾板：縁の折り曲げオプションを追加。四辺をプレスで裏側へ曲げ、フレームや隣のパネルにボルト固定、またはレールに掛けるカセットパネルにでき、表面に固定具が見えません。展開寸法、DXFの曲げ線、見積の曲げ加工に対応。"
   },
   "history": [
+    {
+      "date": "2026-12-14T18:06:29Z",
+      "version": "1.3.240",
+      "notes": {
+        "en": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
+        "it": "Lamiere ornamentali: nuova opzione dei bordi piegati. I quattro bordi si piegano all'indietro alla pressa, per imbullonare il pannello a un telaio o a quello accanto, oppure come pannello a cassetta appeso a guide, senza fissaggi in vista. Sviluppo calcolato, linee di piega nel DXF e piegatura nel preventivo.",
+        "de": "Ornamentbleche: neue Option abgekantete Ränder. Die vier Ränder werden an der Abkantpresse nach hinten gebogen, zum Verschrauben an einem Rahmen oder am Nachbarpaneel, oder als Kassettenpaneel an Schienen eingehängt, ohne sichtbare Befestigung. Abwicklung, Biegelinien im DXF und Abkanten im Angebot.",
+        "fr": "Tôles ornementales : nouvelle option bords pliés. Les quatre bords sont pliés vers l'arrière à la presse, pour boulonner le panneau à un cadre ou au voisin, ou en panneau cassette accroché sur rails, sans fixation visible. Flan développé, lignes de pli dans le DXF et pliage dans le devis.",
+        "es": "Chapas ornamentales: nueva opción de bordes plegados. Los cuatro bordes se pliegan hacia atrás en la plegadora, para atornillar el panel a un bastidor o al vecino, o como panel de casete colgado en rieles, sin fijaciones a la vista. Desarrollo calculado, líneas de pliegue en el DXF y plegado en el presupuesto.",
+        "pt": "Chapas ornamentais: nova opção de bordas dobradas. As quatro bordas dobram-se para trás na prensa, para aparafusar o painel a um quadro ou ao vizinho, ou como painel cassete pendurado em trilhos, sem fixações à vista. Planificação calculada, linhas de dobra no DXF e dobragem no orçamento.",
+        "ja": "装飾板：縁の折り曲げオプションを追加。四辺をプレスで裏側へ曲げ、フレームや隣のパネルにボルト固定、またはレールに掛けるカセットパネルにでき、表面に固定具が見えません。展開寸法、DXFの曲げ線、見積の曲げ加工に対応。"
+      }
+    },
     {
       "date": "2026-12-14T17:14:16Z",
       "version": "1.3.239",
@@ -518,28 +531,15 @@
         "pt": "Gemini: se um modelo estiver sobrecarregado, o programa passa sozinho para os outros modelos e tenta de novo a cada 2 segundos, por até dois minutos.",
         "ja": "Gemini：モデルが混雑しているときは、プログラムが自動で他のモデルに切り替え、最大2分間、2秒ごとに再試行します。"
       }
-    },
-    {
-      "date": "2026-11-26T13:59:23Z",
-      "version": "1.3.195",
-      "notes": {
-        "en": "Dictation and the prompt written by Gemini work again: a file of the Gemini service was missing on the computer.",
-        "it": "La dettatura e il prompt scritto da Gemini funzionano di nuovo: mancava sul computer un file del servizio Gemini.",
-        "de": "Diktat und der von Gemini geschriebene Prompt funktionieren wieder: Eine Datei des Gemini-Dienstes fehlte auf dem Computer.",
-        "fr": "La dictée et le prompt écrit par Gemini fonctionnent à nouveau : un fichier du service Gemini manquait sur l'ordinateur.",
-        "es": "El dictado y el prompt escrito por Gemini vuelven a funcionar: faltaba en el ordenador un archivo del servicio Gemini.",
-        "pt": "O ditado e o prompt escrito pelo Gemini voltaram a funcionar: faltava no computador um arquivo do serviço Gemini.",
-        "ja": "音声入力と Gemini が書くプロンプトが再び動作します。コンピューターに Gemini サービスのファイルが欠けていました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.239",
+    "version": "1.3.240",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "869ac408ab2f37519e70956eb027d72dafc27be42503339618bbb9df17760c01"
+        "sha256": "29659a22316f4626041ebe0715b022fa2f205f259793a47a53ec1a4250ed4585"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "52e6c65bfc6057ec22ecfd6f8361097e618c6fc7858f3738d07e4f8ee5b86706"
+        "sha256": "d319be33deb1a146e2a2388974c91b872f01203cca76f8bae4011d8632d8db56"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "f3c55ef75b1eeadc9b427cbdf8001b7c96eaf855b25e6990e500c4c93ab75af6"
+          "sha256": "7a2570f0e83f78ef2dab0feb2fcbf4eb76a53ca79cfe439e6c1b9fb5ed12b9e7"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "e468385e6973fdd28ffc5e95e532519f503e5e309a3a93eda1cc7d4e78e6af94"
+          "sha256": "337b9cb30e0a1e8c46e667461b32eb4cff6689377b349b4f7a98cb095c4ad1a7"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "8e94edca2f3eb1a907c29f1206857028417c02fce6a4ec480b6a7900baa5e019"
+          "sha256": "07eafd0c36c8ba52c9914c5fd91aa212cef41d3d6f21c37c701c7d2515272fb0"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "57ed394dd095818f16f72a082b46f96b0adfc3a4be84f39273a9fb9b877e6472"
+          "sha256": "be6c672731da372b4c149f341cfbf08c9743f6c8338821253f22994c8e6885e7"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "beb8a41e72bc19718766ab3dfcff8568be20153f9f3c6f98e06bcf084226dd26"
+          "sha256": "6b51a1a60993d4dbc50175f6c82a6d850114304a333a40bb785753e03924b1f6"
         }
       ]
     }

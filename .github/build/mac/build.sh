@@ -149,7 +149,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>LSMinimumSystemVersion</key><string>$MINOS</string>
   <key>LSApplicationCategoryType</key><string>public.app-category.graphics-design</string>
   <key>NSHighResolutionCapable</key><true/>
-  <key>NSHumanReadableCopyright</key><string>From dream to reality. © 2026 Enrico Migliorati. All rights reserved.</string>
+  <key>NSHumanReadableCopyright</key><string>From idea to reality. © 2026 Enrico Migliorati. All rights reserved.</string>
   <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
   <key>CFBundleDocumentTypes</key><array><dict>
     <key>CFBundleTypeName</key><string>AutoSculpt 3D project</string>

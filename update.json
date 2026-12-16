@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.240",
-  "notes": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
+  "latest": "1.3.241",
+  "notes": "New motto: «From idea to reality», now the same as the FerroAcciaio logo kit.",
   "notes_i18n": {
-    "en": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
-    "it": "Lamiere ornamentali: nuova opzione dei bordi piegati. I quattro bordi si piegano all'indietro alla pressa, per imbullonare il pannello a un telaio o a quello accanto, oppure come pannello a cassetta appeso a guide, senza fissaggi in vista. Sviluppo calcolato, linee di piega nel DXF e piegatura nel preventivo.",
-    "de": "Ornamentbleche: neue Option abgekantete Ränder. Die vier Ränder werden an der Abkantpresse nach hinten gebogen, zum Verschrauben an einem Rahmen oder am Nachbarpaneel, oder als Kassettenpaneel an Schienen eingehängt, ohne sichtbare Befestigung. Abwicklung, Biegelinien im DXF und Abkanten im Angebot.",
-    "fr": "Tôles ornementales : nouvelle option bords pliés. Les quatre bords sont pliés vers l'arrière à la presse, pour boulonner le panneau à un cadre ou au voisin, ou en panneau cassette accroché sur rails, sans fixation visible. Flan développé, lignes de pli dans le DXF et pliage dans le devis.",
-    "es": "Chapas ornamentales: nueva opción de bordes plegados. Los cuatro bordes se pliegan hacia atrás en la plegadora, para atornillar el panel a un bastidor o al vecino, o como panel de casete colgado en rieles, sin fijaciones a la vista. Desarrollo calculado, líneas de pliegue en el DXF y plegado en el presupuesto.",
-    "pt": "Chapas ornamentais: nova opção de bordas dobradas. As quatro bordas dobram-se para trás na prensa, para aparafusar o painel a um quadro ou ao vizinho, ou como painel cassete pendurado em trilhos, sem fixações à vista. Planificação calculada, linhas de dobra no DXF e dobragem no orçamento.",
-    "ja": "装飾板：縁の折り曲げオプションを追加。四辺をプレスで裏側へ曲げ、フレームや隣のパネルにボルト固定、またはレールに掛けるカセットパネルにでき、表面に固定具が見えません。展開寸法、DXFの曲げ線、見積の曲げ加工に対応。"
+    "en": "New motto: «From idea to reality», now the same as the FerroAcciaio logo kit.",
+    "it": "Nuovo motto: «Dall'idea alla realtà», lo stesso del kit del logo di FerroAcciaio.",
+    "de": "Neues Motto: «Von der Idee zur Wirklichkeit», jetzt wie im Logo-Kit von FerroAcciaio.",
+    "fr": "Nouvelle devise : « De l'idée à la réalité », la même que dans le kit du logo FerroAcciaio.",
+    "es": "Nuevo lema: «De la idea a la realidad», el mismo del kit del logotipo de FerroAcciaio.",
+    "pt": "Novo lema: «Da ideia à realidade», o mesmo do kit do logotipo da FerroAcciaio.",
+    "ja": "新しいモットー：「アイデアを現実に」。FerroAcciaioのロゴキットと同じです。"
   },
   "history": [
+    {
+      "date": "2026-12-16T19:27:35Z",
+      "version": "1.3.241",
+      "notes": {
+        "en": "New motto: «From idea to reality», now the same as the FerroAcciaio logo kit.",
+        "it": "Nuovo motto: «Dall'idea alla realtà», lo stesso del kit del logo di FerroAcciaio.",
+        "de": "Neues Motto: «Von der Idee zur Wirklichkeit», jetzt wie im Logo-Kit von FerroAcciaio.",
+        "fr": "Nouvelle devise : « De l'idée à la réalité », la même que dans le kit du logo FerroAcciaio.",
+        "es": "Nuevo lema: «De la idea a la realidad», el mismo del kit del logotipo de FerroAcciaio.",
+        "pt": "Novo lema: «Da ideia à realidade», o mesmo do kit do logotipo da FerroAcciaio.",
+        "ja": "新しいモットー：「アイデアを現実に」。FerroAcciaioのロゴキットと同じです。"
+      }
+    },
     {
       "date": "2026-12-14T18:06:29Z",
       "version": "1.3.240",
@@ -518,28 +531,15 @@
         "pt": "O Gemini funciona como no Voice2Code: usa os modelos que a sua chave realmente tem e, se um não começar a responder em poucos segundos, passa logo para o próximo. Chega de esperar minutos.",
         "ja": "Gemini は Voice2Code と同じ方式になりました。キーで実際に使えるモデルを使い、数秒以内に応答が始まらなければすぐ次のモデルに切り替えます。タイムアウトまで何分も待つことはありません。"
       }
-    },
-    {
-      "date": "2026-11-26T14:10:09Z",
-      "version": "1.3.195",
-      "notes": {
-        "en": "Gemini: when a model is overloaded the program switches by itself to the other models, trying again every 2 seconds for up to two minutes.",
-        "it": "Gemini: se un modello è sovraccarico il programma passa da solo agli altri modelli e riprova ogni 2 secondi, fino a due minuti.",
-        "de": "Gemini: Ist ein Modell überlastet, wechselt das Programm selbst zu den anderen Modellen und versucht es alle 2 Sekunden erneut, bis zu zwei Minuten lang.",
-        "fr": "Gemini : si un modèle est surchargé, le programme passe tout seul aux autres modèles et réessaie toutes les 2 secondes, pendant deux minutes au maximum.",
-        "es": "Gemini: si un modelo está saturado, el programa pasa solo a los otros modelos y vuelve a intentarlo cada 2 segundos, hasta dos minutos.",
-        "pt": "Gemini: se um modelo estiver sobrecarregado, o programa passa sozinho para os outros modelos e tenta de novo a cada 2 segundos, por até dois minutos.",
-        "ja": "Gemini：モデルが混雑しているときは、プログラムが自動で他のモデルに切り替え、最大2分間、2秒ごとに再試行します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.240",
+    "version": "1.3.241",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "29659a22316f4626041ebe0715b022fa2f205f259793a47a53ec1a4250ed4585"
+        "sha256": "4787f54bbad4284828ec42b1430d158afba5408d1831bb1d3c55b31991f19514"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d319be33deb1a146e2a2388974c91b872f01203cca76f8bae4011d8632d8db56"
+        "sha256": "406249b55e055c62c66dce8c25876c1fb2c9f75cf379943494016479f18d8638"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "7a2570f0e83f78ef2dab0feb2fcbf4eb76a53ca79cfe439e6c1b9fb5ed12b9e7"
+          "sha256": "3338d8f3f31a48f14b3c44d010a5eb28fa7274681881b5c4f2ead05bf1b62ede"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "337b9cb30e0a1e8c46e667461b32eb4cff6689377b349b4f7a98cb095c4ad1a7"
+          "sha256": "14b63d90b65c494516025f5b5681adb8d43fd736ed6f55d47b3e0a935a313bee"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "07eafd0c36c8ba52c9914c5fd91aa212cef41d3d6f21c37c701c7d2515272fb0"
+          "sha256": "58291982f1fef845a36f717dc2512a81e11e4e0b37bc5a17d2a715ce432f6917"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "be6c672731da372b4c149f341cfbf08c9743f6c8338821253f22994c8e6885e7"
+          "sha256": "17ef6d7f5865dc8b7681d40b859a4f46c874bc3fea385a4a544d1e027ebc3978"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "6b51a1a60993d4dbc50175f6c82a6d850114304a333a40bb785753e03924b1f6"
+          "sha256": "857c4a398475a845ee525338c38ceffcdcd2fa4b128e61bd15d4c4253c002190"
         }
       ]
     }

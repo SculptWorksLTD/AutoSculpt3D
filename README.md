@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.png" width="160" alt="AutoSculpt 3D"></p>
 
 <h1 align="center">AutoSculpt 3D</h1>
-<p align="center"><i>Dal sogno alla realtà</i><br><i>From dream to reality</i></p>
+<p align="center"><i>Dall'idea alla realtà</i><br><i>From idea to reality</i></p>
 
 ---
 

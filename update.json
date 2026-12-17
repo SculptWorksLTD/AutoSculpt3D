@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.244",
-  "notes": "Fixes the black window on macOS Catalina.",
+  "latest": "1.3.245",
+  "notes": "macOS Catalina: the 3D view is switched on in the program window.",
   "notes_i18n": {
-    "en": "Fixes the black window on macOS Catalina.",
-    "it": "Corretta la finestra nera su macOS Catalina.",
-    "de": "Behebt das schwarze Fenster unter macOS Catalina.",
-    "fr": "Corrige la fenêtre noire sur macOS Catalina.",
-    "es": "Corrige la ventana negra en macOS Catalina.",
-    "pt": "Corrige a janela preta no macOS Catalina.",
-    "ja": "macOS Catalina でウィンドウが黒いままになる問題を修正しました。"
+    "en": "macOS Catalina: the 3D view is switched on in the program window.",
+    "it": "macOS Catalina: la vista 3D viene attivata nella finestra del programma.",
+    "de": "macOS Catalina: Die 3D-Ansicht wird im Programmfenster eingeschaltet.",
+    "fr": "macOS Catalina : la vue 3D est activée dans la fenêtre du programme.",
+    "es": "macOS Catalina: la vista 3D se activa en la ventana del programa.",
+    "pt": "macOS Catalina: a vista 3D é ativada na janela do programa.",
+    "ja": "macOS Catalina：プログラムのウィンドウで 3D 表示を有効にします。"
   },
   "history": [
+    {
+      "date": "2026-12-17T14:45:50Z",
+      "version": "1.3.245",
+      "notes": {
+        "en": "macOS Catalina: the 3D view is switched on in the program window.",
+        "it": "macOS Catalina: la vista 3D viene attivata nella finestra del programma.",
+        "de": "macOS Catalina: Die 3D-Ansicht wird im Programmfenster eingeschaltet.",
+        "fr": "macOS Catalina : la vue 3D est activée dans la fenêtre du programme.",
+        "es": "macOS Catalina: la vista 3D se activa en la ventana del programa.",
+        "pt": "macOS Catalina: a vista 3D é ativada na janela do programa.",
+        "ja": "macOS Catalina：プログラムのウィンドウで 3D 表示を有効にします。"
+      }
+    },
     {
       "date": "2026-12-17T14:34:13Z",
       "version": "1.3.244",
@@ -518,23 +531,10 @@
         "pt": "Esculturas pequenas e médias agora têm por padrão mais faces e uma aresta mínima mais curta (10 mm até 1 m): rostos, olhos e patas mantêm os detalhes.",
         "ja": "小型・中型の彫刻は標準で面が増え、最小辺が短くなりました（1 m まで 10 mm）。顔・目・脚の細部が残ります。"
       }
-    },
-    {
-      "date": "2026-11-26T19:07:24Z",
-      "version": "1.3.200",
-      "notes": {
-        "en": "Metalwork: the accessories (hinges, locks, handles, caps, anchors…) can now be moved by hand in the 3D view; the moves are saved in the project. Lighter program: the parts that moved to AutoSculpt Studio have been removed.",
-        "it": "Carpenteria: gli accessori (cerniere, serrature, maniglie, tappi, ancoranti…) ora si spostano a mano nella vista 3D; gli spostamenti restano nel progetto. Programma più leggero: tolte le parti passate ad AutoSculpt Studio.",
-        "de": "Metallbau: Das Zubehör (Scharniere, Schlösser, Griffe, Kappen, Anker…) lässt sich jetzt in der 3D-Ansicht von Hand verschieben; die Verschiebungen bleiben im Projekt. Leichteres Programm: Die zu AutoSculpt Studio gewechselten Teile wurden entfernt.",
-        "fr": "Métallerie : les accessoires (charnières, serrures, poignées, bouchons, ancrages…) se déplacent désormais à la main dans la vue 3D ; les déplacements restent dans le projet. Programme plus léger : les parties passées à AutoSculpt Studio ont été retirées.",
-        "es": "Carpintería metálica: los accesorios (bisagras, cerraduras, manillas, tapones, anclajes…) ahora se mueven a mano en la vista 3D; los cambios quedan en el proyecto. Programa más ligero: se quitaron las partes que pasaron a AutoSculpt Studio.",
-        "pt": "Serralheria: os acessórios (dobradiças, fechaduras, puxadores, tampas, chumbadores…) agora se movem à mão na vista 3D; os movimentos ficam no projeto. Programa mais leve: removidas as partes que passaram para o AutoSculpt Studio.",
-        "ja": "金属加工：付属品（蝶番、錠、取っ手、キャップ、アンカーなど）を3Dビューで手で動かせるようになりました。移動はプロジェクトに保存されます。AutoSculpt Studio に移った機能を取り除き、プログラムを軽くしました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.244",
+    "version": "1.3.245",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -544,12 +544,12 @@
     ]
   },
   "app": {
-    "version": "1.3.46",
+    "version": "1.3.47",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "2721fc33e37349b16249ba851019fdd89a7ddb6867caa5f5985e808eeadfb143"
+        "sha256": "1b066dfafe9f3760b351a28da1df61879117bfe4cf450dc71d3c45e037511dc4"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "05b809f9c982987a4e3d01f5e5d29d28e8e5c2f608d63f44c08581d7285f0f53"
+          "sha256": "16df52b39ef093e7330f274f354b4bab76ac740de73d2bcef56b6a481533bfaf"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "2ad12989c66080d2210e27f2e8972d7476fb91357a6c25fbd53fdc236f2ffda5"
+          "sha256": "a41ff05ce34382f993b0ef5967ce1c713b2e4fe9927d53b8184ad940ad132e73"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "dd3cd342555655cd08c1497b85f913bfbed5b11a28cd7e55a846ae0321a3e533"
+          "sha256": "6562fae35e73d96fbd2932a74f567a3ffc81261f1931791fbf783c6adb620b57"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "8fde07e798af1ccd22a44e73d9500b221edc978556a1fb74e5de5b36ba151d8f"
+          "sha256": "8c668955a9b194b587260b4644923d99a84807d6e3f654549aa78f16ad163f1b"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "b0a297453ad91e0c380cbdb6217b48bf79ae767729accd7d833cd9f80a7c90ed"
+          "sha256": "27af9e3ef14168b9a269d9932a82a2cbd769e0a04e6aa633283e8b4cc8d6fe7b"
         }
       ]
     }

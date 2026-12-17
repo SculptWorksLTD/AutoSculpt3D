@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.246",
-  "notes": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
+  "latest": "1.3.247",
+  "notes": "More detailed start-up diagnostics for older Macs.",
   "notes_i18n": {
-    "en": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
-    "it": "macOS Catalina: il programma ora parte (vista 3D attivata prima di caricare la pagina).",
-    "de": "macOS Catalina: Das Programm startet jetzt (3D-Ansicht vor dem Laden der Seite eingeschaltet).",
-    "fr": "macOS Catalina : le programme démarre désormais (vue 3D activée avant le chargement de la page).",
-    "es": "macOS Catalina: el programa ya arranca (vista 3D activada antes de cargar la página).",
-    "pt": "macOS Catalina: o programa agora inicia (vista 3D ativada antes de carregar a página).",
-    "ja": "macOS Catalina：プログラムが起動するようになりました（ページの読み込み前に 3D 表示を有効化）。"
+    "en": "More detailed start-up diagnostics for older Macs.",
+    "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
+    "de": "Genauere Startdiagnose für ältere Macs.",
+    "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
+    "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
+    "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
+    "ja": "古い Mac での起動診断をより詳しくしました。"
   },
   "history": [
+    {
+      "date": "2026-12-17T15:28:25Z",
+      "version": "1.3.247",
+      "notes": {
+        "en": "More detailed start-up diagnostics for older Macs.",
+        "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
+        "de": "Genauere Startdiagnose für ältere Macs.",
+        "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
+        "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
+        "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
+        "ja": "古い Mac での起動診断をより詳しくしました。"
+      }
+    },
     {
       "date": "2026-12-17T15:08:40Z",
       "version": "1.3.246",
@@ -518,28 +531,15 @@
         "pt": "Novidades: o orçamento como página web (o cliente gira a escultura, vê em RA e aceita), versões do trabalho para voltar, gabarito de furação em tamanho real, anúncio para loja online em sete idiomas, ordem de corte com entradas e microjunções para as esculturas, gráficos leves para computadores lentos.",
         "ja": "新機能：Web ページの見積（顧客が彫刻を回し、AR で見て承諾）、作業の以前のバージョン、実物大の穴あけ型紙、7 言語のオンラインショップ用ページ、彫刻の切断順（アプローチとマイクロジョイント）、遅いコンピューター向けの軽い表示。"
       }
-    },
-    {
-      "date": "2026-11-27T13:30:18Z",
-      "version": "1.3.202",
-      "notes": {
-        "en": "New: outlines to cut from a picture (2D drawing), undo and redo in metalwork, more facets on the head by itself, positioning marks for tacking, settings for your cutting machine, a test sample for SculptLock and the real hours of your jobs in the quote.",
-        "it": "Novità: contorni da tagliare da un'immagine (disegno 2D), annulla e ripeti in carpenteria, più facce alla testa da sola, segni di posizionamento per la puntatura, impostazioni per la tua macchina di taglio, campione di prova per SculptLock e ore vere dei tuoi lavori nel preventivo.",
-        "de": "Neu: Schneidkonturen aus einem Bild (2D-Zeichnung), Rückgängig und Wiederholen im Metallbau, automatisch mehr Facetten am Kopf, Positionierungsmarken zum Heften, Einstellungen für deine Schneidmaschine, ein Testmuster für SculptLock und die echten Stunden deiner Aufträge im Angebot.",
-        "fr": "Nouveau : contours à découper à partir d'une image (dessin 2D), annuler et rétablir en métallerie, plus de facettes sur la tête automatiquement, repères de positionnement pour le pointage, réglages pour votre machine de découpe, échantillon d'essai SculptLock et heures réelles de vos travaux dans le devis.",
-        "es": "Novedades: contornos para cortar desde una imagen (dibujo 2D), deshacer y rehacer en carpintería metálica, más caras en la cabeza automáticamente, marcas de posicionamiento para el punteado, ajustes para tu máquina de corte, muestra de prueba para SculptLock y horas reales de tus trabajos en el presupuesto.",
-        "pt": "Novidades: contornos para cortar a partir de uma imagem (desenho 2D), desfazer e refazer na serralheria, mais faces na cabeça automaticamente, marcas de posicionamento para o ponteamento, configurações para sua máquina de corte, amostra de teste do SculptLock e horas reais dos seus trabalhos no orçamento.",
-        "ja": "新機能：画像から切断輪郭（2D 図面）、金物の元に戻す／やり直し、頭部に自動で面を多く、仮付け用の位置合わせ印、切断機の設定、SculptLock のテストサンプル、見積もりに実際の作業時間。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.246",
+    "version": "1.3.247",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "62b9fba836d4ef348d738a6afc5e8d98a08020e81bcde20f491ac633d64e6d57"
+        "sha256": "faaa9f845c8c25df8c007644bb543d996ddd66c34245c4ca8d2e13a53f113442"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "012500c1803d68ae723b7f1df846fc5a04abfdca52cd775d3472861ee8e423f6"
+        "sha256": "ba2a38cea5baa3f8810a9636518e87439cd170c7aa9697cef75d567c8cd295e5"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "dc3f54a16663c237e917a70184888762cd9a22a919476282ff02975d91d5ae23"
+          "sha256": "9995f93fa8536536806233fdc3c0d318b39be9e258625c19bef2072718eff9a7"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "f466d67a4c378c774107c409c1dd9365c65cb18550583df6124c70b4d0cc07af"
+          "sha256": "2f10a3d85dfb823226a17c643618af1838d16fd76e52814c2525b386126c3c28"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "79172109508b63c2e124252f7d60ffe8e8441dfe7c07b368b16bb1e5cd5cc31c"
+          "sha256": "9deb6e7910f97170a2ea4987c65a899c2ef6d817ca59a31aa2b60c218b116624"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "b11462f40bd5b515d35a84ed233e8c146d4c06cd12ec0c702a0cb7841205fd58"
+          "sha256": "7a3f31814b9d9f7cd59aee50ea373db6d52252e098ef8873b648085f019a02fa"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "4af84a6b8af4e44235e4a66d2d7dce3a1a1623f80f8eb4c7c0431eb736de686b"
+          "sha256": "2dc9a07b0a2ce3728bb3f052c43feeb836d878f780e3124fb04e0122726bbcaf"
         }
       ]
     }

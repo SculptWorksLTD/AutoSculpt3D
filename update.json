@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.243",
-  "notes": "Better start-up diagnostics for older Macs (macOS Catalina).",
+  "latest": "1.3.244",
+  "notes": "Fixes the black window on macOS Catalina.",
   "notes_i18n": {
-    "en": "Better start-up diagnostics for older Macs (macOS Catalina).",
-    "it": "Diagnosi dell'avvio migliorata per i Mac più vecchi (macOS Catalina).",
-    "de": "Bessere Startdiagnose für ältere Macs (macOS Catalina).",
-    "fr": "Meilleur diagnostic du démarrage sur les Mac plus anciens (macOS Catalina).",
-    "es": "Mejor diagnóstico del arranque en los Mac más antiguos (macOS Catalina).",
-    "pt": "Diagnóstico de inicialização melhorado para Macs mais antigos (macOS Catalina).",
-    "ja": "古い Mac（macOS Catalina）での起動診断を改善しました。"
+    "en": "Fixes the black window on macOS Catalina.",
+    "it": "Corretta la finestra nera su macOS Catalina.",
+    "de": "Behebt das schwarze Fenster unter macOS Catalina.",
+    "fr": "Corrige la fenêtre noire sur macOS Catalina.",
+    "es": "Corrige la ventana negra en macOS Catalina.",
+    "pt": "Corrige a janela preta no macOS Catalina.",
+    "ja": "macOS Catalina でウィンドウが黒いままになる問題を修正しました。"
   },
   "history": [
+    {
+      "date": "2026-12-17T14:34:13Z",
+      "version": "1.3.244",
+      "notes": {
+        "en": "Fixes the black window on macOS Catalina.",
+        "it": "Corretta la finestra nera su macOS Catalina.",
+        "de": "Behebt das schwarze Fenster unter macOS Catalina.",
+        "fr": "Corrige la fenêtre noire sur macOS Catalina.",
+        "es": "Corrige la ventana negra en macOS Catalina.",
+        "pt": "Corrige a janela preta no macOS Catalina.",
+        "ja": "macOS Catalina でウィンドウが黒いままになる問題を修正しました。"
+      }
+    },
     {
       "date": "2026-12-17T14:13:54Z",
       "version": "1.3.243",
@@ -518,23 +531,10 @@
         "pt": "Serralheria: os acessórios (dobradiças, fechaduras, puxadores, tampas, chumbadores…) agora se movem à mão na vista 3D; os movimentos ficam no projeto. Programa mais leve: removidas as partes que passaram para o AutoSculpt Studio.",
         "ja": "金属加工：付属品（蝶番、錠、取っ手、キャップ、アンカーなど）を3Dビューで手で動かせるようになりました。移動はプロジェクトに保存されます。AutoSculpt Studio に移った機能を取り除き、プログラムを軽くしました。"
       }
-    },
-    {
-      "date": "2026-11-26T17:31:55Z",
-      "version": "1.3.199",
-      "notes": {
-        "en": "The sculpture start page is simpler: the catalogue of ready-made shapes has been removed.",
-        "it": "La pagina iniziale delle sculture è più semplice: tolto il catalogo delle forme pronte.",
-        "de": "Die Startseite der Skulpturen ist einfacher: Der Katalog der fertigen Formen wurde entfernt.",
-        "fr": "La page d'accueil des sculptures est plus simple : le catalogue des formes prêtes a été retiré.",
-        "es": "La página de inicio de las esculturas es más sencilla: se ha quitado el catálogo de formas listas.",
-        "pt": "A página inicial das esculturas ficou mais simples: o catálogo de formas prontas foi removido.",
-        "ja": "彫刻のスタートページをシンプルにしました。既製の形のカタログを削除しました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.243",
+    "version": "1.3.244",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -544,12 +544,12 @@
     ]
   },
   "app": {
-    "version": "1.3.45",
+    "version": "1.3.46",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d40e686fabb6a3043ab78e99db88b6469879ca59345238c88b45a33428f1029b"
+        "sha256": "2721fc33e37349b16249ba851019fdd89a7ddb6867caa5f5985e808eeadfb143"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "56a8a4343f165ba016559407fd5a2479a3e6691b7036dd6291a3609b90e13737"
+          "sha256": "05b809f9c982987a4e3d01f5e5d29d28e8e5c2f608d63f44c08581d7285f0f53"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "b58240f0dfe320210dab7f30ac0d3aca9ebd0d8599d0a975751e0dff860e9c2c"
+          "sha256": "2ad12989c66080d2210e27f2e8972d7476fb91357a6c25fbd53fdc236f2ffda5"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "4e93fa09ee58ffa667ac335a7bcb906d76531dbfd8296e33a5d695f4aba51352"
+          "sha256": "dd3cd342555655cd08c1497b85f913bfbed5b11a28cd7e55a846ae0321a3e533"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "bf7d7a0a72322722370b37938dbf2da05f9c483b99c3d463767f9e98c8329408"
+          "sha256": "8fde07e798af1ccd22a44e73d9500b221edc978556a1fb74e5de5b36ba151d8f"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "095872f72c8e9e1536e88cb6e35294deb176ac5f9073663d8dc87f2b37af9840"
+          "sha256": "b0a297453ad91e0c380cbdb6217b48bf79ae767729accd7d833cd9f80a7c90ed"
         }
       ]
     }

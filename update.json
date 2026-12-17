@@ -1,28 +1,28 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.247",
-  "notes": "More detailed start-up diagnostics for older Macs.",
+  "latest": "1.3.248",
+  "notes": "Wind check corrected: how well the sculpture holds by its own weight was too optimistic for some supports, and the pull on the anchors could come out too low. Open your outdoor works again and look at the wind warning and at the sheet for the engineer. In the sheet for the engineer, the line of the anchors could say that the weight holds the sculpture when it does not.",
   "notes_i18n": {
-    "en": "More detailed start-up diagnostics for older Macs.",
-    "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
-    "de": "Genauere Startdiagnose für ältere Macs.",
-    "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
-    "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
-    "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
-    "ja": "古い Mac での起動診断をより詳しくしました。"
+    "en": "Wind check corrected: how well the sculpture holds by its own weight was too optimistic for some supports, and the pull on the anchors could come out too low. Open your outdoor works again and look at the wind warning and at the sheet for the engineer. In the sheet for the engineer, the line of the anchors could say that the weight holds the sculpture when it does not.",
+    "it": "Controllo del vento corretto: con alcuni appoggi la tenuta della scultura col proprio peso era troppo ottimista e il tiro sugli ancoranti poteva risultare troppo basso. Riapri i lavori per esterno e ricontrolla l'avviso del vento e la scheda per l'ingegnere. Nella scheda per l'ingegnere la riga degli ancoranti poteva dire che il peso tiene la scultura anche quando non è vero.",
+    "de": "Windprüfung korrigiert: Bei manchen Auflagen war die Standfestigkeit durch das Eigengewicht zu optimistisch, und der Zug an den Ankern konnte zu niedrig ausfallen. Öffnen Sie Ihre Arbeiten für draußen erneut und prüfen Sie die Windwarnung und das Blatt für den Ingenieur. Im Blatt für den Ingenieur konnte in der Zeile der Anker stehen, dass das Gewicht die Skulptur hält, obwohl das nicht stimmte.",
+    "fr": "Contrôle du vent corrigé : avec certains appuis, la tenue de la sculpture par son propre poids était trop optimiste et la traction sur les ancrages pouvait être trop faible. Rouvrez vos travaux d'extérieur et revérifiez l'avertissement du vent et la fiche pour l'ingénieur. Dans la fiche pour l'ingénieur, la ligne des ancrages pouvait indiquer que le poids retient la sculpture alors que ce n'était pas le cas.",
+    "es": "Comprobación del viento corregida: con algunos apoyos, la estabilidad de la escultura por su propio peso era demasiado optimista y el tiro de los anclajes podía salir demasiado bajo. Vuelva a abrir sus trabajos de exterior y revise el aviso del viento y la ficha para el ingeniero. En la ficha para el ingeniero, la línea de los anclajes podía decir que el peso sujeta la escultura cuando no era así.",
+    "pt": "Verificação do vento corrigida: com alguns apoios, a estabilidade da escultura pelo próprio peso era otimista demais e a tração nas ancoragens podia sair baixa demais. Abra novamente os seus trabalhos para área externa e confira o aviso do vento e a ficha para o engenheiro. Na ficha para o engenheiro, a linha das ancoragens podia dizer que o peso segura a escultura quando não era verdade.",
+    "ja": "風の確認を修正しました。支持の形によっては、自重で倒れずに耐える力が実際より大きく表示され、アンカーにかかる引張力が小さく表示されることがありました。屋外用の作品を開き直し、風の警告と構造技術者向けの資料をもう一度確認してください。 また、構造技術者向けの資料のアンカー欄に、実際には倒れる場合でも「自重で支えられる」と表示されることがありました。"
   },
   "history": [
     {
-      "date": "2026-12-17T15:28:25Z",
-      "version": "1.3.247",
+      "date": "2026-12-17T15:36:34Z",
+      "version": "1.3.248",
       "notes": {
-        "en": "More detailed start-up diagnostics for older Macs.",
-        "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
-        "de": "Genauere Startdiagnose für ältere Macs.",
-        "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
-        "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
-        "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
-        "ja": "古い Mac での起動診断をより詳しくしました。"
+        "en": "Wind check corrected: how well the sculpture holds by its own weight was too optimistic for some supports, and the pull on the anchors could come out too low. Open your outdoor works again and look at the wind warning and at the sheet for the engineer. In the sheet for the engineer, the line of the anchors could say that the weight holds the sculpture when it does not.",
+        "it": "Controllo del vento corretto: con alcuni appoggi la tenuta della scultura col proprio peso era troppo ottimista e il tiro sugli ancoranti poteva risultare troppo basso. Riapri i lavori per esterno e ricontrolla l'avviso del vento e la scheda per l'ingegnere. Nella scheda per l'ingegnere la riga degli ancoranti poteva dire che il peso tiene la scultura anche quando non è vero.",
+        "de": "Windprüfung korrigiert: Bei manchen Auflagen war die Standfestigkeit durch das Eigengewicht zu optimistisch, und der Zug an den Ankern konnte zu niedrig ausfallen. Öffnen Sie Ihre Arbeiten für draußen erneut und prüfen Sie die Windwarnung und das Blatt für den Ingenieur. Im Blatt für den Ingenieur konnte in der Zeile der Anker stehen, dass das Gewicht die Skulptur hält, obwohl das nicht stimmte.",
+        "fr": "Contrôle du vent corrigé : avec certains appuis, la tenue de la sculpture par son propre poids était trop optimiste et la traction sur les ancrages pouvait être trop faible. Rouvrez vos travaux d'extérieur et revérifiez l'avertissement du vent et la fiche pour l'ingénieur. Dans la fiche pour l'ingénieur, la ligne des ancrages pouvait indiquer que le poids retient la sculpture alors que ce n'était pas le cas.",
+        "es": "Comprobación del viento corregida: con algunos apoyos, la estabilidad de la escultura por su propio peso era demasiado optimista y el tiro de los anclajes podía salir demasiado bajo. Vuelva a abrir sus trabajos de exterior y revise el aviso del viento y la ficha para el ingeniero. En la ficha para el ingeniero, la línea de los anclajes podía decir que el peso sujeta la escultura cuando no era así.",
+        "pt": "Verificação do vento corrigida: com alguns apoios, a estabilidade da escultura pelo próprio peso era otimista demais e a tração nas ancoragens podia sair baixa demais. Abra novamente os seus trabalhos para área externa e confira o aviso do vento e a ficha para o engenheiro. Na ficha para o engenheiro, a linha das ancoragens podia dizer que o peso segura a escultura quando não era verdade.",
+        "ja": "風の確認を修正しました。支持の形によっては、自重で倒れずに耐える力が実際より大きく表示され、アンカーにかかる引張力が小さく表示されることがありました。屋外用の作品を開き直し、風の警告と構造技術者向けの資料をもう一度確認してください。 また、構造技術者向けの資料のアンカー欄に、実際には倒れる場合でも「自重で支えられる」と表示されることがありました。"
       }
     },
     {
@@ -534,12 +534,12 @@
     }
   ],
   "ui": {
-    "version": "1.3.247",
+    "version": "1.3.248",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "faaa9f845c8c25df8c007644bb543d996ddd66c34245c4ca8d2e13a53f113442"
+        "sha256": "65b50f9de432790bb0180aa1a05492256f1149722cd6a57401f8c74c2a2de72c"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "ba2a38cea5baa3f8810a9636518e87439cd170c7aa9697cef75d567c8cd295e5"
+        "sha256": "a216b72f588d9c6b8a0fb76292209c89dc53f9b44f484d86f54c260649d543ee"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "9995f93fa8536536806233fdc3c0d318b39be9e258625c19bef2072718eff9a7"
+          "sha256": "c7dfc77cf64b870d7e74ad2cb6b75b2e9ca93d804072e5f1d8ee653391e7700b"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "2f10a3d85dfb823226a17c643618af1838d16fd76e52814c2525b386126c3c28"
+          "sha256": "d564cde58bb4cdb49d9b9c675c2572c3b7824b53bb8e7ae1efc08801d19dec3c"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "9deb6e7910f97170a2ea4987c65a899c2ef6d817ca59a31aa2b60c218b116624"
+          "sha256": "933bf149e2e5337f5d956abcc86cf49bbdc69f5ac94caa3367fe3090d190bfc0"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "7a3f31814b9d9f7cd59aee50ea373db6d52252e098ef8873b648085f019a02fa"
+          "sha256": "446c6c929d5826a99744e3e2509422bd271455c0ddd1bd63c5fe56b8d45166e1"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "2dc9a07b0a2ce3728bb3f052c43feeb836d878f780e3124fb04e0122726bbcaf"
+          "sha256": "dc5e08b5557a646e3d2c0fc6ee3a173cf35a9ae9fbba4a19e98bcb5df3571f9b"
         }
       ]
     }

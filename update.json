@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.245",
-  "notes": "macOS Catalina: the 3D view is switched on in the program window.",
+  "latest": "1.3.246",
+  "notes": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
   "notes_i18n": {
-    "en": "macOS Catalina: the 3D view is switched on in the program window.",
-    "it": "macOS Catalina: la vista 3D viene attivata nella finestra del programma.",
-    "de": "macOS Catalina: Die 3D-Ansicht wird im Programmfenster eingeschaltet.",
-    "fr": "macOS Catalina : la vue 3D est activée dans la fenêtre du programme.",
-    "es": "macOS Catalina: la vista 3D se activa en la ventana del programa.",
-    "pt": "macOS Catalina: a vista 3D é ativada na janela do programa.",
-    "ja": "macOS Catalina：プログラムのウィンドウで 3D 表示を有効にします。"
+    "en": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
+    "it": "macOS Catalina: il programma ora parte (vista 3D attivata prima di caricare la pagina).",
+    "de": "macOS Catalina: Das Programm startet jetzt (3D-Ansicht vor dem Laden der Seite eingeschaltet).",
+    "fr": "macOS Catalina : le programme démarre désormais (vue 3D activée avant le chargement de la page).",
+    "es": "macOS Catalina: el programa ya arranca (vista 3D activada antes de cargar la página).",
+    "pt": "macOS Catalina: o programa agora inicia (vista 3D ativada antes de carregar a página).",
+    "ja": "macOS Catalina：プログラムが起動するようになりました（ページの読み込み前に 3D 表示を有効化）。"
   },
   "history": [
+    {
+      "date": "2026-12-17T15:08:40Z",
+      "version": "1.3.246",
+      "notes": {
+        "en": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
+        "it": "macOS Catalina: il programma ora parte (vista 3D attivata prima di caricare la pagina).",
+        "de": "macOS Catalina: Das Programm startet jetzt (3D-Ansicht vor dem Laden der Seite eingeschaltet).",
+        "fr": "macOS Catalina : le programme démarre désormais (vue 3D activée avant le chargement de la page).",
+        "es": "macOS Catalina: el programa ya arranca (vista 3D activada antes de cargar la página).",
+        "pt": "macOS Catalina: o programa agora inicia (vista 3D ativada antes de carregar a página).",
+        "ja": "macOS Catalina：プログラムが起動するようになりました（ページの読み込み前に 3D 表示を有効化）。"
+      }
+    },
     {
       "date": "2026-12-17T14:45:50Z",
       "version": "1.3.245",
@@ -518,38 +531,25 @@
         "pt": "Novidades: contornos para cortar a partir de uma imagem (desenho 2D), desfazer e refazer na serralheria, mais faces na cabeça automaticamente, marcas de posicionamento para o ponteamento, configurações para sua máquina de corte, amostra de teste do SculptLock e horas reais dos seus trabalhos no orçamento.",
         "ja": "新機能：画像から切断輪郭（2D 図面）、金物の元に戻す／やり直し、頭部に自動で面を多く、仮付け用の位置合わせ印、切断機の設定、SculptLock のテストサンプル、見積もりに実際の作業時間。"
       }
-    },
-    {
-      "date": "2026-11-27T12:24:16Z",
-      "version": "1.3.201",
-      "notes": {
-        "en": "Small and medium sculptures now get more facets and a shorter minimum edge by default (10 mm up to 1 m), so faces, eyes and paws keep their detail.",
-        "it": "Le sculture piccole e medie hanno ora di serie più facce e un lato minimo più corto (10 mm fino a 1 m): musi, occhi e zampe restano dettagliati.",
-        "de": "Kleine und mittlere Skulpturen erhalten jetzt standardmäßig mehr Facetten und eine kürzere Mindestkante (10 mm bis 1 m), damit Gesichter, Augen und Pfoten detailliert bleiben.",
-        "fr": "Les petites et moyennes sculptures ont désormais par défaut plus de facettes et une arête minimale plus courte (10 mm jusqu'à 1 m) : visages, yeux et pattes restent détaillés.",
-        "es": "Las esculturas pequeñas y medianas tienen ahora por defecto más caras y un lado mínimo más corto (10 mm hasta 1 m): caras, ojos y patas conservan el detalle.",
-        "pt": "Esculturas pequenas e médias agora têm por padrão mais faces e uma aresta mínima mais curta (10 mm até 1 m): rostos, olhos e patas mantêm os detalhes.",
-        "ja": "小型・中型の彫刻は標準で面が増え、最小辺が短くなりました（1 m まで 10 mm）。顔・目・脚の細部が残ります。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.245",
+    "version": "1.3.246",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "d52de7adda2fcd3d8ac4970099467f2c56e16a6de921153607c747a6f737a2ed"
+        "sha256": "62b9fba836d4ef348d738a6afc5e8d98a08020e81bcde20f491ac633d64e6d57"
       }
     ]
   },
   "app": {
-    "version": "1.3.47",
+    "version": "1.3.48",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "1b066dfafe9f3760b351a28da1df61879117bfe4cf450dc71d3c45e037511dc4"
+        "sha256": "012500c1803d68ae723b7f1df846fc5a04abfdca52cd775d3472861ee8e423f6"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "16df52b39ef093e7330f274f354b4bab76ac740de73d2bcef56b6a481533bfaf"
+          "sha256": "dc3f54a16663c237e917a70184888762cd9a22a919476282ff02975d91d5ae23"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "a41ff05ce34382f993b0ef5967ce1c713b2e4fe9927d53b8184ad940ad132e73"
+          "sha256": "f466d67a4c378c774107c409c1dd9365c65cb18550583df6124c70b4d0cc07af"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "6562fae35e73d96fbd2932a74f567a3ffc81261f1931791fbf783c6adb620b57"
+          "sha256": "79172109508b63c2e124252f7d60ffe8e8441dfe7c07b368b16bb1e5cd5cc31c"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "8c668955a9b194b587260b4644923d99a84807d6e3f654549aa78f16ad163f1b"
+          "sha256": "b11462f40bd5b515d35a84ed233e8c146d4c06cd12ec0c702a0cb7841205fd58"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "27af9e3ef14168b9a269d9932a82a2cbd769e0a04e6aa633283e8b4cc8d6fe7b"
+          "sha256": "4af84a6b8af4e44235e4a66d2d7dce3a1a1623f80f8eb4c7c0431eb736de686b"
         }
       ]
     }

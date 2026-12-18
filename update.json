@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.257",
-  "notes": "Sculptures: click a piece and choose «On its own, 360°» — the piece turns by itself with the numbers of the pieces welded to it, to understand how it goes together.",
+  "latest": "1.3.258",
+  "notes": "Metalwork: the folded edges of ornamental sheets can now be bent by hand — the laser cuts slots (or a dashed cut) along the bend lines. Choose it in «How the edges are bent»; the press brake stays as a choice.",
   "notes_i18n": {
-    "en": "Sculptures: click a piece and choose «On its own, 360°» — the piece turns by itself with the numbers of the pieces welded to it, to understand how it goes together.",
-    "it": "Sculture: clicca un pezzo e scegli «Da solo, a 360°» — il pezzo gira da solo con i numeri dei pezzi saldati a lui, per capirne il montaggio.",
-    "de": "Skulpturen: Teil anklicken und «Einzeln, 360°» wählen — das Teil dreht sich mit den Nummern der angeschweißten Teile, um den Zusammenbau zu verstehen.",
-    "fr": "Sculptures : cliquez une pièce et choisissez «Seule, à 360°» — la pièce tourne avec les numéros des pièces soudées à elle, pour comprendre le montage.",
-    "es": "Esculturas: haz clic en una pieza y elige «Sola, a 360°» — la pieza gira con los números de las piezas soldadas a ella, para entender el montaje.",
-    "pt": "Esculturas: clique numa peça e escolha «Sozinha, 360°» — a peça gira com os números das peças soldadas a ela, para entender a montagem.",
-    "ja": "彫刻：部品をクリックして「単独で360°」を選ぶと、溶接される部品の番号とともに回転表示され、組み立て方がわかります。"
+    "en": "Metalwork: the folded edges of ornamental sheets can now be bent by hand — the laser cuts slots (or a dashed cut) along the bend lines. Choose it in «How the edges are bent»; the press brake stays as a choice.",
+    "it": "Carpenteria: i bordi piegati delle lamiere ornamentali ora si possono piegare a mano — il laser taglia le asole (o un tratteggio) sulle linee di piega. Si sceglie in «Come si piegano i bordi»; la pressa piegatrice resta come scelta.",
+    "de": "Metallbau: Die gebogenen Ränder der Zierbleche lassen sich jetzt von Hand biegen — der Laser schneidet Schlitze (oder eine Strichlinie) entlang der Biegelinien. Auswahl unter «Wie die Ränder gebogen werden».",
+    "fr": "Métallerie : les bords pliés des tôles décoratives se plient maintenant à la main — le laser découpe des fentes (ou un pointillé) sur les lignes de pliage. Choix dans «Comment plier les bords».",
+    "es": "Carpintería metálica: los bordes doblados de las chapas ornamentales ahora se doblan a mano — el láser corta ranuras (o un trazo discontinuo) en las líneas de plegado. Se elige en «Cómo se doblan los bordes».",
+    "pt": "Serralharia: as bordas dobradas das chapas ornamentais agora dobram à mão — o laser corta rasgos (ou um tracejado) nas linhas de dobra. Escolha em «Como dobrar as bordas».",
+    "ja": "金属加工：装飾板の折り曲げ縁を手で曲げられるようになりました。レーザーが曲げ線に沿ってスロット（または破線）を切ります。「縁の曲げ方」で選べます。"
   },
   "history": [
+    {
+      "date": "2026-12-18T11:05:01Z",
+      "version": "1.3.258",
+      "notes": {
+        "en": "Metalwork: the folded edges of ornamental sheets can now be bent by hand — the laser cuts slots (or a dashed cut) along the bend lines. Choose it in «How the edges are bent»; the press brake stays as a choice.",
+        "it": "Carpenteria: i bordi piegati delle lamiere ornamentali ora si possono piegare a mano — il laser taglia le asole (o un tratteggio) sulle linee di piega. Si sceglie in «Come si piegano i bordi»; la pressa piegatrice resta come scelta.",
+        "de": "Metallbau: Die gebogenen Ränder der Zierbleche lassen sich jetzt von Hand biegen — der Laser schneidet Schlitze (oder eine Strichlinie) entlang der Biegelinien. Auswahl unter «Wie die Ränder gebogen werden».",
+        "fr": "Métallerie : les bords pliés des tôles décoratives se plient maintenant à la main — le laser découpe des fentes (ou un pointillé) sur les lignes de pliage. Choix dans «Comment plier les bords».",
+        "es": "Carpintería metálica: los bordes doblados de las chapas ornamentales ahora se doblan a mano — el láser corta ranuras (o un trazo discontinuo) en las líneas de plegado. Se elige en «Cómo se doblan los bordes».",
+        "pt": "Serralharia: as bordas dobradas das chapas ornamentais agora dobram à mão — o laser corta rasgos (ou um tracejado) nas linhas de dobra. Escolha em «Como dobrar as bordas».",
+        "ja": "金属加工：装飾板の折り曲げ縁を手で曲げられるようになりました。レーザーが曲げ線に沿ってスロット（または破線）を切ります。「縁の曲げ方」で選べます。"
+      }
+    },
     {
       "date": "2026-12-18T10:47:22Z",
       "version": "1.3.257",
@@ -518,28 +531,15 @@
         "pt": "Acessórios de serralheria escolhidos à mão numa lista (com sugestões) e furos indicados nos tubos; novos perfis: cantoneiras, perfis U e vigas IPE/HEA; grades extensíveis e sanfonadas, escadas com viga central, coberturas com calha, grelhas e tampas; prensa dobradeira; vídeo do produto, avaliações dos clientes, orçamento PDF caprichado, lista de trabalhos; rede de oficinas: pedidos do portal, corte a laser e dobra entre oficinas, respostas automáticas, sobras da rede, fotos do local do cliente e imagem de como ficará; manual com imagens; gráficos leves para PCs lentos.",
         "ja": "製缶の付属品を一覧から手で選択（おすすめ付き）、パイプに穴位置を表示。新しい形鋼：アングル、溝形鋼、IPE/HEA 梁。伸縮・アコーディオン式の面格子、中央桁の階段、雨どい付きひさし、グレーチングと蓋。プレスブレーキ。製品動画、お客様のレビュー、見やすい PDF 見積り、案件一覧。工場ネットワーク：ポータルからの注文、工場間のレーザー切断と曲げ、自動回答、ネットワークの端材、お客様の現場写真と完成イメージ。画像付きマニュアル。遅い PC 向けの軽いグラフィック。"
       }
-    },
-    {
-      "date": "2026-11-28T06:37:49Z",
-      "version": "1.3.212",
-      "notes": {
-        "en": "AutoSculpt 3D now behaves like a program and not like a web page: its own right-click menus (Cut, Copy, Paste in the fields; views, measuring, Delete and presentation on the 3D view), no accidental zoom, reload or text selection, links open in your browser or mail program, and the window opens in the colour of your theme. Ctrl/⌘ + and − change the size of texts and panels, Ctrl/⌘ F searches a command, Ctrl/⌘ P makes the PDF.",
-        "it": "AutoSculpt 3D ora si comporta da programma e non da pagina web: menu propri col tasto destro (Taglia, Copia, Incolla nei campi; viste, misura, Elimina e presentazione sulla vista 3D), niente zoom, ricarica o selezione del testo per sbaglio, i collegamenti si aprono nel browser o nella posta, e la finestra si apre nel colore del tuo tema. Ctrl/⌘ + e − cambiano la dimensione di testi e pannelli, Ctrl/⌘ F cerca un comando, Ctrl/⌘ P crea il PDF.",
-        "de": "AutoSculpt 3D verhält sich jetzt wie ein Programm und nicht wie eine Webseite: eigene Rechtsklick-Menüs (Ausschneiden, Kopieren, Einfügen in den Feldern; Ansichten, Messen, Löschen und Präsentation in der 3D-Ansicht), kein versehentliches Zoomen, Neuladen oder Markieren von Text, Links öffnen sich im Browser oder Mailprogramm, und das Fenster öffnet sich in der Farbe Ihres Designs. Strg/⌘ + und − ändern die Größe von Texten und Bereichen, Strg/⌘ F sucht einen Befehl, Strg/⌘ P erstellt das PDF.",
-        "fr": "AutoSculpt 3D se comporte maintenant comme un programme et non comme une page web : ses propres menus du clic droit (Couper, Copier, Coller dans les champs ; vues, mesure, Supprimer et présentation sur la vue 3D), plus de zoom, de rechargement ou de sélection de texte par erreur, les liens s'ouvrent dans le navigateur ou la messagerie, et la fenêtre s'ouvre dans la couleur de votre thème. Ctrl/⌘ + et − changent la taille des textes et des panneaux, Ctrl/⌘ F cherche une commande, Ctrl/⌘ P crée le PDF.",
-        "es": "AutoSculpt 3D ahora se comporta como un programa y no como una página web: menús propios con el clic derecho (Cortar, Copiar, Pegar en los campos; vistas, medición, Eliminar y presentación en la vista 3D), sin zoom, recarga ni selección de texto por error, los enlaces se abren en el navegador o el correo, y la ventana se abre con el color de tu tema. Ctrl/⌘ + y − cambian el tamaño de textos y paneles, Ctrl/⌘ F busca un comando, Ctrl/⌘ P crea el PDF.",
-        "pt": "O AutoSculpt 3D agora comporta-se como um programa e não como uma página web: menus próprios com o clique direito (Cortar, Copiar, Colar nos campos; vistas, medição, Eliminar e apresentação na vista 3D), sem zoom, recarregamento ou seleção de texto por engano, os links abrem no navegador ou no correio, e a janela abre na cor do seu tema. Ctrl/⌘ + e − mudam o tamanho de textos e painéis, Ctrl/⌘ F procura um comando, Ctrl/⌘ P cria o PDF.",
-        "ja": "AutoSculpt 3Dはウェブページではなくプログラムとして動作するようになりました：独自の右クリックメニュー（入力欄では切り取り・コピー・貼り付け、3Dビューでは視点・計測・削除・プレゼンテーション）、誤ってズーム・再読み込み・文字選択されることはなく、リンクはブラウザーやメールソフトで開き、ウィンドウはテーマの色で開きます。Ctrl/⌘ +と−で文字とパネルの大きさを変更、Ctrl/⌘ Fでコマンド検索、Ctrl/⌘ PでPDFを作成します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.257",
+    "version": "1.3.258",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "df35e4208e3a58c9eac127410ca7a3fcec83a1e448759d39b4038dd13f691785"
+        "sha256": "9dff4a67d7ac0923936aa9a4c08083a5da91c82fcc74f97d47daf64e78a7fa3a"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "37dd468f2992502e892b00b83446d54f2ffe4f177bc83b67b0e629809268d11a"
+        "sha256": "53c567fe80b253bc1887162ade7065107ec36bcd89ab68bd3a37a623292eed09"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "65fc5b5c16fc53d6b3dd1732f0564c043e008f200eca7f0d248c16a3dc6bdf5a"
+          "sha256": "4729b136ac4321cfa5927a94c1b049b971f8b46fd847eae6f4e9d77823fa74f3"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "cfc1f06b1e973c17028e9a98226538219cb2ccd4be01e25797fb5eee3936e47a"
+          "sha256": "f8b77aae6fe8b3976f763ffa932b66d0737d0eb980aa3fe8b4077f65db6bddac"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "58d7a8c339c6a3cc90b87cc3b66cc1688483738ed800b1bb1ec17f4fbf018abe"
+          "sha256": "36375694252bbb2eabccd6529e1ff1d2169e773e749d01ce377f41b0608995c2"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "2d6e9f44805e4b7caae53ff353970437fcae0ba7d998ea7ef06f8b524de5899c"
+          "sha256": "1ae33a4e3d920cde6b389a71de8dc136107612c2dc8ce3838d03bb1f430231ae"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "6364ff896f4553c60a130b9145dea28f835c905344aec661a46127bd958e7601"
+          "sha256": "e3e35c122aa75a2511b48223984d9bef25c3cc71d403aececb931380d3fb6a46"
         }
       ]
     }

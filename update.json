@@ -1,41 +1,41 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.249",
-  "notes": "Metalwork: the program now says how many kg/m² mezzanines, stairs, shelving, tables, canopies and gazebos hold, which part is the weakest, and finds the lightest profiles that hold; new jobs start from profiles that hold the usual load. Railings: new ones start from common use and posts at uneven distances are checked correctly. Sculptures: push needed to bend by hand, wind held without anchors, slightly better nesting.",
+  "latest": "1.3.250",
+  "notes": "A click outside a window that opens at start-up (news, company details, guided tour) now closes it: the program never seems blocked.",
   "notes_i18n": {
-    "en": "Metalwork: the program now says how many kg/m² mezzanines, stairs, shelving, tables, canopies and gazebos hold, which part is the weakest, and finds the lightest profiles that hold; new jobs start from profiles that hold the usual load. Railings: new ones start from common use and posts at uneven distances are checked correctly. Sculptures: push needed to bend by hand, wind held without anchors, slightly better nesting.",
-    "it": "Carpenteria: il programma dice quanti kg/m² reggono soppalchi, scale, scaffali, tavoli, pensiline e gazebo, qual è il punto più debole, e trova i profili più leggeri che reggono; i lavori nuovi partono da profili che reggono il carico usuale. Ringhiere: quelle nuove partono dall'uso comune e i montanti a distanze diverse sono controllati correttamente. Sculture: forza per piegare a mano, vento retto senza ancoraggi, pezzi disposti un po' meglio sulle lamiere.",
-    "de": "Metallbau: Das Programm zeigt jetzt, wie viele kg/m² Zwischenböden, Treppen, Regale, Tische, Vordächer und Pavillons tragen, welches Teil das schwächste ist, und findet die leichtesten tragfähigen Profile; neue Arbeiten beginnen mit Profilen für die übliche Last. Geländer: Neue beginnen mit allgemeiner Nutzung, ungleiche Pfostenabstände werden richtig geprüft. Skulpturen: Kraft zum Biegen von Hand, Wind ohne Anker, etwas bessere Blechausnutzung.",
-    "fr": "Métallerie : le programme indique combien de kg/m² supportent mezzanines, escaliers, rayonnages, tables, marquises et tonnelles, quel est le point le plus faible, et trouve les profilés les plus légers qui tiennent ; les nouveaux ouvrages partent de profilés adaptés à la charge usuelle. Garde-corps : les nouveaux partent de l'usage commun et les poteaux à distances inégales sont bien vérifiés. Sculptures : force pour plier à la main, vent supporté sans ancrage, imbrication un peu meilleure.",
-    "es": "Carpintería metálica: el programa dice cuántos kg/m² aguantan altillos, escaleras, estanterías, mesas, marquesinas y cenadores, cuál es el punto más débil, y busca los perfiles más ligeros que aguantan; los trabajos nuevos parten de perfiles para la carga habitual. Barandillas: las nuevas parten del uso común y los postes a distancias desiguales se comprueban bien. Esculturas: fuerza para plegar a mano, viento sin anclajes, piezas algo mejor colocadas en la chapa.",
-    "pt": "Serralheria: o programa diz quantos kg/m² aguentam mezaninos, escadas, estantes, mesas, marquises e gazebos, qual é o ponto mais fraco, e encontra os perfis mais leves que aguentam; os trabalhos novos partem de perfis para a carga habitual. Guarda-corpos: os novos partem do uso comum e os montantes a distâncias desiguais são bem verificados. Esculturas: força para dobrar à mão, vento sem ancoragens, peças um pouco mais bem dispostas na chapa.",
-    "ja": "金物製作：中二階、階段、棚、テーブル、ひさし、東屋が何kg/m²に耐えられるか、最も弱い部材はどれかを表示し、耐えられる最も軽い形材を探せます。新しい作品は標準荷重に耐える形材から始まります。手すり：新規は共用の設定から始まり、間隔の異なる支柱も正しく確認します。彫刻：手曲げに必要な力、アンカーなしで耐えられる風速、板取りの改善。"
+    "en": "A click outside a window that opens at start-up (news, company details, guided tour) now closes it: the program never seems blocked.",
+    "it": "Un clic fuori da una finestra che si apre all'avvio (novità, dati dell'azienda, giro guidato) ora la chiude: il programma non sembra più bloccato.",
+    "de": "Ein Klick außerhalb eines Fensters, das sich beim Start öffnet (Neuigkeiten, Firmendaten, Rundgang), schließt es jetzt: Das Programm wirkt nie mehr blockiert.",
+    "fr": "Un clic en dehors d'une fenêtre ouverte au démarrage (nouveautés, coordonnées de l'entreprise, visite guidée) la ferme désormais : le programme ne semble plus bloqué.",
+    "es": "Un clic fuera de una ventana que se abre al inicio (novedades, datos de la empresa, recorrido guiado) ahora la cierra: el programa ya no parece bloqueado.",
+    "pt": "Um clique fora de uma janela que abre no início (novidades, dados da empresa, tour guiado) agora a fecha: o programa não parece mais travado.",
+    "ja": "起動時に開くウィンドウ（新機能、会社情報、ガイドツアー）の外をクリックすると閉じるようになりました。プログラムが止まったように見えることはもうありません。"
   },
   "history": [
     {
-      "date": "2026-12-17T17:00:05Z",
-      "version": "1.3.249",
+      "date": "2026-12-18T07:53:30Z",
+      "version": "1.3.250",
       "notes": {
-        "en": "Metalwork: the program now says how many kg/m² mezzanines, stairs, shelving, tables, canopies and gazebos hold, which part is the weakest, and finds the lightest profiles that hold; new jobs start from profiles that hold the usual load. Railings: new ones start from common use and posts at uneven distances are checked correctly. Sculptures: push needed to bend by hand, wind held without anchors, slightly better nesting.",
-        "it": "Carpenteria: il programma dice quanti kg/m² reggono soppalchi, scale, scaffali, tavoli, pensiline e gazebo, qual è il punto più debole, e trova i profili più leggeri che reggono; i lavori nuovi partono da profili che reggono il carico usuale. Ringhiere: quelle nuove partono dall'uso comune e i montanti a distanze diverse sono controllati correttamente. Sculture: forza per piegare a mano, vento retto senza ancoraggi, pezzi disposti un po' meglio sulle lamiere.",
-        "de": "Metallbau: Das Programm zeigt jetzt, wie viele kg/m² Zwischenböden, Treppen, Regale, Tische, Vordächer und Pavillons tragen, welches Teil das schwächste ist, und findet die leichtesten tragfähigen Profile; neue Arbeiten beginnen mit Profilen für die übliche Last. Geländer: Neue beginnen mit allgemeiner Nutzung, ungleiche Pfostenabstände werden richtig geprüft. Skulpturen: Kraft zum Biegen von Hand, Wind ohne Anker, etwas bessere Blechausnutzung.",
-        "fr": "Métallerie : le programme indique combien de kg/m² supportent mezzanines, escaliers, rayonnages, tables, marquises et tonnelles, quel est le point le plus faible, et trouve les profilés les plus légers qui tiennent ; les nouveaux ouvrages partent de profilés adaptés à la charge usuelle. Garde-corps : les nouveaux partent de l'usage commun et les poteaux à distances inégales sont bien vérifiés. Sculptures : force pour plier à la main, vent supporté sans ancrage, imbrication un peu meilleure.",
-        "es": "Carpintería metálica: el programa dice cuántos kg/m² aguantan altillos, escaleras, estanterías, mesas, marquesinas y cenadores, cuál es el punto más débil, y busca los perfiles más ligeros que aguantan; los trabajos nuevos parten de perfiles para la carga habitual. Barandillas: las nuevas parten del uso común y los postes a distancias desiguales se comprueban bien. Esculturas: fuerza para plegar a mano, viento sin anclajes, piezas algo mejor colocadas en la chapa.",
-        "pt": "Serralheria: o programa diz quantos kg/m² aguentam mezaninos, escadas, estantes, mesas, marquises e gazebos, qual é o ponto mais fraco, e encontra os perfis mais leves que aguentam; os trabalhos novos partem de perfis para a carga habitual. Guarda-corpos: os novos partem do uso comum e os montantes a distâncias desiguais são bem verificados. Esculturas: força para dobrar à mão, vento sem ancoragens, peças um pouco mais bem dispostas na chapa.",
-        "ja": "金物製作：中二階、階段、棚、テーブル、ひさし、東屋が何kg/m²に耐えられるか、最も弱い部材はどれかを表示し、耐えられる最も軽い形材を探せます。新しい作品は標準荷重に耐える形材から始まります。手すり：新規は共用の設定から始まり、間隔の異なる支柱も正しく確認します。彫刻：手曲げに必要な力、アンカーなしで耐えられる風速、板取りの改善。"
+        "en": "A click outside a window that opens at start-up (news, company details, guided tour) now closes it: the program never seems blocked.",
+        "it": "Un clic fuori da una finestra che si apre all'avvio (novità, dati dell'azienda, giro guidato) ora la chiude: il programma non sembra più bloccato.",
+        "de": "Ein Klick außerhalb eines Fensters, das sich beim Start öffnet (Neuigkeiten, Firmendaten, Rundgang), schließt es jetzt: Das Programm wirkt nie mehr blockiert.",
+        "fr": "Un clic en dehors d'une fenêtre ouverte au démarrage (nouveautés, coordonnées de l'entreprise, visite guidée) la ferme désormais : le programme ne semble plus bloqué.",
+        "es": "Un clic fuera de una ventana que se abre al inicio (novedades, datos de la empresa, recorrido guiado) ahora la cierra: el programa ya no parece bloqueado.",
+        "pt": "Um clique fora de uma janela que abre no início (novidades, dados da empresa, tour guiado) agora a fecha: o programa não parece mais travado.",
+        "ja": "起動時に開くウィンドウ（新機能、会社情報、ガイドツアー）の外をクリックすると閉じるようになりました。プログラムが止まったように見えることはもうありません。"
       }
     },
     {
-      "date": "2026-12-17T15:36:34Z",
-      "version": "1.3.248",
+      "date": "2026-12-17T15:28:25Z",
+      "version": "1.3.247",
       "notes": {
-        "en": "Wind check corrected: how well the sculpture holds by its own weight was too optimistic for some supports, and the pull on the anchors could come out too low. Open your outdoor works again and look at the wind warning and at the sheet for the engineer. In the sheet for the engineer, the line of the anchors could say that the weight holds the sculpture when it does not.",
-        "it": "Controllo del vento corretto: con alcuni appoggi la tenuta della scultura col proprio peso era troppo ottimista e il tiro sugli ancoranti poteva risultare troppo basso. Riapri i lavori per esterno e ricontrolla l'avviso del vento e la scheda per l'ingegnere. Nella scheda per l'ingegnere la riga degli ancoranti poteva dire che il peso tiene la scultura anche quando non è vero.",
-        "de": "Windprüfung korrigiert: Bei manchen Auflagen war die Standfestigkeit durch das Eigengewicht zu optimistisch, und der Zug an den Ankern konnte zu niedrig ausfallen. Öffnen Sie Ihre Arbeiten für draußen erneut und prüfen Sie die Windwarnung und das Blatt für den Ingenieur. Im Blatt für den Ingenieur konnte in der Zeile der Anker stehen, dass das Gewicht die Skulptur hält, obwohl das nicht stimmte.",
-        "fr": "Contrôle du vent corrigé : avec certains appuis, la tenue de la sculpture par son propre poids était trop optimiste et la traction sur les ancrages pouvait être trop faible. Rouvrez vos travaux d'extérieur et revérifiez l'avertissement du vent et la fiche pour l'ingénieur. Dans la fiche pour l'ingénieur, la ligne des ancrages pouvait indiquer que le poids retient la sculpture alors que ce n'était pas le cas.",
-        "es": "Comprobación del viento corregida: con algunos apoyos, la estabilidad de la escultura por su propio peso era demasiado optimista y el tiro de los anclajes podía salir demasiado bajo. Vuelva a abrir sus trabajos de exterior y revise el aviso del viento y la ficha para el ingeniero. En la ficha para el ingeniero, la línea de los anclajes podía decir que el peso sujeta la escultura cuando no era así.",
-        "pt": "Verificação do vento corrigida: com alguns apoios, a estabilidade da escultura pelo próprio peso era otimista demais e a tração nas ancoragens podia sair baixa demais. Abra novamente os seus trabalhos para área externa e confira o aviso do vento e a ficha para o engenheiro. Na ficha para o engenheiro, a linha das ancoragens podia dizer que o peso segura a escultura quando não era verdade.",
-        "ja": "風の確認を修正しました。支持の形によっては、自重で倒れずに耐える力が実際より大きく表示され、アンカーにかかる引張力が小さく表示されることがありました。屋外用の作品を開き直し、風の警告と構造技術者向けの資料をもう一度確認してください。 また、構造技術者向けの資料のアンカー欄に、実際には倒れる場合でも「自重で支えられる」と表示されることがありました。"
+        "en": "More detailed start-up diagnostics for older Macs.",
+        "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
+        "de": "Genauere Startdiagnose für ältere Macs.",
+        "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
+        "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
+        "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
+        "ja": "古い Mac での起動診断をより詳しくしました。"
       }
     },
     {
@@ -534,12 +534,12 @@
     }
   ],
   "ui": {
-    "version": "1.3.249",
+    "version": "1.3.250",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "64486876d49a98e28419f913e1b06a4f0083810b9dcce2c466b57282979c37ad"
+        "sha256": "f797671a733a3b729e1a3f2399e7b74a045d142386b40b6243291da1aee38bb9"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "8ff51c11299a2aceb16bd44c3cb7ba60b4c6ab52c64a5ee8ea4f388b8e8f8c02"
+        "sha256": "7f546ae2aa58ec97f07202be0748d0ab13f3db24fc95b254285715d6ced854b4"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "4d70494298f813dc5f1e26e90278751c499996a776ea4576fe6d282c0807ccbe"
+          "sha256": "78b0636ff31ba425f140550093cbc3649208c5fd1681bfaa6d8b28adff6c7efb"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "2e02702113aab56ec5573bd2a0eda10a55a9fe4cac40c0248d832972e31d13a2"
+          "sha256": "7375bf8b11a945783266525eced392cbee4432e2b4def7adbe710007b219ed4c"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "63eddd822ae7b806a13d912a872ed418388fcc0731cc2c2a2ae4df0cc4812005"
+          "sha256": "6573abfae9af814d906c0a11a4ec16c0b88f361514db1a15e2d5378bc42fc49d"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "073c7e7f9ba34d7467b8d4e31add19e31c1271400ee1f5903343c4ba6928363c"
+          "sha256": "412a9136147225650c3662687e966e17e595ec199716393873aa4e1a302b776a"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "e0d9a8b0da03f71371e78619d17c2a75fc33c168c6e08f689d30066fe5e75e1a"
+          "sha256": "5c69854a3c6483c84729ae155bc7f3f60f1d7c88a05a2adad1a8c8a51e01fcdc"
         }
       ]
     }

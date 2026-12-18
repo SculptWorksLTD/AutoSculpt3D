@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
   "latest": "1.3.251",
-  "notes": "AutoSculpt 3D now starts on older Macs too (macOS Catalina).",
+  "notes": "If the window cannot start, the program now installs the update by itself and reloads.",
   "notes_i18n": {
-    "en": "AutoSculpt 3D now starts on older Macs too (macOS Catalina).",
-    "it": "AutoSculpt 3D ora parte anche sui Mac più vecchi (macOS Catalina).",
-    "de": "AutoSculpt 3D startet jetzt auch auf älteren Macs (macOS Catalina).",
-    "fr": "AutoSculpt 3D démarre désormais aussi sur les Mac plus anciens (macOS Catalina).",
-    "es": "AutoSculpt 3D ahora también arranca en Mac más antiguos (macOS Catalina).",
-    "pt": "O AutoSculpt 3D agora também abre em Macs mais antigos (macOS Catalina).",
-    "ja": "AutoSculpt 3D は古い Mac（macOS Catalina）でも起動するようになりました。"
+    "en": "If the window cannot start, the program now installs the update by itself and reloads.",
+    "it": "Se la finestra non riesce a partire, ora il programma installa da solo l'aggiornamento e ricarica.",
+    "de": "Wenn das Fenster nicht starten kann, installiert das Programm das Update jetzt selbst und lädt neu.",
+    "fr": "Si la fenêtre ne démarre pas, le programme installe désormais la mise à jour tout seul et recharge.",
+    "es": "Si la ventana no arranca, el programa ahora instala la actualización por sí solo y recarga.",
+    "pt": "Se a janela não conseguir abrir, o programa agora instala a atualização sozinho e recarrega.",
+    "ja": "ウィンドウが起動できない場合、プログラムが自動で更新をインストールして再読み込みします。"
   },
   "history": [
+    {
+      "date": "2026-12-18T08:23:43Z",
+      "version": "1.3.251",
+      "notes": {
+        "en": "If the window cannot start, the program now installs the update by itself and reloads.",
+        "it": "Se la finestra non riesce a partire, ora il programma installa da solo l'aggiornamento e ricarica.",
+        "de": "Wenn das Fenster nicht starten kann, installiert das Programm das Update jetzt selbst und lädt neu.",
+        "fr": "Si la fenêtre ne démarre pas, le programme installe désormais la mise à jour tout seul et recharge.",
+        "es": "Si la ventana no arranca, el programa ahora instala la actualización por sí solo y recarga.",
+        "pt": "Se a janela não conseguir abrir, o programa agora instala a atualização sozinho e recarrega.",
+        "ja": "ウィンドウが起動できない場合、プログラムが自動で更新をインストールして再読み込みします。"
+      }
+    },
     {
       "date": "2026-12-18T08:03:46Z",
       "version": "1.3.251",
@@ -518,19 +531,6 @@
         "pt": "Novidades: correção para a espessura da dobra, corte em linha comum, «Otimizar mais» para usar menos chapas, estoque de retalhos, uma ordem de montagem que deixa passar a tocha, o kit para enviar com etiquetas QR, o catálogo dos seus produtos em PDF, cotas que comandam o desenho 2D, concordância e deslocamento em arcos e novos trabalhos de serralharia: escadas com patamar, guarda-corpos de vidro, armários com portas e gavetas, coberturas com tirantes.",
         "ja": "新機能：曲げの板厚補正、共通線切断、板の枚数を減らす「さらに最適化」、端材の在庫、トーチが入る組立順、QRラベル付き発送用キット、製品カタログPDF、2D図面を動かす寸法、円弧のフィレットとオフセット、新しい金物：踊り場付き階段、ガラス手すり、扉と引き出し付きキャビネット、タイロッド支持の庇。"
       }
-    },
-    {
-      "date": "2026-11-27T13:58:43Z",
-      "version": "1.3.205",
-      "notes": {
-        "en": "New: variants of the sculpture inside the project, your own blocks in the 2D drawing (logo, signature, standard plates) and the light of the mockup: full day, evening or night.",
-        "it": "Novità: varianti della scultura dentro il progetto, i tuoi blocchi nel disegno 2D (logo, firma, piastre tipo) e la luce del mockup: giorno pieno, sera o notte.",
-        "de": "Neu: Varianten der Skulptur im Projekt, eigene Blöcke in der 2D-Zeichnung (Logo, Signatur, Standardplatten) und das Licht des Mockups: Tag, Abend oder Nacht.",
-        "fr": "Nouveau : variantes de la sculpture dans le projet, vos propres blocs dans le dessin 2D (logo, signature, plaques types) et la lumière de la maquette : plein jour, soir ou nuit.",
-        "es": "Novedades: variantes de la escultura dentro del proyecto, tus propios bloques en el dibujo 2D (logotipo, firma, placas tipo) y la luz de la maqueta: día, atardecer o noche.",
-        "pt": "Novidades: variantes da escultura dentro do projeto, seus próprios blocos no desenho 2D (logotipo, assinatura, placas padrão) e a luz do mockup: dia, fim de tarde ou noite.",
-        "ja": "新機能：プロジェクト内の彫刻バリエーション、2D 図面の自分のブロック（ロゴ、署名、標準プレート）、モックアップの光：昼、夕方、夜。"
-      }
     }
   ],
   "ui": {
@@ -544,12 +544,12 @@
     ]
   },
   "app": {
-    "version": "1.3.48",
+    "version": "1.3.49",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "57a18bcc464df93d02a8009aa2373d08af702196a120bff11375b3cf7a872683"
+        "sha256": "b0953652d89c2ad27604713e12234c4f0d6cfc3679d33654161f7e0d1d7bff95"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "8aa1dd4fb5ec9b5e78052268cabe0d85da59bc4d81d87f719d93379f2cea3abe"
+          "sha256": "1f372ffce696a84c9f76e9a41cb76c81f10107555fbb54c02f824697c61238ec"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "19cc02d24805c263d9d276e3242398274969519b0bfa3cf012c20fbf488dfbde"
+          "sha256": "be0c778d4cee450c7aa10c415249603609171b9066bf0279ecc2083beb9087d9"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "5c7c26f9ffb9faa2eb938fcd5b4ce80a226e35d7a322ced3b73bd2b790e8b763"
+          "sha256": "6760f0b81e9e8e47e36370fc7c676a39cb0b6185d516d0850eeeef7ae2e67a99"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "bc992dd1ad1ecd4436b6dfdf207dc7c70241d8fed858fbbced3da7c44f43de00"
+          "sha256": "ab0e57aed4f559a278f8cc5e6aff5b0dfcd09ff0ecbf2c5d8d05efee1b8fefd6"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "48520abafbb128a595325a4822e34d2fd9a2268ff15dee106dd7ccb0c8c95112"
+          "sha256": "18aaca43c21c8a7727b51123c615b5c4499f866abcabe966aa0adeed32d58db2"
         }
       ]
     }

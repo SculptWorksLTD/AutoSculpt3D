@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.254",
-  "notes": "Sheets: new «Print a paper proof» — the chosen sheets on paper at real size (A4 or A3 pages to tape together) or reduced, to check them before cutting.",
+  "latest": "1.3.255",
+  "notes": "Paper proof: you can now click the single pieces on the sheet and print only those.",
   "notes_i18n": {
-    "en": "Sheets: new «Print a paper proof» — the chosen sheets on paper at real size (A4 or A3 pages to tape together) or reduced, to check them before cutting.",
-    "it": "Lamiere: nuova «Stampa di prova su carta» — le lamiere scelte su carta a grandezza reale (fogli A4 o A3 da unire) o ridotte, per controllarle prima del taglio.",
-    "de": "Bleche: neuer «Probedruck auf Papier» — die gewählten Bleche in Originalgröße (A4- oder A3-Seiten zum Zusammenkleben) oder verkleinert, zur Kontrolle vor dem Schneiden.",
-    "fr": "Tôles : nouvelle «Épreuve sur papier» — les tôles choisies en grandeur réelle (pages A4 ou A3 à assembler) ou réduites, pour les vérifier avant la découpe.",
-    "es": "Chapas: nueva «Prueba en papel» — las chapas elegidas a tamaño real (hojas A4 o A3 para unir) o reducidas, para revisarlas antes del corte.",
-    "pt": "Chapas: nova «Prova em papel» — as chapas escolhidas em tamanho real (folhas A4 ou A3 para unir) ou reduzidas, para conferir antes do corte.",
-    "ja": "板：新しい「紙に試し印刷」— 選んだ板を実寸（つなぎ合わせるA4/A3）または縮小で印刷し、切断前に確認できます。"
+    "en": "Paper proof: you can now click the single pieces on the sheet and print only those.",
+    "it": "Stampa di prova: ora puoi cliccare i singoli pezzi sulla lamiera e stampare solo quelli.",
+    "de": "Probedruck: Jetzt kannst du einzelne Teile auf dem Blech anklicken und nur diese drucken.",
+    "fr": "Épreuve papier : vous pouvez maintenant cliquer les pièces une par une sur la tôle et n'imprimer que celles-ci.",
+    "es": "Prueba en papel: ahora puedes hacer clic en las piezas de la chapa e imprimir solo esas.",
+    "pt": "Prova em papel: agora você pode clicar nas peças da chapa e imprimir só essas.",
+    "ja": "紙の試し印刷：板の上の部品を1つずつクリックして、それだけを印刷できるようになりました。"
   },
   "history": [
+    {
+      "date": "2026-12-18T10:12:41Z",
+      "version": "1.3.255",
+      "notes": {
+        "en": "Paper proof: you can now click the single pieces on the sheet and print only those.",
+        "it": "Stampa di prova: ora puoi cliccare i singoli pezzi sulla lamiera e stampare solo quelli.",
+        "de": "Probedruck: Jetzt kannst du einzelne Teile auf dem Blech anklicken und nur diese drucken.",
+        "fr": "Épreuve papier : vous pouvez maintenant cliquer les pièces une par une sur la tôle et n'imprimer que celles-ci.",
+        "es": "Prueba en papel: ahora puedes hacer clic en las piezas de la chapa e imprimir solo esas.",
+        "pt": "Prova em papel: agora você pode clicar nas peças da chapa e imprimir só essas.",
+        "ja": "紙の試し印刷：板の上の部品を1つずつクリックして、それだけを印刷できるようになりました。"
+      }
+    },
     {
       "date": "2026-12-18T09:57:48Z",
       "version": "1.3.254",
@@ -518,28 +531,15 @@
         "pt": "Painéis mais simples: cada secção mostra as definições principais, as outras ficam em «Mais opções» e uma definição alterada fica sempre à vista; dicas nos campos. Novidades: procure qualquer comando ou definição com Ctrl+K, apresentação para o cliente (F5), tamanho de textos e painéis, definições para levar para outro computador, letras e logótipos facetados, baixo-relevo, faces perfuradas para lanternas e módulos com flanges aparafusadas para o transporte. Também: algumas peças numa segunda chapa de outra espessura ou material, e uma versão em fatias encaixadas.",
         "ja": "パネルをシンプルに：各セクションには主な設定だけを表示し、その他は「その他のオプション」にまとめ、変更した設定は常に表示されます。各項目に説明を追加。新機能：Ctrl+Kですべてのコマンドと設定を検索、顧客向けプレゼンテーション（F5）、文字とパネルのサイズ、別のコンピューターへの設定の移行、多面体の文字とロゴ、浅浮き彫り、ランタン用の穴あき面、輸送用のボルト締めフランジ付きモジュール。さらに：一部のピースを厚さや材料の異なる第2の板に、差し込みスライス版も追加。"
       }
-    },
-    {
-      "date": "2026-11-27T21:21:28Z",
-      "version": "1.3.209",
-      "notes": {
-        "en": "Laser: sheet number on the pieces, skeleton cut in strips, small pieces held, plasma and waterjet settings, numbers on stick-on labels, paper protractors, order for a laser company and laser operator sheets. Gates: documents (declaration of performance, instructions, maintenance register, CE label) and an online configurator page for your clients. Sculptures: inner spine, LED light inside, engraved name plate, welding consumables in the order.",
-        "it": "Laser: numero della lamiera sui pezzi, scheletro tagliato a strisce, pezzi piccoli trattenuti, impostazioni per plasma e taglio ad acqua, numeri su etichette adesive, goniometri di carta, ordine per il laser conto terzi e fogli per il laserista. Cancelli: documenti (dichiarazione di prestazione, istruzioni, registro di manutenzione, targhetta CE) e una pagina di configurazione online per i tuoi clienti. Sculture: spina interna, luce LED, targhetta incisa, consumabili di saldatura nell'ordine.",
-        "de": "Laser: Blechnummer auf den Teilen, Restgitter in Streifen, kleine Teile gehalten, Einstellungen für Plasma und Wasserstrahl, Nummern auf Klebeetiketten, Papierwinkelmesser, Auftrag für einen Laserdienstleister und Blätter für den Laserbediener. Tore: Unterlagen (Leistungserklärung, Anleitung, Wartungsbuch, CE-Schild) und eine Online-Konfiguratorseite für deine Kunden. Skulpturen: Innenstütze, LED-Licht, gravierte Plakette, Schweißverbrauchsmaterial in der Bestellung.",
-        "fr": "Laser : numéro de tôle sur les pièces, squelette découpé en bandes, petites pièces tenues, réglages plasma et jet d'eau, numéros sur étiquettes, rapporteurs en papier, commande pour un sous-traitant laser et fiches pour l'opérateur. Portails : documents (déclaration des performances, notice, registre d'entretien, plaque CE) et une page de configuration en ligne pour tes clients. Sculptures : âme intérieure, éclairage LED, plaque gravée, consommables de soudage dans la commande.",
-        "es": "Láser: número de chapa en las piezas, esqueleto cortado en tiras, piezas pequeñas sujetas, ajustes para plasma y chorro de agua, números en etiquetas adhesivas, transportadores de papel, pedido para un taller láser y hojas para el operador. Puertas: documentos (declaración de prestaciones, instrucciones, registro de mantenimiento, placa CE) y una página de configuración en línea para tus clientes. Esculturas: alma interior, luz LED, placa grabada, consumibles de soldadura en el pedido.",
-        "pt": "Laser: número da chapa nas peças, esqueleto cortado em tiras, peças pequenas presas, definições para plasma e jato de água, números em etiquetas, transferidores de papel, encomenda para um serviço de laser e folhas para o operador. Portões: documentos (declaração de desempenho, instruções, registo de manutenção, placa CE) e uma página de configuração online para os seus clientes. Esculturas: alma interior, luz LED, placa gravada, consumíveis de soldadura na encomenda.",
-        "ja": "レーザー：部材に板番号、スケルトンの帯状切断、小部材の保持、プラズマ・ウォータージェット設定、シールラベルの番号、紙の角度ゲージ、外注レーザー用の発注一式、作業者用シート。門扉：書類（性能宣言書、取扱説明書、保守記録簿、CEラベル）とお客様向けオンライン設定ページ。彫刻：内部芯材、LED照明、刻印銘板、発注に溶接消耗品。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.254",
+    "version": "1.3.255",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "189a72d74e5269bccbe8fb691ed2b352b826c920e235bb7af9f9d4f91cf3d02f"
+        "sha256": "ce95949d08bfcf0b1082d243cf6acf777737ec2f833d7006ed987a52aefd98fb"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "f7a2f010ddee30afada28307e02b4311011e9f94d86cf04594613f670c1edf25"
+        "sha256": "435a4afdb4272b81ad718e1d656f8cfb3cea48b02c8b4366bbc1bdcb7c380774"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "8a7d4b9c01ffc23e1867150defe84b52f0f4f701a000c43415c1c6c9f03d5905"
+          "sha256": "93fdf7a48bec249dd2bb2b27df1ff378001e6fde93e07578b34a79f1dea189ff"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "d09c970cd664a3450544a74a187efa959cf34066b0683e56c0513472f6c3666c"
+          "sha256": "da74ca7895c93f5ad79faf9339f450e4fa77090b884df4ac36ac40463327784f"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "22d93344491c44a7f16409ee2bf3c1f2c135ff66295547c573c3878b227c27aa"
+          "sha256": "cf1d4552e375c608cd372f6fe12d332409278ccb9dfce85d3b881ec4df09839d"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "0c14707851395dff7b1ec05bb1d9b35b7c6de217d5366c0c86f97cf5b98ce99a"
+          "sha256": "b184802ea96135d0de8c2b22e4ab83d809fd5b854e2b95f1213e0e80dc038ae2"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "da17bf350594992454140f66d5e1483cf92cfaf0f8db45e024becf60b53a2f19"
+          "sha256": "fbf96e5d94d1e8433d54bdf5ed60d3bb76bca1d7ba238db3aa1a9ac6f2acfee4"
         }
       ]
     }

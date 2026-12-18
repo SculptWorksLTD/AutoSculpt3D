@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.253",
-  "notes": "Gates: new «Double arch» top, one arch on each leaf.",
+  "latest": "1.3.254",
+  "notes": "Sheets: new «Print a paper proof» — the chosen sheets on paper at real size (A4 or A3 pages to tape together) or reduced, to check them before cutting.",
   "notes_i18n": {
-    "en": "Gates: new «Double arch» top, one arch on each leaf.",
-    "it": "Cancelli: nuova parte alta «Doppio arco», un arco per ogni anta.",
-    "de": "Tore: neue Oberkante «Doppelbogen», ein Bogen pro Flügel.",
-    "fr": "Portails : nouveau haut «Double arc», un arc par vantail.",
-    "es": "Cancelas: nueva parte superior «Doble arco», un arco en cada hoja.",
-    "pt": "Portões: novo topo «Arco duplo», um arco em cada folha.",
-    "ja": "門扉：上部に「ダブルアーチ」（扉ごとに1つのアーチ）を追加しました。"
+    "en": "Sheets: new «Print a paper proof» — the chosen sheets on paper at real size (A4 or A3 pages to tape together) or reduced, to check them before cutting.",
+    "it": "Lamiere: nuova «Stampa di prova su carta» — le lamiere scelte su carta a grandezza reale (fogli A4 o A3 da unire) o ridotte, per controllarle prima del taglio.",
+    "de": "Bleche: neuer «Probedruck auf Papier» — die gewählten Bleche in Originalgröße (A4- oder A3-Seiten zum Zusammenkleben) oder verkleinert, zur Kontrolle vor dem Schneiden.",
+    "fr": "Tôles : nouvelle «Épreuve sur papier» — les tôles choisies en grandeur réelle (pages A4 ou A3 à assembler) ou réduites, pour les vérifier avant la découpe.",
+    "es": "Chapas: nueva «Prueba en papel» — las chapas elegidas a tamaño real (hojas A4 o A3 para unir) o reducidas, para revisarlas antes del corte.",
+    "pt": "Chapas: nova «Prova em papel» — as chapas escolhidas em tamanho real (folhas A4 ou A3 para unir) ou reduzidas, para conferir antes do corte.",
+    "ja": "板：新しい「紙に試し印刷」— 選んだ板を実寸（つなぎ合わせるA4/A3）または縮小で印刷し、切断前に確認できます。"
   },
   "history": [
+    {
+      "date": "2026-12-18T09:57:48Z",
+      "version": "1.3.254",
+      "notes": {
+        "en": "Sheets: new «Print a paper proof» — the chosen sheets on paper at real size (A4 or A3 pages to tape together) or reduced, to check them before cutting.",
+        "it": "Lamiere: nuova «Stampa di prova su carta» — le lamiere scelte su carta a grandezza reale (fogli A4 o A3 da unire) o ridotte, per controllarle prima del taglio.",
+        "de": "Bleche: neuer «Probedruck auf Papier» — die gewählten Bleche in Originalgröße (A4- oder A3-Seiten zum Zusammenkleben) oder verkleinert, zur Kontrolle vor dem Schneiden.",
+        "fr": "Tôles : nouvelle «Épreuve sur papier» — les tôles choisies en grandeur réelle (pages A4 ou A3 à assembler) ou réduites, pour les vérifier avant la découpe.",
+        "es": "Chapas: nueva «Prueba en papel» — las chapas elegidas a tamaño real (hojas A4 o A3 para unir) o reducidas, para revisarlas antes del corte.",
+        "pt": "Chapas: nova «Prova em papel» — as chapas escolhidas em tamanho real (folhas A4 ou A3 para unir) ou reduzidas, para conferir antes do corte.",
+        "ja": "板：新しい「紙に試し印刷」— 選んだ板を実寸（つなぎ合わせるA4/A3）または縮小で印刷し、切断前に確認できます。"
+      }
+    },
     {
       "date": "2026-12-18T09:31:35Z",
       "version": "1.3.253",
@@ -518,28 +531,15 @@
         "pt": "Laser: número da chapa nas peças, esqueleto cortado em tiras, peças pequenas presas, definições para plasma e jato de água, números em etiquetas, transferidores de papel, encomenda para um serviço de laser e folhas para o operador. Portões: documentos (declaração de desempenho, instruções, registo de manutenção, placa CE) e uma página de configuração online para os seus clientes. Esculturas: alma interior, luz LED, placa gravada, consumíveis de soldadura na encomenda.",
         "ja": "レーザー：部材に板番号、スケルトンの帯状切断、小部材の保持、プラズマ・ウォータージェット設定、シールラベルの番号、紙の角度ゲージ、外注レーザー用の発注一式、作業者用シート。門扉：書類（性能宣言書、取扱説明書、保守記録簿、CEラベル）とお客様向けオンライン設定ページ。彫刻：内部芯材、LED照明、刻印銘板、発注に溶接消耗品。"
       }
-    },
-    {
-      "date": "2026-11-27T20:48:05Z",
-      "version": "1.3.208",
-      "notes": {
-        "en": "2D drawing: hatching, chained dimensions, copies along a path, text on an arc, plates in series, a picture to trace, revisions, parametric parts, constraints and PDF drawings. Metalwork: railings and fences that follow a plan, curved or on a slope, French balcony, folding gate, pergola with turning blades, cantilever, L and U stairs, mezzanine with its stair, iron door, pit cover, box letters, log store, fire pit, dog run, glass and solar canopies; site survey, drawing to sign, one drawing per piece, pieces and joints added by hand, snow and wind check (indicative).",
-        "it": "Disegno 2D: campiture, quote in catena, copie lungo un percorso, testo su arco, targhe in serie, immagine da ricalcare, revisioni, pezzi parametrici, vincoli e disegni PDF. Carpenteria: ringhiere e recinzioni che seguono una pianta, curve o in pendenza, balconcino alla francese, cancello a libro, pergola a lamelle orientabili, scale a sbalzo, a L e a U, soppalco con scala, porta in ferro, chiusini, lettere scatolate, portalegna, braciere, recinto per cani, pensiline in vetro e fotovoltaiche; sopralluogo, disegno da firmare, un disegno per pezzo, pezzi e giunti aggiunti a mano, verifica neve e vento (indicativa).",
-        "de": "2D-Zeichnung: Schraffuren, Kettenmaße, Kopien entlang eines Pfads, Text auf Bogen, Schilder in Serie, Bild zum Nachzeichnen, Revisionen, parametrische Teile, Bedingungen und PDF-Zeichnungen. Metallbau: Geländer und Zäune nach Grundriss, gebogen oder am Hang, französischer Balkon, Falttor, Pergola mit Drehlamellen, Krag-, L- und U-Treppen, Bühne mit Treppe, Eisentür, Schachtabdeckung, Profilbuchstaben, Holzunterstand, Feuerschale, Hundezwinger, Glas- und Solarvordächer; Aufmaß, Zeichnung zum Unterschreiben, eine Zeichnung pro Teil, von Hand hinzugefügte Teile und Verbindungen, Schnee- und Windprüfung (Richtwert).",
-        "fr": "Dessin 2D : hachures, cotes en chaîne, copies le long d'un tracé, texte sur un arc, plaques en série, image à décalquer, révisions, pièces paramétriques, contraintes et dessins PDF. Métallerie : garde-corps et clôtures sur plan, courbes ou en pente, balconnet, portail pliant, pergola à lames orientables, escaliers en console, en L et en U, mezzanine avec escalier, porte en fer, tampons, lettres boîtier, abri à bûches, brasero, enclos pour chiens, auvents en verre et solaires ; relevé, dessin à signer, un dessin par pièce, pièces et assemblages ajoutés à la main, contrôle neige et vent (indicatif).",
-        "es": "Dibujo 2D: rayados, cotas en cadena, copias a lo largo de un recorrido, texto en arco, placas en serie, imagen para calcar, revisiones, piezas paramétricas, restricciones y planos PDF. Carpintería metálica: barandillas y vallas que siguen una planta, curvas o en pendiente, balcón francés, puerta plegable, pérgola de lamas orientables, escaleras en voladizo, en L y en U, altillo con escalera, puerta de hierro, tapas de arqueta, letras corpóreas, leñero, brasero, recinto para perros, marquesinas de vidrio y solares; toma de medidas, plano para firmar, un plano por pieza, piezas y uniones añadidas a mano, comprobación de nieve y viento (orientativa).",
-        "pt": "Desenho 2D: tracejados, cotas em cadeia, cópias ao longo de um percurso, texto em arco, placas em série, imagem para decalcar, revisões, peças paramétricas, restrições e desenhos PDF. Serralharia: guarda-corpos e vedações em planta, curvos ou em declive, varandim, portão articulado, pérgola com lâminas orientáveis, escadas em consola, em L e em U, mezanino com escada, porta em ferro, tampas de caixa, letras caixa, abrigo para lenha, braseiro, canil, palas em vidro e solares; levantamento, desenho para assinar, um desenho por peça, peças e ligações adicionadas à mão, verificação de neve e vento (indicativa).",
-        "ja": "2D作図：ハッチング、直列寸法、経路に沿った複写、円弧上の文字、連番プレート、トレース用画像、改訂履歴、パラメトリック部品、拘束、PDF図面。金物：平面に沿う・曲線・傾斜地の手すりとフェンス、フレンチバルコニー、折れ戸門扉、可動ルーバーのパーゴラ、片持ち・L字・U字階段、階段付き中二階、鉄扉、ピットのふた、箱文字、薪棚、ファイヤーピット、犬用ケージ、ガラス・太陽光の庇。現地調査、署名用図面、部材ごとの図面、手動追加の部材と継手、積雪・風の目安チェック。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.253",
+    "version": "1.3.254",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "77396829a7f7947b2aebd29e2e0b6d2f63eaf5f6732e2ccada9243c9ffb3dcb8"
+        "sha256": "189a72d74e5269bccbe8fb691ed2b352b826c920e235bb7af9f9d4f91cf3d02f"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "7945d0d82c36ded20026eb24c3b8b2093be337d02527195930c6d64897df86d7"
+        "sha256": "f7a2f010ddee30afada28307e02b4311011e9f94d86cf04594613f670c1edf25"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "ca66c6815fbefde35bb4783b0ba9c6e3dfd911f86155904927ea861d5efc9776"
+          "sha256": "8a7d4b9c01ffc23e1867150defe84b52f0f4f701a000c43415c1c6c9f03d5905"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "62d9bd2537b8ec5c7bed7336332c23669078213336d24002376c8a30fdf35ac4"
+          "sha256": "d09c970cd664a3450544a74a187efa959cf34066b0683e56c0513472f6c3666c"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "0f2fdf8661a21fd5669ea44a1925a97861fa2f0eeccdd736cd6077176f6c4c57"
+          "sha256": "22d93344491c44a7f16409ee2bf3c1f2c135ff66295547c573c3878b227c27aa"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "f86971fe8c4f53ddbac4c8fb07c6303e0ad94ecaaa2f18a75a7400b4dca0bcd5"
+          "sha256": "0c14707851395dff7b1ec05bb1d9b35b7c6de217d5366c0c86f97cf5b98ce99a"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "c9296d904412562e0ff81dff5dda061c9822e09083964e88b00658d094ba50b0"
+          "sha256": "da17bf350594992454140f66d5e1483cf92cfaf0f8db45e024becf60b53a2f19"
         }
       ]
     }

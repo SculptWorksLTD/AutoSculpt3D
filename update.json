@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.255",
-  "notes": "Paper proof: you can now click the single pieces on the sheet and print only those.",
+  "latest": "1.3.256",
+  "notes": "Sculptures: every bend on the pieces now carries its order number — 1) is bent first, then 2), 3)… (smallest angles first). Option in «Bending by hand».",
   "notes_i18n": {
-    "en": "Paper proof: you can now click the single pieces on the sheet and print only those.",
-    "it": "Stampa di prova: ora puoi cliccare i singoli pezzi sulla lamiera e stampare solo quelli.",
-    "de": "Probedruck: Jetzt kannst du einzelne Teile auf dem Blech anklicken und nur diese drucken.",
-    "fr": "Épreuve papier : vous pouvez maintenant cliquer les pièces une par une sur la tôle et n'imprimer que celles-ci.",
-    "es": "Prueba en papel: ahora puedes hacer clic en las piezas de la chapa e imprimir solo esas.",
-    "pt": "Prova em papel: agora você pode clicar nas peças da chapa e imprimir só essas.",
-    "ja": "紙の試し印刷：板の上の部品を1つずつクリックして、それだけを印刷できるようになりました。"
+    "en": "Sculptures: every bend on the pieces now carries its order number — 1) is bent first, then 2), 3)… (smallest angles first). Option in «Bending by hand».",
+    "it": "Sculture: ogni piega sui pezzi ora ha il suo numero d'ordine — si piega prima la 1), poi la 2), la 3)… (prima gli angoli più piccoli). Opzione in «Piega a mano».",
+    "de": "Skulpturen: Jede Biegung auf den Teilen trägt jetzt ihre Reihenfolge — zuerst 1), dann 2), 3)… (kleinste Winkel zuerst). Option unter «Biegen von Hand».",
+    "fr": "Sculptures : chaque pli des pièces porte maintenant son numéro d'ordre — on plie d'abord le 1), puis le 2), le 3)… (les plus petits angles d'abord). Option dans «Pliage à la main».",
+    "es": "Esculturas: cada pliegue de las piezas lleva ahora su número de orden — primero el 1), luego el 2), el 3)… (primero los ángulos pequeños). Opción en «Plegado a mano».",
+    "pt": "Esculturas: cada dobra das peças agora tem seu número de ordem — primeiro a 1), depois a 2), a 3)… (primeiro os ângulos menores). Opção em «Dobra à mão».",
+    "ja": "彫刻：部品の各曲げに順番の番号が付くようになりました — まず 1)、次に 2)、3)…（小さい角度から）。「手曲げ」で設定できます。"
   },
   "history": [
+    {
+      "date": "2026-12-18T10:22:24Z",
+      "version": "1.3.256",
+      "notes": {
+        "en": "Sculptures: every bend on the pieces now carries its order number — 1) is bent first, then 2), 3)… (smallest angles first). Option in «Bending by hand».",
+        "it": "Sculture: ogni piega sui pezzi ora ha il suo numero d'ordine — si piega prima la 1), poi la 2), la 3)… (prima gli angoli più piccoli). Opzione in «Piega a mano».",
+        "de": "Skulpturen: Jede Biegung auf den Teilen trägt jetzt ihre Reihenfolge — zuerst 1), dann 2), 3)… (kleinste Winkel zuerst). Option unter «Biegen von Hand».",
+        "fr": "Sculptures : chaque pli des pièces porte maintenant son numéro d'ordre — on plie d'abord le 1), puis le 2), le 3)… (les plus petits angles d'abord). Option dans «Pliage à la main».",
+        "es": "Esculturas: cada pliegue de las piezas lleva ahora su número de orden — primero el 1), luego el 2), el 3)… (primero los ángulos pequeños). Opción en «Plegado a mano».",
+        "pt": "Esculturas: cada dobra das peças agora tem seu número de ordem — primeiro a 1), depois a 2), a 3)… (primeiro os ângulos menores). Opção em «Dobra à mão».",
+        "ja": "彫刻：部品の各曲げに順番の番号が付くようになりました — まず 1)、次に 2)、3)…（小さい角度から）。「手曲げ」で設定できます。"
+      }
+    },
     {
       "date": "2026-12-18T10:12:41Z",
       "version": "1.3.255",
@@ -518,28 +531,15 @@
         "pt": "Clique em qualquer parte na vista 3D para a selecionar e Delete apaga-a (peças, placa, coluna, perfis, peças de chapa, acessórios), com anular e restaurar. Grades: de correr na parede, sanfonadas e em arco à inglesa. Os portões motorizados listam as seguranças da EN 12453. Orçamento: preço por m² e por metro e a sua própria tabela de preços. Também: modelo para arquitetos (IFC), cópia de segurança automática, escolha da fonte para textos a cortar, cata-vento, sobras obtidas de uma foto.",
         "ja": "3Dビューの任意の部分をクリックして選択し、Deleteで削除できます（ピース、プレート、支柱、形鋼、板部品、付属品）。元に戻す・復元にも対応。格子：壁付けの引き戸、アコーディオン、イギリス風アーチ。電動門扉ではEN 12453の安全装置を一覧表示。見積り：1 m²・1 mあたりの価格と自分の価格表。そのほか：建築家向けモデル（IFC）、自動バックアップ、切断する文字のフォント選択、風見、写真から読み取る端材。"
       }
-    },
-    {
-      "date": "2026-11-27T22:36:45Z",
-      "version": "1.3.210",
-      "notes": {
-        "en": "Simpler panels: each section shows the main settings, the others wait under «More options» and a changed setting always stays in view; tips on the fields. New: search any command or setting with Ctrl+K, presentation for the client (F5), size of texts and panels, settings to take to another computer, faceted letters and logos, bas-relief, perforated faces for lanterns and modules with bolted flanges for transport. Also: some pieces on a second sheet of another thickness or material, and a sliceform version made of interlocking slices.",
-        "it": "Pannelli più semplici: ogni sezione mostra le regolazioni principali, le altre aspettano sotto «Altre opzioni» e una regolazione cambiata resta sempre in vista; suggerimenti sui campi. Novità: cerca qualsiasi comando o regolazione con Ctrl+K, presentazione per il cliente (F5), dimensione di testi e pannelli, impostazioni da portare su un altro computer, lettere e loghi sfaccettati, bassorilievo, facce traforate per le lanterne e moduli con flange imbullonate per il trasporto. Inoltre: alcuni pezzi su una seconda lamiera di altro spessore o materiale, e una versione a fette incastrate.",
-        "de": "Einfachere Felder: jeder Abschnitt zeigt die wichtigsten Einstellungen, die übrigen warten unter «Weitere Optionen», eine geänderte Einstellung bleibt immer sichtbar; Hinweise an den Feldern. Neu: jeden Befehl und jede Einstellung mit Strg+K suchen, Präsentation für den Kunden (F5), Größe von Texten und Feldern, Einstellungen für einen anderen Computer, facettierte Buchstaben und Logos, Flachrelief, gelochte Flächen für Laternen und Module mit verschraubten Flanschen für den Transport. Außerdem: einige Teile auf einem zweiten Blech anderer Dicke oder anderen Materials und eine Version aus gesteckten Scheiben.",
-        "fr": "Panneaux plus simples : chaque section montre les réglages principaux, les autres attendent sous « Plus d'options » et un réglage modifié reste toujours visible ; conseils sur les champs. Nouveau : chercher toute commande ou tout réglage avec Ctrl+K, présentation pour le client (F5), taille des textes et des panneaux, réglages à emporter sur un autre ordinateur, lettres et logos à facettes, bas-relief, faces perforées pour les lanternes et modules à brides boulonnées pour le transport. Aussi : quelques pièces sur une deuxième tôle d'une autre épaisseur ou d'un autre matériau, et une version en tranches emboîtées.",
-        "es": "Paneles más sencillos: cada sección muestra los ajustes principales, los demás esperan en «Más opciones» y un ajuste cambiado siempre queda a la vista; consejos en los campos. Novedades: busca cualquier comando o ajuste con Ctrl+K, presentación para el cliente (F5), tamaño de textos y paneles, ajustes para llevar a otro ordenador, letras y logotipos facetados, bajorrelieve, caras perforadas para faroles y módulos con bridas atornilladas para el transporte. Además: algunas piezas en una segunda chapa de otro espesor o material, y una versión en rebanadas encajadas.",
-        "pt": "Painéis mais simples: cada secção mostra as definições principais, as outras ficam em «Mais opções» e uma definição alterada fica sempre à vista; dicas nos campos. Novidades: procure qualquer comando ou definição com Ctrl+K, apresentação para o cliente (F5), tamanho de textos e painéis, definições para levar para outro computador, letras e logótipos facetados, baixo-relevo, faces perfuradas para lanternas e módulos com flanges aparafusadas para o transporte. Também: algumas peças numa segunda chapa de outra espessura ou material, e uma versão em fatias encaixadas.",
-        "ja": "パネルをシンプルに：各セクションには主な設定だけを表示し、その他は「その他のオプション」にまとめ、変更した設定は常に表示されます。各項目に説明を追加。新機能：Ctrl+Kですべてのコマンドと設定を検索、顧客向けプレゼンテーション（F5）、文字とパネルのサイズ、別のコンピューターへの設定の移行、多面体の文字とロゴ、浅浮き彫り、ランタン用の穴あき面、輸送用のボルト締めフランジ付きモジュール。さらに：一部のピースを厚さや材料の異なる第2の板に、差し込みスライス版も追加。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.255",
+    "version": "1.3.256",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "ce95949d08bfcf0b1082d243cf6acf777737ec2f833d7006ed987a52aefd98fb"
+        "sha256": "d57f9e2141357a8629d5838e642fd8f4f710a30a316a027e7f19231096299bf4"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "435a4afdb4272b81ad718e1d656f8cfb3cea48b02c8b4366bbc1bdcb7c380774"
+        "sha256": "f14f44d1db5e3b4d7613e41784d29819054159dd66352520e40609a76dde6866"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "93fdf7a48bec249dd2bb2b27df1ff378001e6fde93e07578b34a79f1dea189ff"
+          "sha256": "96dc5eac8c79f0173328c2c0bdee1b467ca429bd61542596670f82b957b59e05"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "da74ca7895c93f5ad79faf9339f450e4fa77090b884df4ac36ac40463327784f"
+          "sha256": "bc16161398d77b791df4164b48517978dd594ac83dd749c42aaa0b19608d343e"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "cf1d4552e375c608cd372f6fe12d332409278ccb9dfce85d3b881ec4df09839d"
+          "sha256": "a97ddadbf33e19fe95ce45d7bc13a3c3ad15b301ba03e85f58698354911f35f3"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "b184802ea96135d0de8c2b22e4ab83d809fd5b854e2b95f1213e0e80dc038ae2"
+          "sha256": "4b8c085a8d7f875e42f46ce0aaea36bd33a3fc3b21a84bcc7354a1b8787eedf9"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "fbf96e5d94d1e8433d54bdf5ed60d3bb76bca1d7ba238db3aa1a9ac6f2acfee4"
+          "sha256": "4731390e525430959672883ea564c636da32a27b776c5e764623777332c2f099"
         }
       ]
     }

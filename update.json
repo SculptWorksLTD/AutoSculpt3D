@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.270",
-  "notes": "Menus reorganised with submenus: File (New, Open, Import, Save), Export (for the laser, the workshop, the client, selling), Tools (sculpture, workshop, office, templates). In the menu bar of the system they appear after the program has restarted twice. Bends shorter than 40 mm get no slots (field «No slots on bends shorter than»), so there is less to weld once bent. The step-by-step setup can be hidden from every step («Do not propose it again») and turned on or off in Preferences, like the guided tour.",
+  "latest": "1.3.271",
+  "notes": "Slots for hand bending on every bend, also the short and almost flat ones. In the corners where several facets meet the slots now run into the corner (the dashed laser line right up to it, a rounded slot up to 1 mm), so the corner bends instead of deforming; every bend keeps at least one bridge.",
   "notes_i18n": {
-    "en": "Menus reorganised with submenus: File (New, Open, Import, Save), Export (for the laser, the workshop, the client, selling), Tools (sculpture, workshop, office, templates). In the menu bar of the system they appear after the program has restarted twice. Bends shorter than 40 mm get no slots (field «No slots on bends shorter than»), so there is less to weld once bent. The step-by-step setup can be hidden from every step («Do not propose it again») and turned on or off in Preferences, like the guided tour.",
-    "it": "Menu riordinati con sottomenu: File (Nuovo, Apri, Importa, Salva), Esporta (per il laser, l'officina, il cliente, vendere), Strumenti (scultura, officina, ufficio, modelli). Nella barra dei menu del sistema compaiono dopo due riavvii del programma. Le pieghe più corte di 40 mm non hanno asole (campo «Niente asole sulle pieghe più corte di»), così c'è meno da saldare una volta piegate. La procedura guidata si nasconde da ogni passo («Non proporla più») e si accende o spegne nelle Preferenze, come il giro guidato.",
-    "de": "Menüs mit Untermenüs neu geordnet: Datei (Neu, Öffnen, Importieren, Speichern), Exportieren (für den Laser, die Werkstatt, den Kunden, zum Verkaufen), Werkzeuge (Skulptur, Werkstatt, Büro, Vorlagen). In der Menüleiste des Systems erscheinen sie nach zwei Neustarts. Biegungen unter 40 mm bekommen keine Schlitze (Feld «Keine Schlitze bei Biegungen kürzer als»), so gibt es nach dem Biegen weniger zu schweißen. Die Schritt-für-Schritt-Einrichtung lässt sich bei jedem Schritt ausblenden und in den Einstellungen ein- oder ausschalten, wie die geführte Tour.",
-    "fr": "Menus réorganisés avec sous-menus : Fichier (Nouveau, Ouvrir, Importer, Enregistrer), Exporter (pour le laser, l'atelier, le client, vendre), Outils (sculpture, atelier, bureau, modèles). Dans la barre des menus du système ils apparaissent après deux redémarrages. Les plis de moins de 40 mm n'ont pas de fentes (champ «Pas de fentes sur les plis plus courts que»), il y a donc moins à souder après pliage. La configuration guidée se masque à chaque étape et s'active ou se désactive dans les Préférences, comme la visite guidée.",
-    "es": "Menús reordenados con submenús: Archivo (Nuevo, Abrir, Importar, Guardar), Exportar (para el láser, el taller, el cliente, vender), Herramientas (escultura, taller, oficina, plantillas). En la barra de menús del sistema aparecen tras dos reinicios. Los pliegues de menos de 40 mm no llevan ranuras (campo «Sin ranuras en pliegues más cortos de»), así hay menos que soldar una vez doblados. La configuración guiada se oculta en cada paso y se activa o desactiva en Preferencias, como la visita guiada.",
-    "pt": "Menus reorganizados com submenus: Ficheiro (Novo, Abrir, Importar, Guardar), Exportar (para o laser, a oficina, o cliente, vender), Ferramentas (escultura, oficina, escritório, modelos). Na barra de menus do sistema aparecem após dois reinícios. As dobras com menos de 40 mm não levam ranhuras (campo «Sem ranhuras nas dobras mais curtas que»), assim há menos para soldar depois de dobradas. A configuração guiada esconde-se em cada passo e liga-se ou desliga-se nas Preferências, como a visita guiada.",
-    "ja": "メニューをサブメニューで整理しました：ファイル（新規、開く、インポート、保存）、エクスポート（レーザー用、工場用、お客様用、販売用）、ツール（彫刻、工場、事務、テンプレート）。システムのメニューバーには2回の再起動後に表示されます。40 mm 未満の折りにはスロットを入れません（「この長さ未満の折りにはスロットなし」）。曲げた後の溶接が減ります。ガイド付き設定はどのステップでも非表示にでき、ガイドツアーと同様に環境設定でオン／オフできます。"
+    "en": "Slots for hand bending on every bend, also the short and almost flat ones. In the corners where several facets meet the slots now run into the corner (the dashed laser line right up to it, a rounded slot up to 1 mm), so the corner bends instead of deforming; every bend keeps at least one bridge.",
+    "it": "Asole per piegare a mano su tutte le pieghe, anche quelle corte e quasi piatte. Negli angoli dove si incontrano più faccette le asole ora arrivano fino all'angolo (il tratteggio laser fin dentro l'angolo, l'asola tonda fino a 1 mm), così l'angolo si piega invece di deformarsi; ogni piega tiene almeno un ponticello.",
+    "de": "Schlitze zum Biegen von Hand an allen Biegungen, auch an kurzen und fast flachen. In den Ecken, wo mehrere Facetten zusammentreffen, reichen die Schlitze jetzt bis in die Ecke (die gestrichelte Laserlinie bis hinein, der runde Schlitz bis 1 mm), so biegt sich die Ecke statt sich zu verformen; jede Biegung behält mindestens einen Steg.",
+    "fr": "Fentes pour plier à la main sur tous les plis, même courts et presque plats. Dans les coins où se rejoignent plusieurs facettes, les fentes vont maintenant jusqu'au coin (le pointillé laser jusque dedans, la fente ronde jusqu'à 1 mm) : le coin se plie au lieu de se déformer ; chaque pli garde au moins un pont.",
+    "es": "Ranuras para doblar a mano en todos los pliegues, también los cortos y casi planos. En las esquinas donde se juntan varias facetas las ranuras llegan ahora hasta la esquina (la línea láser discontinua hasta dentro, la ranura redonda hasta 1 mm), así la esquina se dobla en vez de deformarse; cada pliegue conserva al menos un puente.",
+    "pt": "Ranhuras para dobrar à mão em todas as dobras, também as curtas e quase planas. Nos cantos onde se juntam várias facetas as ranhuras chegam agora até ao canto (a linha laser tracejada até dentro, a ranhura redonda até 1 mm), assim o canto dobra em vez de se deformar; cada dobra mantém pelo menos uma ponte.",
+    "ja": "手曲げ用スロットをすべての折りに入れます（短い折りやほぼ平らな折りも）。複数の面が集まる角では、スロットが角まで届くようになりました（レーザー破線は角の中まで、丸スロットは1 mm 手前まで）。角が変形せずに曲がり、各折りには少なくとも1つのブリッジが残ります。"
   },
   "history": [
+    {
+      "date": "2026-12-21T12:19:58Z",
+      "version": "1.3.271",
+      "notes": {
+        "en": "Slots for hand bending on every bend, also the short and almost flat ones. In the corners where several facets meet the slots now run into the corner (the dashed laser line right up to it, a rounded slot up to 1 mm), so the corner bends instead of deforming; every bend keeps at least one bridge.",
+        "it": "Asole per piegare a mano su tutte le pieghe, anche quelle corte e quasi piatte. Negli angoli dove si incontrano più faccette le asole ora arrivano fino all'angolo (il tratteggio laser fin dentro l'angolo, l'asola tonda fino a 1 mm), così l'angolo si piega invece di deformarsi; ogni piega tiene almeno un ponticello.",
+        "de": "Schlitze zum Biegen von Hand an allen Biegungen, auch an kurzen und fast flachen. In den Ecken, wo mehrere Facetten zusammentreffen, reichen die Schlitze jetzt bis in die Ecke (die gestrichelte Laserlinie bis hinein, der runde Schlitz bis 1 mm), so biegt sich die Ecke statt sich zu verformen; jede Biegung behält mindestens einen Steg.",
+        "fr": "Fentes pour plier à la main sur tous les plis, même courts et presque plats. Dans les coins où se rejoignent plusieurs facettes, les fentes vont maintenant jusqu'au coin (le pointillé laser jusque dedans, la fente ronde jusqu'à 1 mm) : le coin se plie au lieu de se déformer ; chaque pli garde au moins un pont.",
+        "es": "Ranuras para doblar a mano en todos los pliegues, también los cortos y casi planos. En las esquinas donde se juntan varias facetas las ranuras llegan ahora hasta la esquina (la línea láser discontinua hasta dentro, la ranura redonda hasta 1 mm), así la esquina se dobla en vez de deformarse; cada pliegue conserva al menos un puente.",
+        "pt": "Ranhuras para dobrar à mão em todas as dobras, também as curtas e quase planas. Nos cantos onde se juntam várias facetas as ranhuras chegam agora até ao canto (a linha laser tracejada até dentro, a ranhura redonda até 1 mm), assim o canto dobra em vez de se deformar; cada dobra mantém pelo menos uma ponte.",
+        "ja": "手曲げ用スロットをすべての折りに入れます（短い折りやほぼ平らな折りも）。複数の面が集まる角では、スロットが角まで届くようになりました（レーザー破線は角の中まで、丸スロットは1 mm 手前まで）。角が変形せずに曲がり、各折りには少なくとも1つのブリッジが残ります。"
+      }
+    },
     {
       "date": "2026-12-21T12:02:36Z",
       "version": "1.3.270",
@@ -518,28 +531,15 @@
         "pt": "Portões de abrir numa entrada a subir: indique a inclinação onde as folhas abrem e o programa diz a que altura do chão devem ficar, com um clique.",
         "ja": "上り坂の開き門：扉が開く範囲の勾配を入れると、地面からの必要な高さを表示し、ワンクリックで設定できます。"
       }
-    },
-    {
-      "date": "2026-12-10T05:58:58Z",
-      "version": "1.3.231",
-      "notes": {
-        "en": "Pipes: after a reducer the pipe continues with the smaller diameter — 3D, bars to order, weight, pieces and bent tubes (one for each diameter).",
-        "it": "Tubi: dopo una riduzione il tubo prosegue col diametro più piccolo — 3D, barre da ordinare, peso, pezzi e tubi da curvare (uno per diametro).",
-        "de": "Rohre: nach einer Reduzierung geht das Rohr mit dem kleineren Durchmesser weiter — 3D, zu bestellende Stangen, Gewicht, Teile und Biegerohre (eines je Durchmesser).",
-        "fr": "Tubes : après une réduction le tube continue avec le plus petit diamètre — 3D, barres à commander, poids, pièces et tubes à cintrer (un par diamètre).",
-        "es": "Tubos: después de una reducción el tubo sigue con el diámetro menor — 3D, barras a pedir, peso, piezas y tubos a curvar (uno por diámetro).",
-        "pt": "Tubos: depois de uma redução o tubo continua com o diâmetro menor — 3D, barras a encomendar, peso, peças e tubos a curvar (um por diâmetro).",
-        "ja": "パイプ：レデューサー以降は小さい径で続きます — 3D、注文する定尺材、重量、部材、曲げ管（径ごとに1本）。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.270",
+    "version": "1.3.271",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "f49d769aefc5f531a3b282a4be2a3093455e4756f6720171bb25ff8a252a4c36"
+        "sha256": "365d8b176c2f7c41ed4a679862154ca3be8aa880ab3f685850ef70eff5ccb0bc"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "a97c6bf24f0940f06dcaca7ed1ff20abd70530735224efbd680d7c637fd12961"
+        "sha256": "b9964ee1f95fe3fc28b367fe07d716f60ec3bbdd32e8a63dc4d92924dd172965"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "0676dc2328b049a503c175de69312a62be81116ce34acb6a99f19c9098e038d0"
+          "sha256": "7517f11ece43578ce9cf31304308089f6b0546047bf5b042b1f07504f2d5640b"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "0c25019c80de6a623a19244e2d27602c73a552563bb5a6759a5ad084c403cb53"
+          "sha256": "9672e24848ce39e6517f8f41ed698f22ff27f0f00704e0a296b65344828af075"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "76ff71ea7130a50f670558e97a4456a648767ea3508e2a3096932adb773656aa"
+          "sha256": "2bfbf0b5147ab9e215af68f2c0876ab8df064aca341750205bd8dc910a2ec07e"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "e423ab7059e98ad948744ab7dbf5f6eb13eb18783b88d6b4a9bbce74bea11e0c"
+          "sha256": "b2a5524b14d6ceb587f71333575cc24fc0d86d028f360e9966712fbc6ee2255d"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "b87d1e86b17c991504b4c0e1e8ea6886099a68c5fd59c17bbdf9f29667568610"
+          "sha256": "733032148966a9953914d2bf4cbd3320b1e1a703da1d1bbd6ce16584deaa4a93"
         }
       ]
     }

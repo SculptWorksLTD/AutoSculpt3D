@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.272",
-  "notes": "A new model now also takes the sheet, the thickness and the kind of slots that suit its size (600 mm: sheet 1000 × 2000, 1 mm, dashed laser line; up to 1.5 m: 1.5 mm; up to 2 m: sheet 1250 × 2500; beyond: 1500 × 3000 and 2 mm with rounded slots); if a piece does not fit, the next sheet size is taken by itself. Change any of them by hand and it stays as you set it. Bends under 3° have no slots again.",
+  "latest": "1.3.273",
+  "notes": "Bends under 3° (no slots) are now engraved along their line on the MARK layer, so the workshop sees where to press.",
   "notes_i18n": {
-    "en": "A new model now also takes the sheet, the thickness and the kind of slots that suit its size (600 mm: sheet 1000 × 2000, 1 mm, dashed laser line; up to 1.5 m: 1.5 mm; up to 2 m: sheet 1250 × 2500; beyond: 1500 × 3000 and 2 mm with rounded slots); if a piece does not fit, the next sheet size is taken by itself. Change any of them by hand and it stays as you set it. Bends under 3° have no slots again.",
-    "it": "Un modello nuovo ora prende anche la lamiera, lo spessore e il tipo di asole adatti alla sua misura (600 mm: lamiera 1000 × 2000, 1 mm, tratteggio laser; fino a 1,5 m: 1,5 mm; fino a 2 m: lamiera 1250 × 2500; oltre: 1500 × 3000 e 2 mm con asole tonde); se un pezzo non entra, passa da solo alla lamiera successiva. Se ne cambi uno a mano resta come l'hai messo. Le pieghe sotto i 3° tornano senza asole.",
-    "de": "Ein neues Modell bekommt jetzt auch Blech, Dicke und Schlitzart passend zu seiner Größe (600 mm: Blech 1000 × 2000, 1 mm, gestrichelte Laserlinie; bis 1,5 m: 1,5 mm; bis 2 m: Blech 1250 × 2500; darüber: 1500 × 3000 und 2 mm mit runden Schlitzen); passt ein Teil nicht, wird automatisch das nächste Blech genommen. Von Hand geändert bleibt es, wie eingestellt. Biegungen unter 3° haben wieder keine Schlitze.",
-    "fr": "Un nouveau modèle prend maintenant aussi la tôle, l'épaisseur et le type de fentes adaptés à sa taille (600 mm : tôle 1000 × 2000, 1 mm, pointillé laser ; jusqu'à 1,5 m : 1,5 mm ; jusqu'à 2 m : tôle 1250 × 2500 ; au-delà : 1500 × 3000 et 2 mm avec fentes rondes) ; si une pièce n'entre pas, la tôle suivante est prise d'elle-même. Modifié à la main, cela reste comme vous l'avez réglé. Les plis de moins de 3° n'ont de nouveau pas de fentes.",
-    "es": "Un modelo nuevo toma ahora también la chapa, el espesor y el tipo de ranuras adecuados a su tamaño (600 mm: chapa 1000 × 2000, 1 mm, línea láser discontinua; hasta 1,5 m: 1,5 mm; hasta 2 m: chapa 1250 × 2500; más: 1500 × 3000 y 2 mm con ranuras redondas); si una pieza no cabe, pasa sola a la chapa siguiente. Si cambias uno a mano se queda como lo pusiste. Los pliegues por debajo de 3° vuelven a no llevar ranuras.",
-    "pt": "Um modelo novo toma agora também a chapa, a espessura e o tipo de ranhuras adequados ao seu tamanho (600 mm: chapa 1000 × 2000, 1 mm, linha laser tracejada; até 1,5 m: 1,5 mm; até 2 m: chapa 1250 × 2500; acima: 1500 × 3000 e 2 mm com ranhuras redondas); se uma peça não couber, passa sozinha para a chapa seguinte. Se mudar algum à mão fica como o definiu. As dobras abaixo de 3° voltam a não ter ranhuras.",
-    "ja": "新しいモデルは、サイズに合った板・板厚・スロットの種類も自動で設定します（600 mm：板 1000 × 2000、1 mm、レーザー破線／1.5 m まで：1.5 mm／2 m まで：板 1250 × 2500／それ以上：1500 × 3000、2 mm、丸スロット）。パーツが入らなければ次の板サイズに自動で切り替えます。手で変更した値はそのまま保たれます。3°未満の折りには再びスロットを入れません。"
+    "en": "Bends under 3° (no slots) are now engraved along their line on the MARK layer, so the workshop sees where to press.",
+    "it": "Le pieghe sotto i 3° (senza asole) ora sono incise lungo la loro linea sul layer MARK: in officina si vede dove premere.",
+    "de": "Biegungen unter 3° (ohne Schlitze) werden jetzt entlang ihrer Linie auf der Ebene MARK graviert: man sieht, wo zu drücken ist.",
+    "fr": "Les plis de moins de 3° (sans fentes) sont maintenant gravés le long de leur ligne sur le calque MARK : on voit où appuyer.",
+    "es": "Los pliegues de menos de 3° (sin ranuras) ahora se graban a lo largo de su línea en la capa MARK: se ve dónde presionar.",
+    "pt": "As dobras abaixo de 3° (sem rasgos) agora são gravadas ao longo da linha na camada MARK: dá para ver onde pressionar.",
+    "ja": "3°未満の曲げ（スリットなし）は MARK レイヤーに線として刻印されます。どこを押せばよいか分かります。"
   },
   "history": [
+    {
+      "date": "2026-12-21T13:45:39Z",
+      "version": "1.3.273",
+      "notes": {
+        "en": "Bends under 3° (no slots) are now engraved along their line on the MARK layer, so the workshop sees where to press.",
+        "it": "Le pieghe sotto i 3° (senza asole) ora sono incise lungo la loro linea sul layer MARK: in officina si vede dove premere.",
+        "de": "Biegungen unter 3° (ohne Schlitze) werden jetzt entlang ihrer Linie auf der Ebene MARK graviert: man sieht, wo zu drücken ist.",
+        "fr": "Les plis de moins de 3° (sans fentes) sont maintenant gravés le long de leur ligne sur le calque MARK : on voit où appuyer.",
+        "es": "Los pliegues de menos de 3° (sin ranuras) ahora se graban a lo largo de su línea en la capa MARK: se ve dónde presionar.",
+        "pt": "As dobras abaixo de 3° (sem rasgos) agora são gravadas ao longo da linha na camada MARK: dá para ver onde pressionar.",
+        "ja": "3°未満の曲げ（スリットなし）は MARK レイヤーに線として刻印されます。どこを押せばよいか分かります。"
+      }
+    },
     {
       "date": "2026-12-21T12:51:34Z",
       "version": "1.3.272",
@@ -518,28 +531,15 @@
         "pt": "Serralharia: mais cinco avisos corrigem-se com um clique — folga sob portões autoportantes e de fole, altura dos guarda-corpos, espaço entre barras das grades, largura das escadas.",
         "ja": "金物：さらに5つの警告がワンクリックで直せます — 片持ち門・折りたたみ門の地面とのすき間、手すりの高さ、格子の間隔、階段の幅。"
       }
-    },
-    {
-      "date": "2026-12-10T07:51:49Z",
-      "version": "1.3.233",
-      "notes": {
-        "en": "Metalwork: more warnings fix themselves with one click — the comfortable going for a stair, and bar gaps back to 100 mm on gates, fences and railings.",
-        "it": "Carpenteria: altri avvisi si correggono con un clic — la pedata comoda per le scale e lo spazio tra le barre riportato a 100 mm su cancelli, recinzioni e ringhiere.",
-        "de": "Metallbau: weitere Hinweise lassen sich mit einem Klick beheben – der bequeme Auftritt für Treppen und Stababstände zurück auf 100 mm bei Toren, Zäunen und Geländern.",
-        "fr": "Serrurerie : d'autres avertissements se corrigent en un clic — le giron confortable des escaliers et l'écart entre barreaux ramené à 100 mm sur portails, clôtures et garde-corps.",
-        "es": "Cerrajería: más avisos se corrigen con un clic — la huella cómoda de las escaleras y el hueco entre barrotes vuelto a 100 mm en cancelas, vallas y barandillas.",
-        "pt": "Serralharia: mais avisos corrigem-se com um clique — o piso confortável das escadas e o espaço entre barras de volta a 100 mm em portões, vedações e guarda-corpos.",
-        "ja": "金物：さらに多くの警告がワンクリックで直せます — 階段の楽な踏面、門・フェンス・手すりの格子間隔を100 mmに。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.272",
+    "version": "1.3.273",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "0fa974d12c7ef287325b9760164cb249ced5c1b6890437a9281c3498bd9bbd5c"
+        "sha256": "be694fddf88c7d2ea55f307f457b525697cc38cf34610ef3374600d782369527"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "cde53826cfe30e95a6266f43754da5c837c219e5079b32a72cd813fe2ca8e56c"
+        "sha256": "e9396be50debe8533d66f4747d9509361442350196be3ce61bc9094ce6bfd27c"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "d0f1abfa80461bfc089584e1a482a62b0d5cfb8780bcf503e186294f723cc239"
+          "sha256": "da1ee1bdabaa122669743da5dd411f259274f92f326deefc27b53e33236e236a"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "33e6f12e97e2bd9b0b55b7323ed2ec2d44383d04eb816700062f15c78cae41ba"
+          "sha256": "387a822fda7a3e4cd31ed38a8a0d094fa6e09694c93e7822caa2aaaf02a4a328"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "b7228074a3cdeade13ad63378f4e392b6a91d9bc1d0ec38df99f549a05fd6b41"
+          "sha256": "aa8934fa2bcc0c5901b92df5d8e633d4005ea84936d5d1dfd51e334e777355c9"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "2a3eed8335787b929f94993b60a43355abec44977a709cdbba8d31cf9356bb23"
+          "sha256": "5faf6a5e58c4219fed05c8254c0016b1e76f7aad91e653ddce469f701d5a1716"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "de7e38d624a99f22ba83afe72f4abdf56637d461f86763bbf8660b7a24065a0a"
+          "sha256": "a37eaf3d264603005d439aa5389288b229d4a438f30212a878e48e0531d1fa74"
         }
       ]
     }

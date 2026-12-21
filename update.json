@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.263",
-  "notes": "The status bar at the bottom now always says what the program is doing (receiving a model from AutoSculpt Studio, reading, preparing, reducing, unfolding, laying out on the sheets), with the seconds passed when it takes long.",
+  "latest": "1.3.264",
+  "notes": "Sheets view: click one or more pieces to choose them, then «See the chosen pieces in 3D» opens a window with those pieces in orange, the pieces they are welded to in blue, and if you like the whole sculpture; it turns by itself and can be turned with the mouse.",
   "notes_i18n": {
-    "en": "The status bar at the bottom now always says what the program is doing (receiving a model from AutoSculpt Studio, reading, preparing, reducing, unfolding, laying out on the sheets), with the seconds passed when it takes long.",
-    "it": "La barra in basso ora dice sempre cosa sta facendo il programma (ricevo il modello da AutoSculpt Studio, leggo, preparo, riduco, sviluppo, dispongo sulle lamiere), con i secondi passati quando ci mette tanto.",
-    "de": "Die Statusleiste unten zeigt jetzt immer, was das Programm tut (Modell aus AutoSculpt Studio empfangen, lesen, vorbereiten, reduzieren, abwickeln, auf den Blechen anordnen), bei langen Schritten mit den vergangenen Sekunden.",
-    "fr": "La barre d'état en bas indique maintenant toujours ce que fait le programme (réception du modèle depuis AutoSculpt Studio, lecture, préparation, réduction, développement, placement sur les tôles), avec les secondes écoulées quand c'est long.",
-    "es": "La barra de estado inferior ahora dice siempre qué está haciendo el programa (recibir el modelo de AutoSculpt Studio, leer, preparar, reducir, desarrollar, colocar en las chapas), con los segundos transcurridos cuando tarda.",
-    "pt": "A barra de estado em baixo agora diz sempre o que o programa está a fazer (receber o modelo do AutoSculpt Studio, ler, preparar, reduzir, planificar, dispor nas chapas), com os segundos passados quando demora.",
-    "ja": "下のステータスバーに、プログラムが今していること（AutoSculpt Studio からのモデル受信、読み込み、準備、削減、展開、板への配置）が常に表示され、時間がかかるときは経過秒数も出ます。"
+    "en": "Sheets view: click one or more pieces to choose them, then «See the chosen pieces in 3D» opens a window with those pieces in orange, the pieces they are welded to in blue, and if you like the whole sculpture; it turns by itself and can be turned with the mouse.",
+    "it": "Vista Lamiere: clicca uno o più pezzi per sceglierli, poi «Vedi in 3D i pezzi scelti» apre una finestra con quei pezzi in arancione, quelli a cui sono saldati in azzurro e, se vuoi, tutta la scultura; gira da sola e si gira con il mouse.",
+    "de": "Ansicht Bleche: ein oder mehrere Teile anklicken, dann öffnet «Gewählte Teile in 3D ansehen» ein Fenster mit diesen Teilen in Orange, den angeschweißten Teilen in Blau und auf Wunsch der ganzen Skulptur; es dreht sich selbst und lässt sich mit der Maus drehen.",
+    "fr": "Vue Tôles : cliquez une ou plusieurs pièces pour les choisir, puis «Voir les pièces choisies en 3D» ouvre une fenêtre avec ces pièces en orange, les pièces soudées en bleu et, si vous voulez, toute la sculpture ; elle tourne seule et se tourne à la souris.",
+    "es": "Vista Chapas: haz clic en una o más piezas para elegirlas y «Ver en 3D las piezas elegidas» abre una ventana con esas piezas en naranja, las soldadas a ellas en azul y, si quieres, toda la escultura; gira sola y se gira con el ratón.",
+    "pt": "Vista Chapas: clique numa ou mais peças para as escolher e «Ver em 3D as peças escolhidas» abre uma janela com essas peças a laranja, as soldadas a elas a azul e, se quiser, toda a escultura; gira sozinha e roda-se com o rato.",
+    "ja": "板ビュー：パーツを1つ以上クリックして選び、「選んだパーツを3Dで見る」を押すと、選んだパーツをオレンジ、溶接される隣のパーツを青、必要なら彫刻全体を表示するウィンドウが開きます。自動で回転し、マウスでも回せます。"
   },
   "history": [
+    {
+      "date": "2026-12-21T10:14:57Z",
+      "version": "1.3.264",
+      "notes": {
+        "en": "Sheets view: click one or more pieces to choose them, then «See the chosen pieces in 3D» opens a window with those pieces in orange, the pieces they are welded to in blue, and if you like the whole sculpture; it turns by itself and can be turned with the mouse.",
+        "it": "Vista Lamiere: clicca uno o più pezzi per sceglierli, poi «Vedi in 3D i pezzi scelti» apre una finestra con quei pezzi in arancione, quelli a cui sono saldati in azzurro e, se vuoi, tutta la scultura; gira da sola e si gira con il mouse.",
+        "de": "Ansicht Bleche: ein oder mehrere Teile anklicken, dann öffnet «Gewählte Teile in 3D ansehen» ein Fenster mit diesen Teilen in Orange, den angeschweißten Teilen in Blau und auf Wunsch der ganzen Skulptur; es dreht sich selbst und lässt sich mit der Maus drehen.",
+        "fr": "Vue Tôles : cliquez une ou plusieurs pièces pour les choisir, puis «Voir les pièces choisies en 3D» ouvre une fenêtre avec ces pièces en orange, les pièces soudées en bleu et, si vous voulez, toute la sculpture ; elle tourne seule et se tourne à la souris.",
+        "es": "Vista Chapas: haz clic en una o más piezas para elegirlas y «Ver en 3D las piezas elegidas» abre una ventana con esas piezas en naranja, las soldadas a ellas en azul y, si quieres, toda la escultura; gira sola y se gira con el ratón.",
+        "pt": "Vista Chapas: clique numa ou mais peças para as escolher e «Ver em 3D as peças escolhidas» abre uma janela com essas peças a laranja, as soldadas a elas a azul e, se quiser, toda a escultura; gira sozinha e roda-se com o rato.",
+        "ja": "板ビュー：パーツを1つ以上クリックして選び、「選んだパーツを3Dで見る」を押すと、選んだパーツをオレンジ、溶接される隣のパーツを青、必要なら彫刻全体を表示するウィンドウが開きます。自動で回転し、マウスでも回せます。"
+      }
+    },
     {
       "date": "2026-12-21T10:07:07Z",
       "version": "1.3.263",
@@ -518,28 +531,15 @@
         "pt": "Esculturas: cerca de um quinto a menos de peças para soldar (as peças pequenas vizinhas se unem). Guarda-corpos ao longo de uma escada existente: cada pilar no seu piso, corrimãos inclinados cortados no ângulo certo. Tubos: marcas das curvas no tubo reto e sobra a cortar após curvar.",
         "ja": "彫刻：溶接する部品が約5分の1減りました（隣り合う小さな部品をまとめます）。既存の階段に沿った手すり：各支柱を踏面に立て、傾斜した横材を正しい角度で切断。管：まっすぐな管上の曲げマークと曲げ後に切る余長。"
       }
-    },
-    {
-      "date": "2026-12-09T22:55:35Z",
-      "version": "1.3.224",
-      "notes": {
-        "en": "Railings: check of height, openings and loads (indicative). EN 1090 documents, material heats, welders and weld list. Measures on site from a photo, client STEP files, progress of the pieces with QR, e-invoice, web quote and AR for metalwork. Sculptures: bending table, fewer pieces, split with a click, welding order. Pipes: radius per bend, bender columns, collectors with equal lengths, header and expansion chamber sizes, jigs. Help › Notes and limits.",
-        "it": "Ringhiere: controllo di altezze, aperture e carichi (indicativo). Documenti EN 1090, colate dei materiali, saldatori ed elenco saldature. Misure in cantiere da una foto, file STEP dei clienti, avanzamento dei pezzi con QR, fattura elettronica, preventivo web e realtà aumentata per la carpenteria. Sculture: tabella di piega, meno pezzi, dividi con un clic, ordine di saldatura. Tubi: raggio per ogni curva, colonne per la curvatubi, collettori a lunghezze uguali, misure di collettori e camere di espansione, dime. Aiuto › Note e limiti.",
-        "de": "Geländer: Prüfung von Höhen, Öffnungen und Lasten (Richtwert). EN-1090-Unterlagen, Chargen, Schweißer und Nahtliste. Aufmaß vor Ort aus einem Foto, STEP-Dateien der Kunden, Fortschritt der Teile mit QR, E-Rechnung, Web-Angebot und AR für den Metallbau. Skulpturen: Biegetabelle, weniger Teile, mit einem Klick teilen, Schweißfolge. Rohre: Radius je Bogen, Spalten für die Biegemaschine, Sammler mit gleichen Längen, Maße für Krümmer und Resonanzauspuff, Vorrichtungen. Hilfe › Hinweise und Grenzen.",
-        "fr": "Garde-corps : contrôle des hauteurs, ouvertures et charges (indicatif). Documents EN 1090, coulées, soudeurs et liste des soudures. Mesures sur chantier depuis une photo, fichiers STEP des clients, avancement des pièces par QR, facture électronique, devis web et réalité augmentée pour la métallerie. Sculptures : table de pliage, moins de pièces, diviser d'un clic, ordre de soudage. Tubes : rayon par coude, colonnes pour la cintreuse, collecteurs de même longueur, dimensions des collecteurs et chambres de détente, gabarits. Aide › Notes et limites.",
-        "es": "Barandillas: control de alturas, huecos y cargas (orientativo). Documentos EN 1090, coladas, soldadores y lista de soldaduras. Medidas en obra desde una foto, archivos STEP de clientes, avance de las piezas con QR, factura electrónica, presupuesto web y realidad aumentada para cerrajería. Esculturas: tabla de plegado, menos piezas, dividir con un clic, orden de soldadura. Tubos: radio por curva, columnas para la curvadora, colectores de igual longitud, medidas de colectores y cámaras de expansión, plantillas. Ayuda › Notas y límites.",
-        "pt": "Guarda-corpos: verificação de alturas, aberturas e cargas (indicativa). Documentos EN 1090, corridas, soldadores e lista de soldas. Medidas na obra a partir de foto, arquivos STEP dos clientes, andamento das peças com QR, fatura eletrônica, orçamento web e realidade aumentada para serralheria. Esculturas: tabela de dobra, menos peças, dividir com um clique, ordem de soldagem. Tubos: raio por curva, colunas para a curvadora, coletores de comprimentos iguais, medidas de coletores e câmaras de expansão, gabaritos. Ajuda › Notas e limites.",
-        "ja": "手すり：高さ、隙間、荷重のチェック（目安）。EN 1090の書類、ヒート番号、溶接士と溶接リスト。写真からの現場寸法、顧客のSTEPファイル、QRによる部品の進捗、電子請求書、金物のWeb見積とAR。彫刻：曲げ表、部品を減らす、クリックで分割、溶接順序。管：曲げごとの半径、ベンダー用の列、等長の集合管、エキマニとチャンバーの寸法、治具。ヘルプ › 注意事項と限界。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.263",
+    "version": "1.3.264",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "f7664230619ea3691ece70310814da6f6e4a6ba55d5c5c70807b16fc579fcbcc"
+        "sha256": "2cf392047678b3f9efc1a8256617de9c701936c976150a8bb01c8f5ae9bf256d"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "f5eb35ccd0e23ba396c6e05f715b9a54a38fc6a9d844c42b1167658cb26bba09"
+        "sha256": "d56e344bf6a9bcbad39f6c24db92b25259d1b22eff217d3a3336f644c13759a4"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "78a4bec630a29844d4a3cd0cba4e07c0798a8ed05218146d1270c5117a71f911"
+          "sha256": "eb3a36163a1c0e59114b06022033765e56c7beebe8e4ed252fbf99a960c0d48b"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "6083ac2273cccd353acc5fb89072d1ef84126e64c721561165c41d9e34897bb6"
+          "sha256": "71117e5312253a342a999d9be363d48446b357a1d0144fe85bf6895a213ca81d"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "845cf06ff8c24a0a7db976aec83426e660114823246e5b79c8dadbbbb632e706"
+          "sha256": "c469a6b6e4435535058da7542e8e66bf4e8b2404adcab105b97aa9ec266acd41"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "9628ad4466f9bd61201d29fcaea058a4b8ebb93f757e1d424102e2c62e4ee46b"
+          "sha256": "a70322ca33fbcfcaf3ae83a711aca36a2bd5e44078b9588a9e03e43705feca47"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "83d81f48708e7c9317eea81181d7696f57481f49f243a5833fc4bcc4c90d2739"
+          "sha256": "674f141a2419ad294c96a535e26c0d78a31af260a6fa7e08805adb3dd84e2774"
         }
       ]
     }

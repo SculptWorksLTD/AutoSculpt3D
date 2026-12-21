@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.276",
-  "notes": "Models keep more of their detail: thin parts (legs, arms, ears, antlers) are thickened only when they could not be built otherwise, and only as much as needed.",
+  "latest": "1.3.277",
+  "notes": "Gallery: 11 new low poly animals ready for sheet metal (stag with antlers, deer, wolf, fox, husky, shiba inu, bull, cow, horse, donkey, alpaca).",
   "notes_i18n": {
-    "en": "Models keep more of their detail: thin parts (legs, arms, ears, antlers) are thickened only when they could not be built otherwise, and only as much as needed.",
-    "it": "I modelli tengono più dettagli: le parti sottili (zampe, braccia, orecchie, corna) vengono ingrossate solo quando altrimenti non si potrebbero costruire, e solo quanto basta.",
-    "de": "Modelle behalten mehr Details: dünne Teile werden nur verdickt, wenn es nötig ist.",
-    "fr": "Les modèles gardent plus de détails : les parties fines ne sont épaissies que si nécessaire.",
-    "es": "Los modelos conservan más detalle: las partes finas solo se engrosan cuando hace falta.",
-    "pt": "Os modelos mantêm mais detalhes: as partes finas só são engrossadas quando necessário.",
-    "ja": "モデルの細部がより残るようになりました。細い部分は必要なときだけ太くします。"
+    "en": "Gallery: 11 new low poly animals ready for sheet metal (stag with antlers, deer, wolf, fox, husky, shiba inu, bull, cow, horse, donkey, alpaca).",
+    "it": "Galleria: 11 nuovi animali low poly pronti per la lamiera (cervo con le corna, cerbiatto, lupo, volpe, husky, shiba inu, toro, mucca, cavallo, asino, alpaca).",
+    "de": "Galerie: 11 neue Low-Poly-Tiere für Blech (Hirsch, Reh, Wolf, Fuchs, Husky, Shiba Inu, Stier, Kuh, Pferd, Esel, Alpaka).",
+    "fr": "Galerie : 11 nouveaux animaux low poly pour la tôle (cerf, biche, loup, renard, husky, shiba inu, taureau, vache, cheval, âne, alpaga).",
+    "es": "Galería: 11 animales low poly nuevos para chapa (ciervo, corzo, lobo, zorro, husky, shiba inu, toro, vaca, caballo, burro, alpaca).",
+    "pt": "Galeria: 11 novos animais low poly para chapa (cervo, corça, lobo, raposa, husky, shiba inu, touro, vaca, cavalo, burro, alpaca).",
+    "ja": "ギャラリー：板金向けのローポリ動物を11体追加しました。"
   },
   "history": [
+    {
+      "date": "2026-12-21T18:03:27Z",
+      "version": "1.3.277",
+      "notes": {
+        "en": "Gallery: 11 new low poly animals ready for sheet metal (stag with antlers, deer, wolf, fox, husky, shiba inu, bull, cow, horse, donkey, alpaca).",
+        "it": "Galleria: 11 nuovi animali low poly pronti per la lamiera (cervo con le corna, cerbiatto, lupo, volpe, husky, shiba inu, toro, mucca, cavallo, asino, alpaca).",
+        "de": "Galerie: 11 neue Low-Poly-Tiere für Blech (Hirsch, Reh, Wolf, Fuchs, Husky, Shiba Inu, Stier, Kuh, Pferd, Esel, Alpaka).",
+        "fr": "Galerie : 11 nouveaux animaux low poly pour la tôle (cerf, biche, loup, renard, husky, shiba inu, taureau, vache, cheval, âne, alpaga).",
+        "es": "Galería: 11 animales low poly nuevos para chapa (ciervo, corzo, lobo, zorro, husky, shiba inu, toro, vaca, caballo, burro, alpaca).",
+        "pt": "Galeria: 11 novos animais low poly para chapa (cervo, corça, lobo, raposa, husky, shiba inu, touro, vaca, cavalo, burro, alpaca).",
+        "ja": "ギャラリー：板金向けのローポリ動物を11体追加しました。"
+      }
+    },
     {
       "date": "2026-12-21T15:47:23Z",
       "version": "1.3.276",
@@ -518,23 +531,10 @@
         "pt": "111 desenhos novos para chapas decorativas em 7 famílias (geométricos, japoneses e mouriscos, natureza, linhas, degradês, art déco, símbolos). Cada desenho mantém pontes de metal de pelo menos 8 mm e nunca recorta mais da metade da chapa: continua inteira depois do corte e da montagem; as chapas sem moldura têm furos de fixação em todas as bordas.",
         "ja": "装飾板の新しい柄を7系統111種追加（幾何学、和柄とムーア風、自然、ライン、グラデーション、アール・デコ、シンボル）。どの柄も金属のつなぎ幅を8 mm以上保ち、板の半分以上はくり抜かないので、切断・取り付け後もばらけません。枠なしの板には縁全体に固定穴を付けます。"
       }
-    },
-    {
-      "date": "2026-12-10T15:59:04Z",
-      "version": "1.3.237",
-      "notes": {
-        "en": "Pipes and exhausts: when a straight is too short for the bender to grip, the program now gives the radius that leaves it room and applies it with one click.",
-        "it": "Tubi e scarichi: quando un tratto è troppo corto perché la curvatubi lo afferri, il programma indica il raggio che le lascia spazio e lo applica con un clic.",
-        "de": "Rohre und Auspuffanlagen: Wenn ein gerades Stück für die Biegemaschine zu kurz ist, nennt das Programm den Radius, der ihr Platz lässt, und übernimmt ihn mit einem Klick.",
-        "fr": "Tubes et échappements : quand une partie droite est trop courte pour la cintreuse, le programme indique le rayon qui lui laisse la place et l'applique d'un clic.",
-        "es": "Tubos y escapes: cuando un tramo recto es demasiado corto para que la curvadora lo sujete, el programa indica el radio que le deja espacio y lo aplica con un clic.",
-        "pt": "Tubos e escapamentos: quando um trecho reto é curto demais para a curvadora segurar, o programa indica o raio que lhe deixa espaço e o aplica com um clique.",
-        "ja": "パイプと排気管：直線部がベンダーでつかむには短すぎるとき、余裕ができる半径を示し、ワンクリックで適用します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.276",
+    "version": "1.3.277",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "a52b273e2b871d929d01c8ab1b237f30c732f587eb5681e606ed2ecf316f492d"
+        "sha256": "d46112e66a9d8eb0819bb145f80366a94e98be27bbfee0b05ee14a1ce6f3f0a2"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "262bf4b17f9804f5c35cbc5f38059a9663d1308e99b8d2f12f5bb392992101e9"
+          "sha256": "4b5846f660a10f1f09b222f9e99366c542fd8bcd530ae436a7297f98d606e0f6"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "65066f50b4308ffecdad4d58f0050860c8ad39b3e181277a42ffe13bdf7a06e9"
+          "sha256": "08f68027bcf5be96716afa63112c1667a88dad9df110f41df13821b125f0c939"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "8979cfc7fb3cf0e6b72092ad5f9802b30dd6d590d7eb9189aa43dc022213a853"
+          "sha256": "2b55992fdfab69d5b14436c752560fbc18a342bbd23d6e5d94b64e5dd0f6a408"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "b2ad239be8d4ba47fa974ec2e5bf86129fd3e43fb5482ff9ec75f72442a0787f"
+          "sha256": "89d5624cac1ce4566f714595b58abae463f2ecde2cbc861b246a0173e08b6bab"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "472165b8f8162be685c1e57152b31c20d29bf7558e6ea7bc0cdf27a3e6443f62"
+          "sha256": "e1d3912ca89613212a9ac816b9b2b4022bb7b88911884eb4ddbee77577fbbe1a"
         }
       ]
     }

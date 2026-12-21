@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.269",
-  "notes": "Laser DXF: the bend lines are no longer included by default (a laser program that cuts every layer would cut the pieces in two along them; the slots already show where to bend). They stay when the slots are off, and can be turned back on in Laser output.",
+  "latest": "1.3.270",
+  "notes": "Menus reorganised with submenus: File (New, Open, Import, Save), Export (for the laser, the workshop, the client, selling), Tools (sculpture, workshop, office, templates). In the menu bar of the system they appear after the program has restarted twice. Bends shorter than 40 mm get no slots (field «No slots on bends shorter than»), so there is less to weld once bent. The step-by-step setup can be hidden from every step («Do not propose it again») and turned on or off in Preferences, like the guided tour.",
   "notes_i18n": {
-    "en": "Laser DXF: the bend lines are no longer included by default (a laser program that cuts every layer would cut the pieces in two along them; the slots already show where to bend). They stay when the slots are off, and can be turned back on in Laser output.",
-    "it": "DXF per il laser: le linee di piega non sono più incluse di serie (un programma laser che taglia tutti i layer taglierebbe i pezzi in due lungo di esse; le asole mostrano già dove piegare). Restano quando le asole sono spente e si riaccendono in Uscita per il laser.",
-    "de": "Laser-DXF: die Biegelinien sind standardmäßig nicht mehr enthalten (ein Laserprogramm, das alle Layer schneidet, würde die Teile entlang dieser Linien zerteilen; die Schlitze zeigen schon, wo gebogen wird). Ohne Schlitze bleiben sie, und unter Laserausgabe lassen sie sich wieder einschalten.",
-    "fr": "DXF laser : les lignes de pli ne sont plus incluses par défaut (un programme laser qui coupe tous les calques couperait les pièces en deux le long de ces lignes ; les fentes montrent déjà où plier). Elles restent quand les fentes sont désactivées et se réactivent dans Sortie laser.",
-    "es": "DXF para el láser: las líneas de pliegue ya no se incluyen por defecto (un programa láser que corta todas las capas partiría las piezas en dos a lo largo de ellas; las ranuras ya muestran dónde doblar). Se mantienen cuando las ranuras están desactivadas y se vuelven a activar en Salida láser.",
-    "pt": "DXF para o laser: as linhas de dobra já não vêm incluídas por defeito (um programa laser que corta todas as camadas cortaria as peças em duas ao longo delas; as ranhuras já mostram onde dobrar). Ficam quando as ranhuras estão desligadas e voltam a ligar-se em Saída laser.",
-    "ja": "レーザー用 DXF：折り線は標準では含めなくなりました（全レイヤーを切断するレーザーソフトだと折り線に沿ってパーツが二つに切れてしまうため。スロットが折る位置を示します）。スロットがオフのときは残り、レーザー出力で再びオンにできます。"
+    "en": "Menus reorganised with submenus: File (New, Open, Import, Save), Export (for the laser, the workshop, the client, selling), Tools (sculpture, workshop, office, templates). In the menu bar of the system they appear after the program has restarted twice. Bends shorter than 40 mm get no slots (field «No slots on bends shorter than»), so there is less to weld once bent. The step-by-step setup can be hidden from every step («Do not propose it again») and turned on or off in Preferences, like the guided tour.",
+    "it": "Menu riordinati con sottomenu: File (Nuovo, Apri, Importa, Salva), Esporta (per il laser, l'officina, il cliente, vendere), Strumenti (scultura, officina, ufficio, modelli). Nella barra dei menu del sistema compaiono dopo due riavvii del programma. Le pieghe più corte di 40 mm non hanno asole (campo «Niente asole sulle pieghe più corte di»), così c'è meno da saldare una volta piegate. La procedura guidata si nasconde da ogni passo («Non proporla più») e si accende o spegne nelle Preferenze, come il giro guidato.",
+    "de": "Menüs mit Untermenüs neu geordnet: Datei (Neu, Öffnen, Importieren, Speichern), Exportieren (für den Laser, die Werkstatt, den Kunden, zum Verkaufen), Werkzeuge (Skulptur, Werkstatt, Büro, Vorlagen). In der Menüleiste des Systems erscheinen sie nach zwei Neustarts. Biegungen unter 40 mm bekommen keine Schlitze (Feld «Keine Schlitze bei Biegungen kürzer als»), so gibt es nach dem Biegen weniger zu schweißen. Die Schritt-für-Schritt-Einrichtung lässt sich bei jedem Schritt ausblenden und in den Einstellungen ein- oder ausschalten, wie die geführte Tour.",
+    "fr": "Menus réorganisés avec sous-menus : Fichier (Nouveau, Ouvrir, Importer, Enregistrer), Exporter (pour le laser, l'atelier, le client, vendre), Outils (sculpture, atelier, bureau, modèles). Dans la barre des menus du système ils apparaissent après deux redémarrages. Les plis de moins de 40 mm n'ont pas de fentes (champ «Pas de fentes sur les plis plus courts que»), il y a donc moins à souder après pliage. La configuration guidée se masque à chaque étape et s'active ou se désactive dans les Préférences, comme la visite guidée.",
+    "es": "Menús reordenados con submenús: Archivo (Nuevo, Abrir, Importar, Guardar), Exportar (para el láser, el taller, el cliente, vender), Herramientas (escultura, taller, oficina, plantillas). En la barra de menús del sistema aparecen tras dos reinicios. Los pliegues de menos de 40 mm no llevan ranuras (campo «Sin ranuras en pliegues más cortos de»), así hay menos que soldar una vez doblados. La configuración guiada se oculta en cada paso y se activa o desactiva en Preferencias, como la visita guiada.",
+    "pt": "Menus reorganizados com submenus: Ficheiro (Novo, Abrir, Importar, Guardar), Exportar (para o laser, a oficina, o cliente, vender), Ferramentas (escultura, oficina, escritório, modelos). Na barra de menus do sistema aparecem após dois reinícios. As dobras com menos de 40 mm não levam ranhuras (campo «Sem ranhuras nas dobras mais curtas que»), assim há menos para soldar depois de dobradas. A configuração guiada esconde-se em cada passo e liga-se ou desliga-se nas Preferências, como a visita guiada.",
+    "ja": "メニューをサブメニューで整理しました：ファイル（新規、開く、インポート、保存）、エクスポート（レーザー用、工場用、お客様用、販売用）、ツール（彫刻、工場、事務、テンプレート）。システムのメニューバーには2回の再起動後に表示されます。40 mm 未満の折りにはスロットを入れません（「この長さ未満の折りにはスロットなし」）。曲げた後の溶接が減ります。ガイド付き設定はどのステップでも非表示にでき、ガイドツアーと同様に環境設定でオン／オフできます。"
   },
   "history": [
+    {
+      "date": "2026-12-21T12:02:36Z",
+      "version": "1.3.270",
+      "notes": {
+        "en": "Menus reorganised with submenus: File (New, Open, Import, Save), Export (for the laser, the workshop, the client, selling), Tools (sculpture, workshop, office, templates). In the menu bar of the system they appear after the program has restarted twice. Bends shorter than 40 mm get no slots (field «No slots on bends shorter than»), so there is less to weld once bent. The step-by-step setup can be hidden from every step («Do not propose it again») and turned on or off in Preferences, like the guided tour.",
+        "it": "Menu riordinati con sottomenu: File (Nuovo, Apri, Importa, Salva), Esporta (per il laser, l'officina, il cliente, vendere), Strumenti (scultura, officina, ufficio, modelli). Nella barra dei menu del sistema compaiono dopo due riavvii del programma. Le pieghe più corte di 40 mm non hanno asole (campo «Niente asole sulle pieghe più corte di»), così c'è meno da saldare una volta piegate. La procedura guidata si nasconde da ogni passo («Non proporla più») e si accende o spegne nelle Preferenze, come il giro guidato.",
+        "de": "Menüs mit Untermenüs neu geordnet: Datei (Neu, Öffnen, Importieren, Speichern), Exportieren (für den Laser, die Werkstatt, den Kunden, zum Verkaufen), Werkzeuge (Skulptur, Werkstatt, Büro, Vorlagen). In der Menüleiste des Systems erscheinen sie nach zwei Neustarts. Biegungen unter 40 mm bekommen keine Schlitze (Feld «Keine Schlitze bei Biegungen kürzer als»), so gibt es nach dem Biegen weniger zu schweißen. Die Schritt-für-Schritt-Einrichtung lässt sich bei jedem Schritt ausblenden und in den Einstellungen ein- oder ausschalten, wie die geführte Tour.",
+        "fr": "Menus réorganisés avec sous-menus : Fichier (Nouveau, Ouvrir, Importer, Enregistrer), Exporter (pour le laser, l'atelier, le client, vendre), Outils (sculpture, atelier, bureau, modèles). Dans la barre des menus du système ils apparaissent après deux redémarrages. Les plis de moins de 40 mm n'ont pas de fentes (champ «Pas de fentes sur les plis plus courts que»), il y a donc moins à souder après pliage. La configuration guidée se masque à chaque étape et s'active ou se désactive dans les Préférences, comme la visite guidée.",
+        "es": "Menús reordenados con submenús: Archivo (Nuevo, Abrir, Importar, Guardar), Exportar (para el láser, el taller, el cliente, vender), Herramientas (escultura, taller, oficina, plantillas). En la barra de menús del sistema aparecen tras dos reinicios. Los pliegues de menos de 40 mm no llevan ranuras (campo «Sin ranuras en pliegues más cortos de»), así hay menos que soldar una vez doblados. La configuración guiada se oculta en cada paso y se activa o desactiva en Preferencias, como la visita guiada.",
+        "pt": "Menus reorganizados com submenus: Ficheiro (Novo, Abrir, Importar, Guardar), Exportar (para o laser, a oficina, o cliente, vender), Ferramentas (escultura, oficina, escritório, modelos). Na barra de menus do sistema aparecem após dois reinícios. As dobras com menos de 40 mm não levam ranhuras (campo «Sem ranhuras nas dobras mais curtas que»), assim há menos para soldar depois de dobradas. A configuração guiada esconde-se em cada passo e liga-se ou desliga-se nas Preferências, como a visita guiada.",
+        "ja": "メニューをサブメニューで整理しました：ファイル（新規、開く、インポート、保存）、エクスポート（レーザー用、工場用、お客様用、販売用）、ツール（彫刻、工場、事務、テンプレート）。システムのメニューバーには2回の再起動後に表示されます。40 mm 未満の折りにはスロットを入れません（「この長さ未満の折りにはスロットなし」）。曲げた後の溶接が減ります。ガイド付き設定はどのステップでも非表示にでき、ガイドツアーと同様に環境設定でオン／オフできます。"
+      }
+    },
     {
       "date": "2026-12-21T11:00:59Z",
       "version": "1.3.269",
@@ -518,38 +531,25 @@
         "pt": "Tubos: depois de uma redução o tubo continua com o diâmetro menor — 3D, barras a encomendar, peso, peças e tubos a curvar (um por diâmetro).",
         "ja": "パイプ：レデューサー以降は小さい径で続きます — 3D、注文する定尺材、重量、部材、曲げ管（径ごとに1本）。"
       }
-    },
-    {
-      "date": "2026-12-10T03:52:36Z",
-      "version": "1.3.230",
-      "notes": {
-        "en": "Railings along a stair: the handrail can go on level past the first and the last step (for example 300 mm), with the mitre cuts on the bisector, the extensions in the cutting list and the caps at the new ends.",
-        "it": "Ringhiere lungo una scala: il corrimano può proseguire in piano oltre il primo e l'ultimo gradino (per esempio 300 mm), con i quartabuoni sulla bisettrice, le prolunghe nella distinta e i tappi alle nuove estremità.",
-        "de": "Geländer entlang einer Treppe: der Handlauf kann waagerecht über die erste und letzte Stufe hinausgehen (zum Beispiel 300 mm), mit Gehrungsschnitten auf der Winkelhalbierenden, den Verlängerungen in der Schnittliste und den Kappen an den neuen Enden.",
-        "fr": "Garde-corps le long d'un escalier : la main courante peut continuer à plat au-delà de la première et de la dernière marche (par exemple 300 mm), avec les coupes d'onglet sur la bissectrice, les prolongements dans la liste de débit et les embouts aux nouvelles extrémités.",
-        "es": "Barandillas a lo largo de una escalera: el pasamanos puede seguir en horizontal más allá del primer y último peldaño (por ejemplo 300 mm), con los ingletes en la bisectriz, las prolongaciones en la lista de corte y los tapones en los nuevos extremos.",
-        "pt": "Guarda-corpos ao longo de uma escada: o corrimão pode continuar na horizontal além do primeiro e do último degrau (por exemplo 300 mm), com as meias-esquadrias na bissetriz, os prolongamentos na lista de corte e as tampas nas novas pontas.",
-        "ja": "階段沿いの手すり：手すりを最初と最後の段より先へ水平に延ばせるようになりました（例：300 mm）。留め切りは二等分線上、延長部は切断リストに入り、キャップは新しい端に付きます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.269",
+    "version": "1.3.270",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "742dceb0bf360294e6088d20b07a7844dc3cc999214910c114f303c52ef31c4a"
+        "sha256": "f49d769aefc5f531a3b282a4be2a3093455e4756f6720171bb25ff8a252a4c36"
       }
     ]
   },
   "app": {
-    "version": "1.3.51",
+    "version": "1.3.52",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "33346b133d3e64259e4520fa08b36026deb488fa707392ce127af6da7f0bdaf1"
+        "sha256": "a97c6bf24f0940f06dcaca7ed1ff20abd70530735224efbd680d7c637fd12961"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "d4dce11e07fa538256ad58c1267c0acef1fdd31929a5ce79736148e4cfb44244"
+          "sha256": "0676dc2328b049a503c175de69312a62be81116ce34acb6a99f19c9098e038d0"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "ca4f46480109ed6bfeb42e4881a57211fe8cfca09f153249deb6a8fd9948e5e2"
+          "sha256": "0c25019c80de6a623a19244e2d27602c73a552563bb5a6759a5ad084c403cb53"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "7618e1f375506393b41c02e72b23b797e7ee4cf01e8a079e4147657ead987f32"
+          "sha256": "76ff71ea7130a50f670558e97a4456a648767ea3508e2a3096932adb773656aa"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "c3734b28ca8032b9387eb291c9f8fd9c7565ed604e799cb8f9241ea32bc15f2c"
+          "sha256": "e423ab7059e98ad948744ab7dbf5f6eb13eb18783b88d6b4a9bbce74bea11e0c"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "53bb6fbf3445c357ea88c988ab131d9d5e4efcfd588e15c572a0ee6ac40be9c8"
+          "sha256": "b87d1e86b17c991504b4c0e1e8ea6886099a68c5fd59c17bbdf9f29667568610"
         }
       ]
     }

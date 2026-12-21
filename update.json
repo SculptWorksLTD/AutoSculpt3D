@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.262",
-  "notes": "Every bend line of a sculpture now has its angle, also the almost flat ones under 3° (before, they were dashed lines with no number).",
+  "latest": "1.3.263",
+  "notes": "The status bar at the bottom now always says what the program is doing (receiving a model from AutoSculpt Studio, reading, preparing, reducing, unfolding, laying out on the sheets), with the seconds passed when it takes long.",
   "notes_i18n": {
-    "en": "Every bend line of a sculpture now has its angle, also the almost flat ones under 3° (before, they were dashed lines with no number).",
-    "it": "Ogni linea di piega delle sculture ora ha il suo angolo, anche quelle quasi piatte sotto i 3° (prima erano linee tratteggiate senza numero).",
-    "de": "Jede Biegelinie einer Skulptur trägt jetzt ihren Winkel, auch die fast flachen unter 3° (vorher gestrichelte Linien ohne Zahl).",
-    "fr": "Chaque ligne de pliage d'une sculpture porte maintenant son angle, même les presque plates sous 3° (avant, des pointillés sans chiffre).",
-    "es": "Cada línea de plegado de una escultura lleva ahora su ángulo, también las casi planas por debajo de 3° (antes eran líneas discontinuas sin número).",
-    "pt": "Cada linha de dobra de uma escultura agora tem o seu ângulo, também as quase planas abaixo de 3° (antes eram linhas tracejadas sem número).",
-    "ja": "彫刻のすべての折り線に角度が表示されるようになりました。3°未満のほぼ平らな線も同様です（以前は数字のない破線でした）。"
+    "en": "The status bar at the bottom now always says what the program is doing (receiving a model from AutoSculpt Studio, reading, preparing, reducing, unfolding, laying out on the sheets), with the seconds passed when it takes long.",
+    "it": "La barra in basso ora dice sempre cosa sta facendo il programma (ricevo il modello da AutoSculpt Studio, leggo, preparo, riduco, sviluppo, dispongo sulle lamiere), con i secondi passati quando ci mette tanto.",
+    "de": "Die Statusleiste unten zeigt jetzt immer, was das Programm tut (Modell aus AutoSculpt Studio empfangen, lesen, vorbereiten, reduzieren, abwickeln, auf den Blechen anordnen), bei langen Schritten mit den vergangenen Sekunden.",
+    "fr": "La barre d'état en bas indique maintenant toujours ce que fait le programme (réception du modèle depuis AutoSculpt Studio, lecture, préparation, réduction, développement, placement sur les tôles), avec les secondes écoulées quand c'est long.",
+    "es": "La barra de estado inferior ahora dice siempre qué está haciendo el programa (recibir el modelo de AutoSculpt Studio, leer, preparar, reducir, desarrollar, colocar en las chapas), con los segundos transcurridos cuando tarda.",
+    "pt": "A barra de estado em baixo agora diz sempre o que o programa está a fazer (receber o modelo do AutoSculpt Studio, ler, preparar, reduzir, planificar, dispor nas chapas), com os segundos passados quando demora.",
+    "ja": "下のステータスバーに、プログラムが今していること（AutoSculpt Studio からのモデル受信、読み込み、準備、削減、展開、板への配置）が常に表示され、時間がかかるときは経過秒数も出ます。"
   },
   "history": [
+    {
+      "date": "2026-12-21T10:07:07Z",
+      "version": "1.3.263",
+      "notes": {
+        "en": "The status bar at the bottom now always says what the program is doing (receiving a model from AutoSculpt Studio, reading, preparing, reducing, unfolding, laying out on the sheets), with the seconds passed when it takes long.",
+        "it": "La barra in basso ora dice sempre cosa sta facendo il programma (ricevo il modello da AutoSculpt Studio, leggo, preparo, riduco, sviluppo, dispongo sulle lamiere), con i secondi passati quando ci mette tanto.",
+        "de": "Die Statusleiste unten zeigt jetzt immer, was das Programm tut (Modell aus AutoSculpt Studio empfangen, lesen, vorbereiten, reduzieren, abwickeln, auf den Blechen anordnen), bei langen Schritten mit den vergangenen Sekunden.",
+        "fr": "La barre d'état en bas indique maintenant toujours ce que fait le programme (réception du modèle depuis AutoSculpt Studio, lecture, préparation, réduction, développement, placement sur les tôles), avec les secondes écoulées quand c'est long.",
+        "es": "La barra de estado inferior ahora dice siempre qué está haciendo el programa (recibir el modelo de AutoSculpt Studio, leer, preparar, reducir, desarrollar, colocar en las chapas), con los segundos transcurridos cuando tarda.",
+        "pt": "A barra de estado em baixo agora diz sempre o que o programa está a fazer (receber o modelo do AutoSculpt Studio, ler, preparar, reduzir, planificar, dispor nas chapas), com os segundos passados quando demora.",
+        "ja": "下のステータスバーに、プログラムが今していること（AutoSculpt Studio からのモデル受信、読み込み、準備、削減、展開、板への配置）が常に表示され、時間がかかるときは経過秒数も出ます。"
+      }
+    },
     {
       "date": "2026-12-21T09:48:45Z",
       "version": "1.3.262",
@@ -518,28 +531,15 @@
         "pt": "Guarda-corpos: verificação de alturas, aberturas e cargas (indicativa). Documentos EN 1090, corridas, soldadores e lista de soldas. Medidas na obra a partir de foto, arquivos STEP dos clientes, andamento das peças com QR, fatura eletrônica, orçamento web e realidade aumentada para serralheria. Esculturas: tabela de dobra, menos peças, dividir com um clique, ordem de soldagem. Tubos: raio por curva, colunas para a curvadora, coletores de comprimentos iguais, medidas de coletores e câmaras de expansão, gabaritos. Ajuda › Notas e limites.",
         "ja": "手すり：高さ、隙間、荷重のチェック（目安）。EN 1090の書類、ヒート番号、溶接士と溶接リスト。写真からの現場寸法、顧客のSTEPファイル、QRによる部品の進捗、電子請求書、金物のWeb見積とAR。彫刻：曲げ表、部品を減らす、クリックで分割、溶接順序。管：曲げごとの半径、ベンダー用の列、等長の集合管、エキマニとチャンバーの寸法、治具。ヘルプ › 注意事項と限界。"
       }
-    },
-    {
-      "date": "2026-12-09T14:42:08Z",
-      "version": "1.3.223",
-      "notes": {
-        "en": "New area «Exhausts and pipes»: open the 3D scan of the engine, place the flange with three clicks on the port, click the bends, drag them in 3D. Bend radius, lengths, pieces to weld (bought mandrel bends or pie cuts), table for the CNC bender, what to buy, flange in DXF, pie templates at 1:1, clash with the engine, quote and work sheet.",
-        "it": "Nuova area «Tubi e scarichi»: apri la scansione 3D del motore, metti la flangia con tre clic sulla luce di scarico, clicca le curve e trascinale nel 3D. Raggio delle curve, lunghezze, pezzi da saldare (curve a mandrino comprate o spicchi), tabella per la curvatubi CNC, cosa comprare, flangia in DXF, dime degli spicchi in scala 1:1, interferenze con il motore, preventivo e scheda di lavorazione.",
-        "de": "Neuer Bereich «Auspuffe und Rohre»: den 3D-Scan des Motors öffnen, den Flansch mit drei Klicks am Auslass setzen, die Bögen klicken und im 3D ziehen. Biegeradius, Längen, zu schweißende Teile (gekaufte Dornbögen oder Segmente), Tabelle für die CNC-Biegemaschine, Einkaufsliste, Flansch als DXF, Segmentschablonen 1:1, Kollision mit dem Motor, Angebot und Arbeitsblatt.",
-        "fr": "Nouvel espace «Échappements et tubes» : ouvrez le scan 3D du moteur, placez la bride en trois clics sur la sortie, cliquez les coudes et faites-les glisser en 3D. Rayon, longueurs, pièces à souder (coudes mandrinés achetés ou segments), table pour la cintreuse CNC, achats, bride en DXF, gabarits des segments à l'échelle 1:1, interférences avec le moteur, devis et fiche de travail.",
-        "es": "Nueva área «Escapes y tubos»: abre el escaneo 3D del motor, coloca la brida con tres clics en la lumbrera, haz clic en las curvas y arrástralas en 3D. Radio, longitudes, piezas a soldar (curvas de mandril compradas o gajos), tabla para la curvadora CNC, compras, brida en DXF, plantillas de gajos a escala 1:1, interferencias con el motor, presupuesto y hoja de trabajo.",
-        "pt": "Nova área «Escapamentos e tubos»: abra o escaneamento 3D do motor, coloque o flange com três cliques na janela, clique as curvas e arraste-as no 3D. Raio, comprimentos, peças a soldar (curvas de mandril compradas ou gomos), tabela para a curvadora CNC, compras, flange em DXF, gabaritos dos gomos em escala 1:1, interferências com o motor, orçamento e ficha de trabalho.",
-        "ja": "新機能「排気管とパイプ」：エンジンの3Dスキャンを開き、排気ポートを3回クリックしてフランジを置き、曲げ点をクリックして3Dでドラッグ。曲げ半径、長さ、溶接する部品（購入マンドレルベンドまたはパイカット）、CNCベンダー用の表、購入品、フランジのDXF、原寸のパイカット型紙、エンジンとの干渉、見積と作業票。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.262",
+    "version": "1.3.263",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "1fd3f285288645f788b603320c9a190cbf2c4489cd2b25edb3589d86e418fb4e"
+        "sha256": "f7664230619ea3691ece70310814da6f6e4a6ba55d5c5c70807b16fc579fcbcc"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "db0d83bd16fee2dff2550a85dc22394e1bc7f0265af7bcff7484a59faf8d12cd"
+        "sha256": "f5eb35ccd0e23ba396c6e05f715b9a54a38fc6a9d844c42b1167658cb26bba09"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "d0620932fb152ffe242e8cfc700dfb0dc14747173386cd37faf3680a93cd438c"
+          "sha256": "78a4bec630a29844d4a3cd0cba4e07c0798a8ed05218146d1270c5117a71f911"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "84b0c9a8cebfc3d411513085a3b6f329b52486bdd71c22cf532a13e921c8f5c0"
+          "sha256": "6083ac2273cccd353acc5fb89072d1ef84126e64c721561165c41d9e34897bb6"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "221b93073dfffc8e8be261a32bdb35b516034ee486d664165e435d88068f36cf"
+          "sha256": "845cf06ff8c24a0a7db976aec83426e660114823246e5b79c8dadbbbb632e706"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "e762efbe5239382aed6b0ba8b50ce3b79588fc15f630f81acf4f95280f990f6b"
+          "sha256": "9628ad4466f9bd61201d29fcaea058a4b8ebb93f757e1d424102e2c62e4ee46b"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "eed22b38c9c0e62ed1fdb7c7c5148f8c11db03a720c9604f778e8f83f544ffba"
+          "sha256": "83d81f48708e7c9317eea81181d7696f57481f49f243a5833fc4bcc4c90d2739"
         }
       ]
     }

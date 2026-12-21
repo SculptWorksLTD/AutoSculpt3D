@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.261",
-  "notes": "Old Macs (Intel HD 3000/4000/5000 graphics, e.g. a MacBook with Catalina): the 3D view no longer shows the metal black — it is lit by lights instead of studio reflections — and the reflective floor becomes «shadow only», without the black specks.",
+  "latest": "1.3.262",
+  "notes": "Every bend line of a sculpture now has its angle, also the almost flat ones under 3° (before, they were dashed lines with no number).",
   "notes_i18n": {
-    "en": "Old Macs (Intel HD 3000/4000/5000 graphics, e.g. a MacBook with Catalina): the 3D view no longer shows the metal black — it is lit by lights instead of studio reflections — and the reflective floor becomes «shadow only», without the black specks.",
-    "it": "Mac vecchi (grafica Intel HD 3000/4000/5000, per esempio un MacBook con Catalina): nella vista 3D il metallo non viene più nero — è illuminato dalle luci invece che dai riflessi dello studio — e il pavimento riflettente diventa «solo ombra», senza i puntini neri.",
-    "de": "Ältere Macs (Intel-HD-3000/4000/5000-Grafik, z. B. MacBook mit Catalina): Das Metall ist in der 3D-Ansicht nicht mehr schwarz — es wird von Lichtern statt von Studio-Reflexionen beleuchtet — und der spiegelnde Boden wird zu «nur Schatten», ohne schwarze Punkte.",
-    "fr": "Mac anciens (graphique Intel HD 3000/4000/5000, p. ex. MacBook sous Catalina) : le métal n'est plus noir dans la vue 3D — il est éclairé par des lumières au lieu des reflets du studio — et le sol réfléchissant devient « ombre seule », sans points noirs.",
-    "es": "Mac antiguos (gráfica Intel HD 3000/4000/5000, p. ej. MacBook con Catalina): el metal ya no sale negro en la vista 3D — lo iluminan luces en lugar de los reflejos del estudio — y el suelo reflectante pasa a «solo sombra», sin puntos negros.",
-    "pt": "Macs antigos (gráfica Intel HD 3000/4000/5000, p. ex. MacBook com Catalina): o metal já não fica preto na vista 3D — é iluminado por luzes em vez dos reflexos do estúdio — e o chão espelhado passa a «só sombra», sem pontos pretos.",
-    "ja": "古い Mac（Intel HD 3000/4000/5000 グラフィック、例：Catalina の MacBook）：3D 表示で金属が黒くならず、スタジオの映り込みの代わりにライトで照らします。反射する床は黒い点のない「影のみ」になります。"
+    "en": "Every bend line of a sculpture now has its angle, also the almost flat ones under 3° (before, they were dashed lines with no number).",
+    "it": "Ogni linea di piega delle sculture ora ha il suo angolo, anche quelle quasi piatte sotto i 3° (prima erano linee tratteggiate senza numero).",
+    "de": "Jede Biegelinie einer Skulptur trägt jetzt ihren Winkel, auch die fast flachen unter 3° (vorher gestrichelte Linien ohne Zahl).",
+    "fr": "Chaque ligne de pliage d'une sculpture porte maintenant son angle, même les presque plates sous 3° (avant, des pointillés sans chiffre).",
+    "es": "Cada línea de plegado de una escultura lleva ahora su ángulo, también las casi planas por debajo de 3° (antes eran líneas discontinuas sin número).",
+    "pt": "Cada linha de dobra de uma escultura agora tem o seu ângulo, também as quase planas abaixo de 3° (antes eram linhas tracejadas sem número).",
+    "ja": "彫刻のすべての折り線に角度が表示されるようになりました。3°未満のほぼ平らな線も同様です（以前は数字のない破線でした）。"
   },
   "history": [
+    {
+      "date": "2026-12-21T09:48:45Z",
+      "version": "1.3.262",
+      "notes": {
+        "en": "Every bend line of a sculpture now has its angle, also the almost flat ones under 3° (before, they were dashed lines with no number).",
+        "it": "Ogni linea di piega delle sculture ora ha il suo angolo, anche quelle quasi piatte sotto i 3° (prima erano linee tratteggiate senza numero).",
+        "de": "Jede Biegelinie einer Skulptur trägt jetzt ihren Winkel, auch die fast flachen unter 3° (vorher gestrichelte Linien ohne Zahl).",
+        "fr": "Chaque ligne de pliage d'une sculpture porte maintenant son angle, même les presque plates sous 3° (avant, des pointillés sans chiffre).",
+        "es": "Cada línea de plegado de una escultura lleva ahora su ángulo, también las casi planas por debajo de 3° (antes eran líneas discontinuas sin número).",
+        "pt": "Cada linha de dobra de uma escultura agora tem o seu ângulo, também as quase planas abaixo de 3° (antes eram linhas tracejadas sem número).",
+        "ja": "彫刻のすべての折り線に角度が表示されるようになりました。3°未満のほぼ平らな線も同様です（以前は数字のない破線でした）。"
+      }
+    },
     {
       "date": "2026-12-21T08:54:10Z",
       "version": "1.3.261",
@@ -518,28 +531,15 @@
         "pt": "Nova área «Escapamentos e tubos»: abra o escaneamento 3D do motor, coloque o flange com três cliques na janela, clique as curvas e arraste-as no 3D. Raio, comprimentos, peças a soldar (curvas de mandril compradas ou gomos), tabela para a curvadora CNC, compras, flange em DXF, gabaritos dos gomos em escala 1:1, interferências com o motor, orçamento e ficha de trabalho.",
         "ja": "新機能「排気管とパイプ」：エンジンの3Dスキャンを開き、排気ポートを3回クリックしてフランジを置き、曲げ点をクリックして3Dでドラッグ。曲げ半径、長さ、溶接する部品（購入マンドレルベンドまたはパイカット）、CNCベンダー用の表、購入品、フランジのDXF、原寸のパイカット型紙、エンジンとの干渉、見積と作業票。"
       }
-    },
-    {
-      "date": "2026-12-06T14:23:53Z",
-      "version": "1.3.222",
-      "notes": {
-        "it": "Più sculture sulla stessa lamiera: la lamiera di serie ora è 1500 × 3000; «Riempi le lamiere che paghi» dice quante copie stanno sulle lamiere che paghi e le imposta con un clic; nella coda di taglio ogni lavoro ha le sue copie e un conto di quanto si risparmia e quanto paga ciascuno.",
-        "en": "Several sculptures on the same sheet: the standard sheet is now 1500 × 3000; «Fill the sheets you pay for» tells how many copies fit on the sheets you pay and sets them with one click; in the cutting queue every work has its copies and an account of what is saved and what each one pays.",
-        "de": "Mehrere Skulpturen auf demselben Blech: das Standardblech ist jetzt 1500 × 3000; «Die bezahlten Bleche füllen» zeigt, wie viele Exemplare auf die bezahlten Bleche passen, und stellt sie mit einem Klick ein; in der Schneidewarteschlange hat jede Arbeit ihre Exemplare und eine Rechnung, was gespart wird und was jede zahlt.",
-        "fr": "Plusieurs sculptures sur la même tôle : la tôle standard est désormais 1500 × 3000 ; «Remplir les tôles que vous payez» indique combien d'exemplaires tiennent sur les tôles payées et les règle d'un clic ; dans la file de découpe chaque travail a ses exemplaires et un compte de ce qu'on économise et de ce que chacun paie.",
-        "es": "Varias esculturas en la misma chapa: la chapa estándar ahora es 1500 × 3000; «Llenar las chapas que pagas» dice cuántas copias caben en las chapas que pagas y las fija con un clic; en la cola de corte cada trabajo tiene sus copias y una cuenta de lo que se ahorra y lo que paga cada uno.",
-        "pt": "Várias esculturas na mesma chapa: a chapa padrão agora é 1500 × 3000; «Preencher as chapas que você paga» diz quantas cópias cabem nas chapas pagas e as define com um clique; na fila de corte cada trabalho tem as suas cópias e uma conta do que se economiza e do que cada um paga.",
-        "ja": "同じ板に複数の彫刻：標準の板は 1500 × 3000 になりました。「支払う板を埋める」で支払う板にいくつ入るかを確認し、ワンクリックで個数を設定できます。切断キューでは各作品に個数があり、節約額と各作品の負担額を表示します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.261",
+    "version": "1.3.262",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "2eb6adecfa495f04ec7fb2678aef67b4fe5ae7abbb1a5f7cd8f9cd2b435aeafc"
+        "sha256": "1fd3f285288645f788b603320c9a190cbf2c4489cd2b25edb3589d86e418fb4e"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "9affd675a44b839e70c4ba12e70c59473b7afbca888bc1d34f9214720c6b538c"
+        "sha256": "db0d83bd16fee2dff2550a85dc22394e1bc7f0265af7bcff7484a59faf8d12cd"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "949c2dca53b5d1a5b7ce6256eea3cda080af0844c8ed9d78f1e69773c035a0e6"
+          "sha256": "d0620932fb152ffe242e8cfc700dfb0dc14747173386cd37faf3680a93cd438c"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "6435825e7760c206363610047ca47e644077b8d53103208027cbf9104238ad3e"
+          "sha256": "84b0c9a8cebfc3d411513085a3b6f329b52486bdd71c22cf532a13e921c8f5c0"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "5051940c32aed3ff5bcf1c795dc5c9a139242c3e34f9b02504f1e1c43d5d7e81"
+          "sha256": "221b93073dfffc8e8be261a32bdb35b516034ee486d664165e435d88068f36cf"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "f7c363eb9e023257100b4f4e4db1a0a8a32cc2ce9711c96a02b3cb442cb7e93c"
+          "sha256": "e762efbe5239382aed6b0ba8b50ce3b79588fc15f630f81acf4f95280f990f6b"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "b29c0c2086f3fa048e33dd78c46647b5e25d240f709365263f432a8837f4b9c5"
+          "sha256": "eed22b38c9c0e62ed1fdb7c7c5148f8c11db03a720c9604f778e8f83f544ffba"
         }
       ]
     }

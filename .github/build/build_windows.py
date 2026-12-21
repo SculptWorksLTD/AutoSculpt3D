@@ -107,7 +107,8 @@ def main():
     (STAGE / "app" / "VERSION").write_text(version + "\n")
     shutil.copy2(ROOT / "ui" / "AutoSculpt3D.html", STAGE / "app" / "ui" / "AutoSculpt3D.html")
     (STAGE / "app" / "ui" / "VERSION").write_text(ui_version + "\n")
-    shutil.copytree(ROOT / "engines", STAGE / "app" / "engines")
+    if (ROOT / "engines").is_dir():   # (the 3D engines live in AutoSculpt Studio)
+        shutil.copytree(ROOT / "engines", STAGE / "app" / "engines")
     for f in HERE.glob("license_*.txt"):
         shutil.copy2(f, OUT / f.name)
     (OUT / "version.txt").write_text(version)

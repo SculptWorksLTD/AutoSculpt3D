@@ -63,7 +63,7 @@ jobs:
           T="$RUNNER_TEMP/as3d"; mkdir -p "$T/app/ui" "$T/tools" "$T/assets"
           cp .github/build/mac/build.sh "$T/build.sh"; cp .github/build/mac/prepare_ui.py "$T/tools/prepare_ui.py"
           cp -R .github/build/mac/installer "$T/installer"; cp .github/build/icon_1024.png .github/build/project_icon_1024.png "$T/assets/"
-          cp app/main.py "$T/app/main.py"; cp -R engines "$T/app/engines"; cp ui/AutoSculpt3D.html "$T/app/ui/AutoSculpt3D.html"
+          cp app/main.py "$T/app/main.py"; if [ -d engines ]; then cp -R engines "$T/app/engines"; fi; cp ui/AutoSculpt3D.html "$T/app/ui/AutoSculpt3D.html"
           python3 -c "import json;m=json.load(open('update.json'));open('$T/app/VERSION','w').write(m['app']['version']+'\n');open('$T/app/ui/VERSION','w').write(m['ui']['version']+'\n')"
           chmod +x "$T/build.sh"
       - name: App and installer package

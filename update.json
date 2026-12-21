@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.278",
-  "notes": "Gallery: 243 more ready-made models (animals, fish, dinosaurs, dragons, chess pieces, mushrooms, trees, skulls) with free licences. The author and licence of each model are kept.",
+  "latest": "1.3.279",
+  "notes": "The ready-made model gallery (in AutoSculpt Studio) is now all low poly: 1,188 models already reduced to the sculpture AutoSculpt 3D makes, checked, with new previews; vehicles, monuments and the models that fell apart are gone. The download is 17 MB instead of 190.",
   "notes_i18n": {
-    "en": "Gallery: 243 more ready-made models (animals, fish, dinosaurs, dragons, chess pieces, mushrooms, trees, skulls) with free licences. The author and licence of each model are kept.",
-    "it": "Galleria: 243 modelli pronti in più (animali, pesci, dinosauri, draghi, scacchi, funghi, alberi, teschi) con licenze libere. Di ogni modello restano autore e licenza.",
-    "de": "Galerie: 243 weitere fertige Modelle (Tiere, Fische, Dinosaurier, Drachen, Schachfiguren, Pilze, Bäume, Schädel) mit freien Lizenzen.",
-    "fr": "Galerie : 243 modèles prêts en plus (animaux, poissons, dinosaures, dragons, pièces d'échecs, champignons, arbres, crânes) sous licences libres.",
-    "es": "Galería: 243 modelos listos más (animales, peces, dinosaurios, dragones, piezas de ajedrez, setas, árboles, calaveras) con licencias libres.",
-    "pt": "Galeria: mais 243 modelos prontos (animais, peixes, dinossauros, dragões, peças de xadrez, cogumelos, árvores, caveiras) com licenças livres.",
-    "ja": "ギャラリー：自由なライセンスの既製モデルを243体追加しました（動物、魚、恐竜、ドラゴン、チェスの駒、キノコ、木、頭蓋骨）。"
+    "en": "The ready-made model gallery (in AutoSculpt Studio) is now all low poly: 1,188 models already reduced to the sculpture AutoSculpt 3D makes, checked, with new previews; vehicles, monuments and the models that fell apart are gone. The download is 17 MB instead of 190.",
+    "it": "La galleria di modelli pronti (in AutoSculpt Studio) ora è tutta low poly: 1.188 modelli già ridotti alla scultura che fa AutoSculpt 3D, controllati, con anteprime nuove; veicoli, monumenti e i modelli che andavano a pezzi sono stati tolti. Lo scaricamento è di 17 MB invece di 190.",
+    "de": "Die Galerie fertiger Modelle (in AutoSculpt Studio) ist jetzt ganz Low Poly: 1.188 Modelle, schon auf die Skulptur von AutoSculpt 3D reduziert, geprüft, mit neuen Vorschauen; Fahrzeuge, Denkmäler und zerfallende Modelle wurden entfernt. Der Download hat 17 MB statt 190.",
+    "fr": "La galerie de modèles prêts (dans AutoSculpt Studio) est maintenant entièrement low poly : 1 188 modèles déjà réduits à la sculpture d'AutoSculpt 3D, contrôlés, avec de nouveaux aperçus ; véhicules, monuments et modèles qui se défaisaient ont été retirés. Le téléchargement fait 17 Mo au lieu de 190.",
+    "es": "La galería de modelos listos (en AutoSculpt Studio) ahora es toda low poly: 1.188 modelos ya reducidos a la escultura de AutoSculpt 3D, comprobados, con vistas previas nuevas; se quitaron vehículos, monumentos y los modelos que se deshacían. La descarga es de 17 MB en lugar de 190.",
+    "pt": "A galeria de modelos prontos (no AutoSculpt Studio) agora é toda low poly: 1.188 modelos já reduzidos à escultura do AutoSculpt 3D, verificados, com novas pré-visualizações; veículos, monumentos e os modelos que se desfaziam foram retirados. O download é de 17 MB em vez de 190.",
+    "ja": "完成モデルのギャラリー（AutoSculpt Studio 内）はすべてローポリになりました：AutoSculpt 3D の彫刻に減らして確認済みの 1,188 モデル、新しいプレビュー付き。乗り物・記念碑・バラバラになるモデルは削除しました。ダウンロードは 190 MB から 17 MB になりました。"
   },
   "history": [
+    {
+      "date": "2026-12-21T20:23:29Z",
+      "version": "1.3.279",
+      "notes": {
+        "en": "The ready-made model gallery (in AutoSculpt Studio) is now all low poly: 1,188 models already reduced to the sculpture AutoSculpt 3D makes, checked, with new previews; vehicles, monuments and the models that fell apart are gone. The download is 17 MB instead of 190.",
+        "it": "La galleria di modelli pronti (in AutoSculpt Studio) ora è tutta low poly: 1.188 modelli già ridotti alla scultura che fa AutoSculpt 3D, controllati, con anteprime nuove; veicoli, monumenti e i modelli che andavano a pezzi sono stati tolti. Lo scaricamento è di 17 MB invece di 190.",
+        "de": "Die Galerie fertiger Modelle (in AutoSculpt Studio) ist jetzt ganz Low Poly: 1.188 Modelle, schon auf die Skulptur von AutoSculpt 3D reduziert, geprüft, mit neuen Vorschauen; Fahrzeuge, Denkmäler und zerfallende Modelle wurden entfernt. Der Download hat 17 MB statt 190.",
+        "fr": "La galerie de modèles prêts (dans AutoSculpt Studio) est maintenant entièrement low poly : 1 188 modèles déjà réduits à la sculpture d'AutoSculpt 3D, contrôlés, avec de nouveaux aperçus ; véhicules, monuments et modèles qui se défaisaient ont été retirés. Le téléchargement fait 17 Mo au lieu de 190.",
+        "es": "La galería de modelos listos (en AutoSculpt Studio) ahora es toda low poly: 1.188 modelos ya reducidos a la escultura de AutoSculpt 3D, comprobados, con vistas previas nuevas; se quitaron vehículos, monumentos y los modelos que se deshacían. La descarga es de 17 MB en lugar de 190.",
+        "pt": "A galeria de modelos prontos (no AutoSculpt Studio) agora é toda low poly: 1.188 modelos já reduzidos à escultura do AutoSculpt 3D, verificados, com novas pré-visualizações; veículos, monumentos e os modelos que se desfaziam foram retirados. O download é de 17 MB em vez de 190.",
+        "ja": "完成モデルのギャラリー（AutoSculpt Studio 内）はすべてローポリになりました：AutoSculpt 3D の彫刻に減らして確認済みの 1,188 モデル、新しいプレビュー付き。乗り物・記念碑・バラバラになるモデルは削除しました。ダウンロードは 190 MB から 17 MB になりました。"
+      }
+    },
     {
       "date": "2026-12-21T19:01:52Z",
       "version": "1.3.278",
@@ -518,28 +531,15 @@
         "pt": "Chapas ornamentais: nova opção de bordas dobradas. As quatro bordas dobram-se para trás na prensa, para aparafusar o painel a um quadro ou ao vizinho, ou como painel cassete pendurado em trilhos, sem fixações à vista. Planificação calculada, linhas de dobra no DXF e dobragem no orçamento.",
         "ja": "装飾板：縁の折り曲げオプションを追加。四辺をプレスで裏側へ曲げ、フレームや隣のパネルにボルト固定、またはレールに掛けるカセットパネルにでき、表面に固定具が見えません。展開寸法、DXFの曲げ線、見積の曲げ加工に対応。"
       }
-    },
-    {
-      "date": "2026-12-14T17:14:16Z",
-      "version": "1.3.239",
-      "notes": {
-        "en": "Ornamental sheets: new «Regenerate the pattern» button. The same design is drawn again in another way (other random placements, the pattern moved or turned), as many times as you like, always with solid bridges; «First version» goes back to the original. The chosen version is saved in the project.",
-        "it": "Lamiere ornamentali: nuovo pulsante «Rigenera il disegno». Lo stesso disegno viene rifatto in un altro modo (altre posizioni casuali, motivo spostato o ruotato), tutte le volte che vuoi, sempre con ponti solidi; «Prima versione» torna all'originale. La versione scelta resta salvata nel progetto.",
-        "de": "Zierbleche: neue Schaltfläche «Muster neu erzeugen». Dasselbe Muster wird anders gezeichnet (andere zufällige Anordnung, Motiv verschoben oder gedreht), so oft du willst, immer mit stabilen Stegen; «Erste Version» kehrt zum Original zurück. Die gewählte Version wird im Projekt gespeichert.",
-        "fr": "Tôles décoratives : nouveau bouton « Régénérer le motif ». Le même motif est redessiné autrement (autres positions au hasard, motif déplacé ou tourné), autant de fois que vous voulez, toujours avec des ponts solides ; « Première version » revient à l'original. La version choisie est enregistrée dans le projet.",
-        "es": "Chapas decorativas: nuevo botón «Regenerar el diseño». El mismo diseño se dibuja de otra manera (otras posiciones al azar, motivo desplazado o girado), todas las veces que quieras, siempre con puentes sólidos; «Primera versión» vuelve al original. La versión elegida queda guardada en el proyecto.",
-        "pt": "Chapas decorativas: novo botão «Gerar o desenho de novo». O mesmo desenho é refeito de outro jeito (outras posições ao acaso, motivo deslocado ou girado), quantas vezes quiser, sempre com pontes sólidas; «Primeira versão» volta ao original. A versão escolhida fica salva no projeto.",
-        "ja": "装飾板に「柄を作り直す」ボタンを追加。同じ柄を別の形で描き直します（ランダムな配置、ずらした・回転した模様）。何度でも可能で、つなぎは常に丈夫です。「最初の版」で元に戻ります。選んだ版はプロジェクトに保存されます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.278",
+    "version": "1.3.279",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "1dc9c52d0704da92c28a0215383a7e2d7cc3e167e00d9d33efd01a7f1eca9851"
+        "sha256": "e9e633168b3c61f4e0f9917b6525c68e8e1edd8e1e02b2869ba70a36945a5fc4"
       }
     ]
   },
@@ -549,100 +549,9 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "e990df63ffcaebc3586b37f540c40521c43208736594ef0a44ccbd0886ac5839"
+        "sha256": "7a06eda802b482c9ce5228dc6f1e6a30e29eff47d81852e6187dcf0e1c5bdf13"
       }
     ]
   },
-  "engines": [
-    {
-      "id": "fal",
-      "name": "fal.ai (TRELLIS 2 · Hunyuan 3D · Rodin)",
-      "version": "1.0.0",
-      "files": [
-        {
-          "path": "engine.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/engine.json",
-          "sha256": "ef893db7e55f8bd8152a5a744b9de4a9ba637a3d3eeb19a771ca2a029b69a25d"
-        },
-        {
-          "path": "runner.py",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "8165006eea091ca8c66951c67b6d432fdbb65d9b87673277a22f35a9746d7ff7"
-        }
-      ]
-    },
-    {
-      "id": "gemini",
-      "name": "Google Gemini",
-      "version": "1.1.3",
-      "files": [
-        {
-          "path": "engine.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/engine.json",
-          "sha256": "8c25cd6667744bcfe048c190f62608becaf1c6d18b706614ceec92ce7fe3c6ce"
-        },
-        {
-          "path": "runner.py",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "c4e5cc8bc2544131aa6401a8f77fbee5fdfd823d8e03d5f8e7de874aec2677a0"
-        },
-        {
-          "path": "prompts.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/prompts.json",
-          "sha256": "4c813f15aedd78a0326f059ae02d58929858f91c8b725cd3dbbbf813e5e4f0cc"
-        }
-      ]
-    },
-    {
-      "id": "meshy",
-      "name": "Meshy",
-      "version": "1.0.0",
-      "files": [
-        {
-          "path": "engine.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/engine.json",
-          "sha256": "9778fd274ea323e62d8bfa3f59a785e25ffc81b3a99f38cc6d9303e4d102dd4a"
-        },
-        {
-          "path": "runner.py",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "759505d62662002aaeb0ea33d482f616542bfd99f7b939bb9a329b7e33f594a0"
-        }
-      ]
-    },
-    {
-      "id": "tripo",
-      "name": "Tripo",
-      "version": "1.0.2",
-      "files": [
-        {
-          "path": "engine.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/engine.json",
-          "sha256": "b62cb2cf072d9f888c0f09d90686f9b434b7f44e66f464c897b7ff214ef69375"
-        },
-        {
-          "path": "runner.py",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "0866f2a697d208463313b1e2ba6e173cdcb7910485afdf8a3309ea80ab821988"
-        }
-      ]
-    },
-    {
-      "id": "triposg",
-      "name": "TripoSG",
-      "version": "1.0.5",
-      "files": [
-        {
-          "path": "engine.json",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/engine.json",
-          "sha256": "11a423a812d8381e69bfc25656825b6d64cfe454f9eb548254ac15a32d4a4def"
-        },
-        {
-          "path": "runner.py",
-          "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "8b27cd6f413d15a49b6ff5b71b3a030cff1a54b86509cf73145fac55e741cfa2"
-        }
-      ]
-    }
-  ]
+  "engines": []
 }

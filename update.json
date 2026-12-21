@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.271",
-  "notes": "Slots for hand bending on every bend, also the short and almost flat ones. In the corners where several facets meet the slots now run into the corner (the dashed laser line right up to it, a rounded slot up to 1 mm), so the corner bends instead of deforming; every bend keeps at least one bridge.",
+  "latest": "1.3.272",
+  "notes": "A new model now also takes the sheet, the thickness and the kind of slots that suit its size (600 mm: sheet 1000 × 2000, 1 mm, dashed laser line; up to 1.5 m: 1.5 mm; up to 2 m: sheet 1250 × 2500; beyond: 1500 × 3000 and 2 mm with rounded slots); if a piece does not fit, the next sheet size is taken by itself. Change any of them by hand and it stays as you set it. Bends under 3° have no slots again.",
   "notes_i18n": {
-    "en": "Slots for hand bending on every bend, also the short and almost flat ones. In the corners where several facets meet the slots now run into the corner (the dashed laser line right up to it, a rounded slot up to 1 mm), so the corner bends instead of deforming; every bend keeps at least one bridge.",
-    "it": "Asole per piegare a mano su tutte le pieghe, anche quelle corte e quasi piatte. Negli angoli dove si incontrano più faccette le asole ora arrivano fino all'angolo (il tratteggio laser fin dentro l'angolo, l'asola tonda fino a 1 mm), così l'angolo si piega invece di deformarsi; ogni piega tiene almeno un ponticello.",
-    "de": "Schlitze zum Biegen von Hand an allen Biegungen, auch an kurzen und fast flachen. In den Ecken, wo mehrere Facetten zusammentreffen, reichen die Schlitze jetzt bis in die Ecke (die gestrichelte Laserlinie bis hinein, der runde Schlitz bis 1 mm), so biegt sich die Ecke statt sich zu verformen; jede Biegung behält mindestens einen Steg.",
-    "fr": "Fentes pour plier à la main sur tous les plis, même courts et presque plats. Dans les coins où se rejoignent plusieurs facettes, les fentes vont maintenant jusqu'au coin (le pointillé laser jusque dedans, la fente ronde jusqu'à 1 mm) : le coin se plie au lieu de se déformer ; chaque pli garde au moins un pont.",
-    "es": "Ranuras para doblar a mano en todos los pliegues, también los cortos y casi planos. En las esquinas donde se juntan varias facetas las ranuras llegan ahora hasta la esquina (la línea láser discontinua hasta dentro, la ranura redonda hasta 1 mm), así la esquina se dobla en vez de deformarse; cada pliegue conserva al menos un puente.",
-    "pt": "Ranhuras para dobrar à mão em todas as dobras, também as curtas e quase planas. Nos cantos onde se juntam várias facetas as ranhuras chegam agora até ao canto (a linha laser tracejada até dentro, a ranhura redonda até 1 mm), assim o canto dobra em vez de se deformar; cada dobra mantém pelo menos uma ponte.",
-    "ja": "手曲げ用スロットをすべての折りに入れます（短い折りやほぼ平らな折りも）。複数の面が集まる角では、スロットが角まで届くようになりました（レーザー破線は角の中まで、丸スロットは1 mm 手前まで）。角が変形せずに曲がり、各折りには少なくとも1つのブリッジが残ります。"
+    "en": "A new model now also takes the sheet, the thickness and the kind of slots that suit its size (600 mm: sheet 1000 × 2000, 1 mm, dashed laser line; up to 1.5 m: 1.5 mm; up to 2 m: sheet 1250 × 2500; beyond: 1500 × 3000 and 2 mm with rounded slots); if a piece does not fit, the next sheet size is taken by itself. Change any of them by hand and it stays as you set it. Bends under 3° have no slots again.",
+    "it": "Un modello nuovo ora prende anche la lamiera, lo spessore e il tipo di asole adatti alla sua misura (600 mm: lamiera 1000 × 2000, 1 mm, tratteggio laser; fino a 1,5 m: 1,5 mm; fino a 2 m: lamiera 1250 × 2500; oltre: 1500 × 3000 e 2 mm con asole tonde); se un pezzo non entra, passa da solo alla lamiera successiva. Se ne cambi uno a mano resta come l'hai messo. Le pieghe sotto i 3° tornano senza asole.",
+    "de": "Ein neues Modell bekommt jetzt auch Blech, Dicke und Schlitzart passend zu seiner Größe (600 mm: Blech 1000 × 2000, 1 mm, gestrichelte Laserlinie; bis 1,5 m: 1,5 mm; bis 2 m: Blech 1250 × 2500; darüber: 1500 × 3000 und 2 mm mit runden Schlitzen); passt ein Teil nicht, wird automatisch das nächste Blech genommen. Von Hand geändert bleibt es, wie eingestellt. Biegungen unter 3° haben wieder keine Schlitze.",
+    "fr": "Un nouveau modèle prend maintenant aussi la tôle, l'épaisseur et le type de fentes adaptés à sa taille (600 mm : tôle 1000 × 2000, 1 mm, pointillé laser ; jusqu'à 1,5 m : 1,5 mm ; jusqu'à 2 m : tôle 1250 × 2500 ; au-delà : 1500 × 3000 et 2 mm avec fentes rondes) ; si une pièce n'entre pas, la tôle suivante est prise d'elle-même. Modifié à la main, cela reste comme vous l'avez réglé. Les plis de moins de 3° n'ont de nouveau pas de fentes.",
+    "es": "Un modelo nuevo toma ahora también la chapa, el espesor y el tipo de ranuras adecuados a su tamaño (600 mm: chapa 1000 × 2000, 1 mm, línea láser discontinua; hasta 1,5 m: 1,5 mm; hasta 2 m: chapa 1250 × 2500; más: 1500 × 3000 y 2 mm con ranuras redondas); si una pieza no cabe, pasa sola a la chapa siguiente. Si cambias uno a mano se queda como lo pusiste. Los pliegues por debajo de 3° vuelven a no llevar ranuras.",
+    "pt": "Um modelo novo toma agora também a chapa, a espessura e o tipo de ranhuras adequados ao seu tamanho (600 mm: chapa 1000 × 2000, 1 mm, linha laser tracejada; até 1,5 m: 1,5 mm; até 2 m: chapa 1250 × 2500; acima: 1500 × 3000 e 2 mm com ranhuras redondas); se uma peça não couber, passa sozinha para a chapa seguinte. Se mudar algum à mão fica como o definiu. As dobras abaixo de 3° voltam a não ter ranhuras.",
+    "ja": "新しいモデルは、サイズに合った板・板厚・スロットの種類も自動で設定します（600 mm：板 1000 × 2000、1 mm、レーザー破線／1.5 m まで：1.5 mm／2 m まで：板 1250 × 2500／それ以上：1500 × 3000、2 mm、丸スロット）。パーツが入らなければ次の板サイズに自動で切り替えます。手で変更した値はそのまま保たれます。3°未満の折りには再びスロットを入れません。"
   },
   "history": [
+    {
+      "date": "2026-12-21T12:51:34Z",
+      "version": "1.3.272",
+      "notes": {
+        "en": "A new model now also takes the sheet, the thickness and the kind of slots that suit its size (600 mm: sheet 1000 × 2000, 1 mm, dashed laser line; up to 1.5 m: 1.5 mm; up to 2 m: sheet 1250 × 2500; beyond: 1500 × 3000 and 2 mm with rounded slots); if a piece does not fit, the next sheet size is taken by itself. Change any of them by hand and it stays as you set it. Bends under 3° have no slots again.",
+        "it": "Un modello nuovo ora prende anche la lamiera, lo spessore e il tipo di asole adatti alla sua misura (600 mm: lamiera 1000 × 2000, 1 mm, tratteggio laser; fino a 1,5 m: 1,5 mm; fino a 2 m: lamiera 1250 × 2500; oltre: 1500 × 3000 e 2 mm con asole tonde); se un pezzo non entra, passa da solo alla lamiera successiva. Se ne cambi uno a mano resta come l'hai messo. Le pieghe sotto i 3° tornano senza asole.",
+        "de": "Ein neues Modell bekommt jetzt auch Blech, Dicke und Schlitzart passend zu seiner Größe (600 mm: Blech 1000 × 2000, 1 mm, gestrichelte Laserlinie; bis 1,5 m: 1,5 mm; bis 2 m: Blech 1250 × 2500; darüber: 1500 × 3000 und 2 mm mit runden Schlitzen); passt ein Teil nicht, wird automatisch das nächste Blech genommen. Von Hand geändert bleibt es, wie eingestellt. Biegungen unter 3° haben wieder keine Schlitze.",
+        "fr": "Un nouveau modèle prend maintenant aussi la tôle, l'épaisseur et le type de fentes adaptés à sa taille (600 mm : tôle 1000 × 2000, 1 mm, pointillé laser ; jusqu'à 1,5 m : 1,5 mm ; jusqu'à 2 m : tôle 1250 × 2500 ; au-delà : 1500 × 3000 et 2 mm avec fentes rondes) ; si une pièce n'entre pas, la tôle suivante est prise d'elle-même. Modifié à la main, cela reste comme vous l'avez réglé. Les plis de moins de 3° n'ont de nouveau pas de fentes.",
+        "es": "Un modelo nuevo toma ahora también la chapa, el espesor y el tipo de ranuras adecuados a su tamaño (600 mm: chapa 1000 × 2000, 1 mm, línea láser discontinua; hasta 1,5 m: 1,5 mm; hasta 2 m: chapa 1250 × 2500; más: 1500 × 3000 y 2 mm con ranuras redondas); si una pieza no cabe, pasa sola a la chapa siguiente. Si cambias uno a mano se queda como lo pusiste. Los pliegues por debajo de 3° vuelven a no llevar ranuras.",
+        "pt": "Um modelo novo toma agora também a chapa, a espessura e o tipo de ranhuras adequados ao seu tamanho (600 mm: chapa 1000 × 2000, 1 mm, linha laser tracejada; até 1,5 m: 1,5 mm; até 2 m: chapa 1250 × 2500; acima: 1500 × 3000 e 2 mm com ranhuras redondas); se uma peça não couber, passa sozinha para a chapa seguinte. Se mudar algum à mão fica como o definiu. As dobras abaixo de 3° voltam a não ter ranhuras.",
+        "ja": "新しいモデルは、サイズに合った板・板厚・スロットの種類も自動で設定します（600 mm：板 1000 × 2000、1 mm、レーザー破線／1.5 m まで：1.5 mm／2 m まで：板 1250 × 2500／それ以上：1500 × 3000、2 mm、丸スロット）。パーツが入らなければ次の板サイズに自動で切り替えます。手で変更した値はそのまま保たれます。3°未満の折りには再びスロットを入れません。"
+      }
+    },
     {
       "date": "2026-12-21T12:19:58Z",
       "version": "1.3.271",
@@ -518,28 +531,15 @@
         "pt": "Serralharia: mais avisos corrigem-se com um clique — o piso confortável das escadas e o espaço entre barras de volta a 100 mm em portões, vedações e guarda-corpos.",
         "ja": "金物：さらに多くの警告がワンクリックで直せます — 階段の楽な踏面、門・フェンス・手すりの格子間隔を100 mmに。"
       }
-    },
-    {
-      "date": "2026-12-10T06:05:19Z",
-      "version": "1.3.232",
-      "notes": {
-        "en": "Swing gates on a rising drive: give the rise where the leaves open and the program tells you how high the leaves must clear the ground, with one click to use it.",
-        "it": "Cancelli a battente su un vialetto in salita: indica la pendenza dove si aprono le ante e il programma dice quanto devono stare alte da terra, con un clic per usarlo.",
-        "de": "Drehtore auf ansteigender Zufahrt: Steigung im Öffnungsbereich angeben, das Programm sagt, wie hoch die Flügel über dem Boden sein müssen – mit einem Klick übernehmen.",
-        "fr": "Portails battants sur une allée en montée : indiquez la pente là où s'ouvrent les vantaux et le programme dit à quelle hauteur du sol ils doivent être, en un clic.",
-        "es": "Cancelas batientes en un acceso en subida: indica la pendiente donde se abren las hojas y el programa dice a qué altura del suelo deben estar, con un clic.",
-        "pt": "Portões de abrir numa entrada a subir: indique a inclinação onde as folhas abrem e o programa diz a que altura do chão devem ficar, com um clique.",
-        "ja": "上り坂の開き門：扉が開く範囲の勾配を入れると、地面からの必要な高さを表示し、ワンクリックで設定できます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.271",
+    "version": "1.3.272",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "365d8b176c2f7c41ed4a679862154ca3be8aa880ab3f685850ef70eff5ccb0bc"
+        "sha256": "0fa974d12c7ef287325b9760164cb249ced5c1b6890437a9281c3498bd9bbd5c"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "b9964ee1f95fe3fc28b367fe07d716f60ec3bbdd32e8a63dc4d92924dd172965"
+        "sha256": "cde53826cfe30e95a6266f43754da5c837c219e5079b32a72cd813fe2ca8e56c"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "7517f11ece43578ce9cf31304308089f6b0546047bf5b042b1f07504f2d5640b"
+          "sha256": "d0f1abfa80461bfc089584e1a482a62b0d5cfb8780bcf503e186294f723cc239"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "9672e24848ce39e6517f8f41ed698f22ff27f0f00704e0a296b65344828af075"
+          "sha256": "33e6f12e97e2bd9b0b55b7323ed2ec2d44383d04eb816700062f15c78cae41ba"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "2bfbf0b5147ab9e215af68f2c0876ab8df064aca341750205bd8dc910a2ec07e"
+          "sha256": "b7228074a3cdeade13ad63378f4e392b6a91d9bc1d0ec38df99f549a05fd6b41"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "b2a5524b14d6ceb587f71333575cc24fc0d86d028f360e9966712fbc6ee2255d"
+          "sha256": "2a3eed8335787b929f94993b60a43355abec44977a709cdbba8d31cf9356bb23"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "733032148966a9953914d2bf4cbd3320b1e1a703da1d1bbd6ce16584deaa4a93"
+          "sha256": "de7e38d624a99f22ba83afe72f4abdf56637d461f86763bbf8660b7a24065a0a"
         }
       ]
     }

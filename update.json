@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.274",
-  "notes": "The gallery has 16 new low poly animals (Quaternius, free CC0): cow, pig, sheep, horse, llama, chick, cat, dog, pug, wolf, fox, zebra, bird, whale, fish, piranha.",
+  "latest": "1.3.275",
+  "notes": "Numbers and letters on the sheets never overlap any more: each text moves along its edge or gets smaller until it is clear of other texts, marks, slots and holes. Symmetric sculptures now have mirrored pieces: every piece of one side has its twin on the other (option in Shape and size). Models richer in detail get more faces, so the sculpture stays closer to the original. 43 new ready models in the gallery: figures, trees, palms, cactuses, sea animals and a dragon.",
   "notes_i18n": {
-    "en": "The gallery has 16 new low poly animals (Quaternius, free CC0): cow, pig, sheep, horse, llama, chick, cat, dog, pug, wolf, fox, zebra, bird, whale, fish, piranha.",
-    "it": "Nella galleria 16 animali low poly nuovi (Quaternius, liberi CC0): mucca, maiale, pecora, cavallo, lama, pulcino, gatto, cane, carlino, lupo, volpe, zebra, uccellino, balena, pesce, piranha.",
-    "de": "Die Galerie hat 16 neue Low-Poly-Tiere (Quaternius, frei CC0): Kuh, Schwein, Schaf, Pferd, Lama, Küken, Katze, Hund, Mops, Wolf, Fuchs, Zebra, Vogel, Wal, Fisch, Piranha.",
-    "fr": "La galerie compte 16 nouveaux animaux low poly (Quaternius, libres CC0) : vache, cochon, mouton, cheval, lama, poussin, chat, chien, carlin, loup, renard, zèbre, oiseau, baleine, poisson, piranha.",
-    "es": "La galería tiene 16 animales low poly nuevos (Quaternius, libres CC0): vaca, cerdo, oveja, caballo, llama, pollito, gato, perro, carlino, lobo, zorro, cebra, pájaro, ballena, pez, piraña.",
-    "pt": "A galeria tem 16 animais low poly novos (Quaternius, livres CC0): vaca, porco, ovelha, cavalo, lhama, pintinho, gato, cão, pug, lobo, raposa, zebra, pássaro, baleia, peixe, piranha.",
-    "ja": "ギャラリーにローポリ動物 16 体を追加（Quaternius、CC0）：牛、豚、羊、馬、リャマ、ひよこ、猫、犬、パグ、狼、狐、シマウマ、鳥、クジラ、魚、ピラニア。"
+    "en": "Numbers and letters on the sheets never overlap any more: each text moves along its edge or gets smaller until it is clear of other texts, marks, slots and holes. Symmetric sculptures now have mirrored pieces: every piece of one side has its twin on the other (option in Shape and size). Models richer in detail get more faces, so the sculpture stays closer to the original. 43 new ready models in the gallery: figures, trees, palms, cactuses, sea animals and a dragon.",
+    "it": "Numeri e lettere sulle lamiere non si sovrappongono più: ogni scritta scorre lungo il suo lato o si rimpicciolisce finché non tocca altre scritte, segni, asole o fori. Le sculture simmetriche ora hanno i pezzi specchiati: ogni pezzo di un lato ha il gemello sull'altro (opzione in Forma e misure). I modelli più ricchi di dettagli prendono più facce, così la scultura resta più fedele all'originale. 43 modelli pronti nuovi in galleria: figure, alberi, palme, cactus, animali marini e un drago.",
+    "de": "Zahlen und Buchstaben auf den Blechen überlappen sich nicht mehr. Symmetrische Skulpturen haben jetzt gespiegelte Teile. Detailreiche Modelle bekommen mehr Flächen. 43 neue fertige Modelle in der Galerie.",
+    "fr": "Les numéros et lettres sur les tôles ne se chevauchent plus. Les sculptures symétriques ont maintenant des pièces en miroir. Les modèles riches en détails reçoivent plus de facettes. 43 nouveaux modèles prêts dans la galerie.",
+    "es": "Los números y letras en las chapas ya no se superponen. Las esculturas simétricas tienen ahora piezas en espejo. Los modelos con más detalle reciben más caras. 43 modelos listos nuevos en la galería.",
+    "pt": "Números e letras nas chapas não se sobrepõem mais. As esculturas simétricas agora têm peças espelhadas. Modelos com mais detalhes recebem mais faces. 43 modelos prontos novos na galeria.",
+    "ja": "シート上の数字と文字が重ならなくなりました。左右対称の彫刻は鏡像パーツになりました。細部の多いモデルは面数が増えます。ギャラリーに新しいモデル 43 点。"
   },
   "history": [
+    {
+      "date": "2026-12-21T15:02:16Z",
+      "version": "1.3.275",
+      "notes": {
+        "en": "Numbers and letters on the sheets never overlap any more: each text moves along its edge or gets smaller until it is clear of other texts, marks, slots and holes. Symmetric sculptures now have mirrored pieces: every piece of one side has its twin on the other (option in Shape and size). Models richer in detail get more faces, so the sculpture stays closer to the original. 43 new ready models in the gallery: figures, trees, palms, cactuses, sea animals and a dragon.",
+        "it": "Numeri e lettere sulle lamiere non si sovrappongono più: ogni scritta scorre lungo il suo lato o si rimpicciolisce finché non tocca altre scritte, segni, asole o fori. Le sculture simmetriche ora hanno i pezzi specchiati: ogni pezzo di un lato ha il gemello sull'altro (opzione in Forma e misure). I modelli più ricchi di dettagli prendono più facce, così la scultura resta più fedele all'originale. 43 modelli pronti nuovi in galleria: figure, alberi, palme, cactus, animali marini e un drago.",
+        "de": "Zahlen und Buchstaben auf den Blechen überlappen sich nicht mehr. Symmetrische Skulpturen haben jetzt gespiegelte Teile. Detailreiche Modelle bekommen mehr Flächen. 43 neue fertige Modelle in der Galerie.",
+        "fr": "Les numéros et lettres sur les tôles ne se chevauchent plus. Les sculptures symétriques ont maintenant des pièces en miroir. Les modèles riches en détails reçoivent plus de facettes. 43 nouveaux modèles prêts dans la galerie.",
+        "es": "Los números y letras en las chapas ya no se superponen. Las esculturas simétricas tienen ahora piezas en espejo. Los modelos con más detalle reciben más caras. 43 modelos listos nuevos en la galería.",
+        "pt": "Números e letras nas chapas não se sobrepõem mais. As esculturas simétricas agora têm peças espelhadas. Modelos com mais detalhes recebem mais faces. 43 modelos prontos novos na galeria.",
+        "ja": "シート上の数字と文字が重ならなくなりました。左右対称の彫刻は鏡像パーツになりました。細部の多いモデルは面数が増えます。ギャラリーに新しいモデル 43 点。"
+      }
+    },
     {
       "date": "2026-12-21T14:17:36Z",
       "version": "1.3.274",
@@ -518,28 +531,15 @@
         "pt": "Tubos e escapamentos: quando duas curvas se sobrepõem, o programa indica o maior raio que cabe (uma curva da biblioteca para curvas com mandril) e o aplica com um clique.",
         "ja": "パイプと排気管：2つの曲げが重なると、収まる最大の半径（マンドレル曲げではライブラリの曲げ）を示し、ワンクリックで適用します。"
       }
-    },
-    {
-      "date": "2026-12-10T11:59:01Z",
-      "version": "1.3.235",
-      "notes": {
-        "en": "Carpentry: when a beam or purlin bends too much under the test load, the summary now suggests the lightest profile in the list that holds, with one click to use it (indicative check, not a structural calculation).",
-        "it": "Carpenteria: quando una trave o un arcareccio si flette troppo con il carico di prova, il riepilogo propone il profilo più leggero dell'elenco che regge, da usare con un clic (controllo indicativo, non è un calcolo strutturale).",
-        "de": "Metallbau: Wenn sich ein Träger oder eine Pfette unter der Prüflast zu stark biegt, schlägt die Übersicht das leichteste Profil der Liste vor, das hält – mit einem Klick übernehmen (nur Richtwert, keine statische Berechnung).",
-        "fr": "Serrurerie : quand une poutre ou une panne fléchit trop sous la charge d'essai, le résumé propose le profilé le plus léger de la liste qui tient, à utiliser d'un clic (contrôle indicatif, pas un calcul de structure).",
-        "es": "Cerrajería: cuando una viga o una correa se flecta demasiado con la carga de prueba, el resumen propone el perfil más ligero de la lista que aguanta, para usarlo con un clic (control orientativo, no es un cálculo estructural).",
-        "pt": "Serralharia: quando uma viga ou uma terça flete demais com a carga de teste, o resumo sugere o perfil mais leve da lista que aguenta, para usar com um clique (verificação indicativa, não é um cálculo estrutural).",
-        "ja": "金属加工：試験荷重で梁や母屋がたわみすぎるとき、概要に一覧の中で持ちこたえる最も軽い形材が表示され、ワンクリックで使えます（目安であり、構造計算ではありません）。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.274",
+    "version": "1.3.275",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "be694fddf88c7d2ea55f307f457b525697cc38cf34610ef3374600d782369527"
+        "sha256": "c4793b89bc76655f682d9ff03970b537cf9380aa7228e32dccd55b71da048b19"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d24b7d88f3095d596eb0242c9ffccab89c375eb31d1673c71cbd6fd2e32e0566"
+        "sha256": "a79159ab9f9ba579113bbd3a1327f80b7c557626fc795aaf5d50040231af5d72"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "cacef1f4a6b17e373839abde756ed4743d976d4c41c9f9aa4bc8ba4037d9cadf"
+          "sha256": "4eb714164c21a2ca56b1ccb63c4c70216a096d7b126cd7cd2d8d8f2706a518bd"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "df124084b2e479bc77bc6ce462c41cb05e1c586b01195bc0f0b496e146bd817f"
+          "sha256": "4628142f891db70c0480c294463b3d677c5d8073f1032f0a3ee345083d4f9d17"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "5d67a064a87a6a3fb05a6a4be0bd16b23f6e481aceb0ec7172875c2e96c00de5"
+          "sha256": "8c9ef7d05a3d322d8601443e31d5908f9288b7ded555d2883118a0fe2e65098f"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "dee31fb8920c82568fbdea61fb06d0e27d108abd19fc6575497fa71a9b95f340"
+          "sha256": "aba291194686b63b9d3556eedb7f01ca4d4a64fe5495a4f1df66d247172d81a1"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "345d1d27eb1ee827b5b0101aa6bda079a5f9b142f863e7fa31f63fb862ef03ac"
+          "sha256": "1927b3d3f94185f7a0c95cd5e23dce2e69a374ca4401082b87cc90ddccc36115"
         }
       ]
     }

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.268",
-  "notes": "Several pieces at once: in the 3D view Shift (or Ctrl/⌘) + click adds pieces to the choice, and «On their own, 360°» shows only those; in the 360° view Shift + click adds or takes out pieces. When you close the program with a work open it now always asks (Save / Quit without saving / Cancel, or Quit if it is already saved) and says where the file is. File → Show the projects folder (new projects go in Documents › AutoSculpt 3D). Updates on Windows: a folder locked by Windows no longer stops the installation.",
+  "latest": "1.3.269",
+  "notes": "Laser DXF: the bend lines are no longer included by default (a laser program that cuts every layer would cut the pieces in two along them; the slots already show where to bend). They stay when the slots are off, and can be turned back on in Laser output.",
   "notes_i18n": {
-    "en": "Several pieces at once: in the 3D view Shift (or Ctrl/⌘) + click adds pieces to the choice, and «On their own, 360°» shows only those; in the 360° view Shift + click adds or takes out pieces. When you close the program with a work open it now always asks (Save / Quit without saving / Cancel, or Quit if it is already saved) and says where the file is. File → Show the projects folder (new projects go in Documents › AutoSculpt 3D). Updates on Windows: a folder locked by Windows no longer stops the installation.",
-    "it": "Più pezzi insieme: nella vista 3D Maiusc (o Ctrl/⌘) + clic aggiunge pezzi alla scelta, e «Da soli, a 360°» mostra solo quelli; nella vista a 360° Maiusc + clic aggiunge o toglie pezzi. Chiudendo il programma con un lavoro aperto ora chiede sempre (Salva / Esci senza salvare / Annulla, oppure Esci se è già salvato) e dice dov'è il file. File → Mostra la cartella dei progetti (i progetti nuovi vanno in Documenti › AutoSculpt 3D). Aggiornamenti su Windows: una cartella bloccata da Windows non ferma più l'installazione.",
-    "de": "Mehrere Teile auf einmal: in der 3D-Ansicht fügt Umschalt (oder Strg/⌘) + Klick Teile zur Auswahl hinzu, und «Allein, 360°» zeigt nur diese; in der 360°-Ansicht fügt Umschalt + Klick Teile hinzu oder entfernt sie. Beim Schließen des Programms mit offener Arbeit wird jetzt immer gefragt (Speichern / Ohne Speichern beenden / Abbrechen, oder Beenden, wenn sie gespeichert ist), mit dem Speicherort der Datei. Datei → Projektordner zeigen (neue Projekte liegen unter Dokumente › AutoSculpt 3D). Updates unter Windows: ein von Windows gesperrter Ordner stoppt die Installation nicht mehr.",
-    "fr": "Plusieurs pièces à la fois : dans la vue 3D, Maj (ou Ctrl/⌘) + clic ajoute des pièces au choix, et «Seules, à 360°» montre seulement celles-ci ; dans la vue 360°, Maj + clic ajoute ou retire des pièces. En fermant le programme avec un travail ouvert, il demande maintenant toujours (Enregistrer / Quitter sans enregistrer / Annuler, ou Quitter s'il est enregistré) et indique où est le fichier. Fichier → Afficher le dossier des projets (les nouveaux projets vont dans Documents › AutoSculpt 3D). Mises à jour sous Windows : un dossier verrouillé par Windows n'arrête plus l'installation.",
-    "es": "Varias piezas a la vez: en la vista 3D Mayús (o Ctrl/⌘) + clic añade piezas a la selección, y «Solas, a 360°» muestra solo esas; en la vista 360° Mayús + clic añade o quita piezas. Al cerrar el programa con un trabajo abierto ahora pregunta siempre (Guardar / Salir sin guardar / Cancelar, o Salir si ya está guardado) e indica dónde está el archivo. Archivo → Mostrar la carpeta de los proyectos (los proyectos nuevos van a Documentos › AutoSculpt 3D). Actualizaciones en Windows: una carpeta bloqueada por Windows ya no detiene la instalación.",
-    "pt": "Várias peças de uma vez: na vista 3D Shift (ou Ctrl/⌘) + clique junta peças à escolha, e «Sozinhas, a 360°» mostra só essas; na vista 360° Shift + clique junta ou tira peças. Ao fechar o programa com um trabalho aberto pergunta agora sempre (Guardar / Sair sem guardar / Cancelar, ou Sair se já estiver guardado) e diz onde está o ficheiro. Ficheiro → Mostrar a pasta dos projetos (os projetos novos vão para Documentos › AutoSculpt 3D). Atualizações no Windows: uma pasta bloqueada pelo Windows já não para a instalação.",
-    "ja": "複数パーツの同時選択：3D ビューで Shift（または Ctrl/⌘）+ クリックでパーツを追加し、「単独で360°」でそれらだけを表示します。360°ビューでは Shift + クリックで追加・削除できます。作業を開いたままプログラムを閉じると必ず確認するようになりました（保存／保存せずに終了／キャンセル、保存済みなら終了）。ファイルの場所も表示します。ファイル → プロジェクトのフォルダを表示（新しいプロジェクトは 書類 › AutoSculpt 3D）。Windows の更新：Windows にロックされたフォルダがあってもインストールが止まらなくなりました。"
+    "en": "Laser DXF: the bend lines are no longer included by default (a laser program that cuts every layer would cut the pieces in two along them; the slots already show where to bend). They stay when the slots are off, and can be turned back on in Laser output.",
+    "it": "DXF per il laser: le linee di piega non sono più incluse di serie (un programma laser che taglia tutti i layer taglierebbe i pezzi in due lungo di esse; le asole mostrano già dove piegare). Restano quando le asole sono spente e si riaccendono in Uscita per il laser.",
+    "de": "Laser-DXF: die Biegelinien sind standardmäßig nicht mehr enthalten (ein Laserprogramm, das alle Layer schneidet, würde die Teile entlang dieser Linien zerteilen; die Schlitze zeigen schon, wo gebogen wird). Ohne Schlitze bleiben sie, und unter Laserausgabe lassen sie sich wieder einschalten.",
+    "fr": "DXF laser : les lignes de pli ne sont plus incluses par défaut (un programme laser qui coupe tous les calques couperait les pièces en deux le long de ces lignes ; les fentes montrent déjà où plier). Elles restent quand les fentes sont désactivées et se réactivent dans Sortie laser.",
+    "es": "DXF para el láser: las líneas de pliegue ya no se incluyen por defecto (un programa láser que corta todas las capas partiría las piezas en dos a lo largo de ellas; las ranuras ya muestran dónde doblar). Se mantienen cuando las ranuras están desactivadas y se vuelven a activar en Salida láser.",
+    "pt": "DXF para o laser: as linhas de dobra já não vêm incluídas por defeito (um programa laser que corta todas as camadas cortaria as peças em duas ao longo delas; as ranhuras já mostram onde dobrar). Ficam quando as ranhuras estão desligadas e voltam a ligar-se em Saída laser.",
+    "ja": "レーザー用 DXF：折り線は標準では含めなくなりました（全レイヤーを切断するレーザーソフトだと折り線に沿ってパーツが二つに切れてしまうため。スロットが折る位置を示します）。スロットがオフのときは残り、レーザー出力で再びオンにできます。"
   },
   "history": [
+    {
+      "date": "2026-12-21T11:00:59Z",
+      "version": "1.3.269",
+      "notes": {
+        "en": "Laser DXF: the bend lines are no longer included by default (a laser program that cuts every layer would cut the pieces in two along them; the slots already show where to bend). They stay when the slots are off, and can be turned back on in Laser output.",
+        "it": "DXF per il laser: le linee di piega non sono più incluse di serie (un programma laser che taglia tutti i layer taglierebbe i pezzi in due lungo di esse; le asole mostrano già dove piegare). Restano quando le asole sono spente e si riaccendono in Uscita per il laser.",
+        "de": "Laser-DXF: die Biegelinien sind standardmäßig nicht mehr enthalten (ein Laserprogramm, das alle Layer schneidet, würde die Teile entlang dieser Linien zerteilen; die Schlitze zeigen schon, wo gebogen wird). Ohne Schlitze bleiben sie, und unter Laserausgabe lassen sie sich wieder einschalten.",
+        "fr": "DXF laser : les lignes de pli ne sont plus incluses par défaut (un programme laser qui coupe tous les calques couperait les pièces en deux le long de ces lignes ; les fentes montrent déjà où plier). Elles restent quand les fentes sont désactivées et se réactivent dans Sortie laser.",
+        "es": "DXF para el láser: las líneas de pliegue ya no se incluyen por defecto (un programa láser que corta todas las capas partiría las piezas en dos a lo largo de ellas; las ranuras ya muestran dónde doblar). Se mantienen cuando las ranuras están desactivadas y se vuelven a activar en Salida láser.",
+        "pt": "DXF para o laser: as linhas de dobra já não vêm incluídas por defeito (um programa laser que corta todas as camadas cortaria as peças em duas ao longo delas; as ranhuras já mostram onde dobrar). Ficam quando as ranhuras estão desligadas e voltam a ligar-se em Saída laser.",
+        "ja": "レーザー用 DXF：折り線は標準では含めなくなりました（全レイヤーを切断するレーザーソフトだと折り線に沿ってパーツが二つに切れてしまうため。スロットが折る位置を示します）。スロットがオフのときは残り、レーザー出力で再びオンにできます。"
+      }
+    },
     {
       "date": "2026-12-21T10:53:10Z",
       "version": "1.3.268",
@@ -518,28 +531,15 @@
         "pt": "Guarda-corpos ao longo de uma escada: o corrimão pode continuar na horizontal além do primeiro e do último degrau (por exemplo 300 mm), com as meias-esquadrias na bissetriz, os prolongamentos na lista de corte e as tampas nas novas pontas.",
         "ja": "階段沿いの手すり：手すりを最初と最後の段より先へ水平に延ばせるようになりました（例：300 mm）。留め切りは二等分線上、延長部は切断リストに入り、キャップは新しい端に付きます。"
       }
-    },
-    {
-      "date": "2026-12-10T01:54:22Z",
-      "version": "1.3.229",
-      "notes": {
-        "en": "Metalwork: round posts and uprights that end on a round handrail are now cut as fish-mouths: the cutting list gives the saddle, the length to its tip and the 1:1 templates to print (PDF); a post bigger than the handrail gets a cap plate.",
-        "it": "Carpenteria: i montanti tondi che finiscono su un corrimano tondo ora sono tagliati a bocca di pesce: la distinta indica la sella, la lunghezza fino alla punta e le dime 1:1 da stampare (PDF); un montante più grosso del corrimano riceve una piastrina in testa.",
-        "de": "Metallbau: runde Pfosten, die an einem runden Handlauf enden, werden jetzt als Fischmaul ausgeklinkt: die Schnittliste nennt den Sattel, die Länge bis zur Spitze und die Schablonen 1:1 zum Drucken (PDF); ein Pfosten, der dicker als der Handlauf ist, bekommt eine Kappenplatte.",
-        "fr": "Serrurerie : les montants ronds qui finissent sur une main courante ronde sont maintenant coupés en gueule de loup : la liste de débit donne la selle, la longueur jusqu'à la pointe et les gabarits 1:1 à imprimer (PDF) ; un montant plus gros que la main courante reçoit une plaquette.",
-        "es": "Carpintería metálica: los montantes redondos que terminan en un pasamanos redondo se cortan ahora en boca de pez: la lista de corte indica la silla, la longitud hasta la punta y las plantillas 1:1 para imprimir (PDF); un montante más grueso que el pasamanos lleva una chapa en la cabeza.",
-        "pt": "Serralharia: os montantes redondos que terminam num corrimão redondo agora são cortados em boca de lobo: a lista de corte indica a sela, o comprimento até à ponta e os gabaritos 1:1 para imprimir (PDF); um montante mais grosso que o corrimão recebe uma chapinha na ponta.",
-        "ja": "金物：丸い手すりで終わる丸い支柱は鞍形（フィッシュマウス）に切断されるようになりました。切断リストに鞍形、先端までの長さ、印刷用の原寸型紙（PDF）が出ます。手すりより太い支柱には上端の当て板が付きます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.268",
+    "version": "1.3.269",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "e5022ab681bc3a3eb5d1da4f410fcb26ba83886571d29afb30a3adb60d436372"
+        "sha256": "742dceb0bf360294e6088d20b07a7844dc3cc999214910c114f303c52ef31c4a"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "9ae8b78ac07d40161bc581ba8edd977b06558762239746dcf3e122e2c984e97d"
+        "sha256": "33346b133d3e64259e4520fa08b36026deb488fa707392ce127af6da7f0bdaf1"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "7af8617de2d520f9aa3cca9326e96d8d3807d2b3dea1bcb705c3d4b064bde9a7"
+          "sha256": "d4dce11e07fa538256ad58c1267c0acef1fdd31929a5ce79736148e4cfb44244"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "e0e104ce4c34d23d6e5d7a0940dcbd359f7f615a9ec11d7b73032ca8cf3af3a3"
+          "sha256": "ca4f46480109ed6bfeb42e4881a57211fe8cfca09f153249deb6a8fd9948e5e2"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "db74f62f1eb6a485a031f25e07d86c7c287d8e5e67582fb2880c0edfd7b9d0ce"
+          "sha256": "7618e1f375506393b41c02e72b23b797e7ee4cf01e8a079e4147657ead987f32"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "b191deac67e80b1002bb0179ec45d87f88bae906a5652aed1217c3733ced48f4"
+          "sha256": "c3734b28ca8032b9387eb291c9f8fd9c7565ed604e799cb8f9241ea32bc15f2c"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "2916ebddde7f91eff627d7a79bc8240147884ea51d9578886c4f522f247f9262"
+          "sha256": "53bb6fbf3445c357ea88c988ab131d9d5e4efcfd588e15c572a0ee6ac40be9c8"
         }
       ]
     }

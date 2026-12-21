@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.265",
-  "notes": "File → Open recent… (Ctrl+Shift+O, ⌘⇧O on Mac): the last 20 projects with picture, folder and date. Before closing the open work for something new (a model from AutoSculpt Studio, a new project, opening a file) the program always asks: Save / Don't save / Cancel, or «Close it and go on» when it is already saved.",
+  "latest": "1.3.266",
+  "notes": "Only one section of the side panel is open at a time: opening one closes the others. A new sculpture starts with a step-by-step guide through the panel, with advice worked out on that model and size (faces, shortest edge, sheet thickness, base plate, ribs…); the metalwork catalogue starts its guide too. «Do not propose it again» turns it off; Help → Step-by-step setup brings it back. In the Sheets view the slots now show as in the folding PDF: dark slots with their bridges, bend lines red for M and blue for V.",
   "notes_i18n": {
-    "en": "File → Open recent… (Ctrl+Shift+O, ⌘⇧O on Mac): the last 20 projects with picture, folder and date. Before closing the open work for something new (a model from AutoSculpt Studio, a new project, opening a file) the program always asks: Save / Don't save / Cancel, or «Close it and go on» when it is already saved.",
-    "it": "File → Apri recenti… (Ctrl+Maiusc+O, ⌘⇧O sul Mac): gli ultimi 20 progetti con immagine, cartella e data. Prima di chiudere il lavoro aperto per uno nuovo (un modello da AutoSculpt Studio, un nuovo progetto, un file aperto) il programma chiede sempre: Salva / Non salvare / Annulla, oppure «Chiudilo e continua» se è già salvato.",
-    "de": "Datei → Zuletzt geöffnet… (Strg+Umschalt+O, ⌘⇧O auf dem Mac): die letzten 20 Projekte mit Bild, Ordner und Datum. Bevor die offene Arbeit für etwas Neues geschlossen wird (Modell aus AutoSculpt Studio, neues Projekt, geöffnete Datei), fragt das Programm immer: Speichern / Nicht speichern / Abbrechen, oder «Schließen und weiter», wenn sie schon gespeichert ist.",
-    "fr": "Fichier → Ouvrir un fichier récent… (Ctrl+Maj+O, ⌘⇧O sur Mac) : les 20 derniers projets avec image, dossier et date. Avant de fermer le travail ouvert pour un nouveau (modèle d'AutoSculpt Studio, nouveau projet, fichier ouvert), le programme demande toujours : Enregistrer / Ne pas enregistrer / Annuler, ou «Le fermer et continuer» s'il est déjà enregistré.",
-    "es": "Archivo → Abrir recientes… (Ctrl+Mayús+O, ⌘⇧O en Mac): los últimos 20 proyectos con imagen, carpeta y fecha. Antes de cerrar el trabajo abierto por uno nuevo (modelo de AutoSculpt Studio, nuevo proyecto, archivo abierto) el programa pregunta siempre: Guardar / No guardar / Cancelar, o «Cerrarlo y seguir» si ya está guardado.",
-    "pt": "Ficheiro → Abrir recentes… (Ctrl+Shift+O, ⌘⇧O no Mac): os últimos 20 projetos com imagem, pasta e data. Antes de fechar o trabalho aberto por um novo (modelo do AutoSculpt Studio, novo projeto, ficheiro aberto) o programa pergunta sempre: Guardar / Não guardar / Cancelar, ou «Fechar e continuar» se já estiver guardado.",
-    "ja": "ファイル → 最近使ったファイルを開く…（Ctrl+Shift+O、Mac は ⌘⇧O）：最近の20件のプロジェクトを画像・フォルダ・日付付きで表示します。開いている作業を新しいもの（AutoSculpt Studio のモデル、新しいプロジェクト、開いたファイル）のために閉じる前に、必ず「保存／保存しない／キャンセル」、保存済みなら「閉じて続ける」と確認します。"
+    "en": "Only one section of the side panel is open at a time: opening one closes the others. A new sculpture starts with a step-by-step guide through the panel, with advice worked out on that model and size (faces, shortest edge, sheet thickness, base plate, ribs…); the metalwork catalogue starts its guide too. «Do not propose it again» turns it off; Help → Step-by-step setup brings it back. In the Sheets view the slots now show as in the folding PDF: dark slots with their bridges, bend lines red for M and blue for V.",
+    "it": "Nel pannello a sinistra resta aperta una sola sezione alla volta: aprendone una si chiudono le altre. Una nuova scultura parte con una procedura guidata nel pannello, con consigli calcolati su quel modello e quella misura (facce, lato più corto, spessore della lamiera, piastra, centine…); anche i lavori del catalogo di carpenteria partono con la loro procedura. «Non proporla più» la spegne; Aiuto → Procedura guidata di questo lavoro la riporta. Nella vista Lamiere le asole ora si vedono come nel PDF di piegatura: asole scure con i loro ponticelli, linee di piega rosse per M e blu per V.",
+    "de": "Im Seitenbereich ist immer nur ein Abschnitt offen: das Öffnen eines Abschnitts schließt die anderen. Eine neue Skulptur beginnt mit einer Schritt-für-Schritt-Anleitung durch den Bereich, mit Ratschlägen zu diesem Modell und dieser Größe (Flächen, kürzeste Kante, Blechdicke, Bodenplatte, Spanten…); auch der Metallbau-Katalog startet seine Anleitung. «Nicht mehr vorschlagen» schaltet sie ab; Hilfe → Schritt-für-Schritt-Einrichtung holt sie zurück. In der Ansicht Bleche erscheinen die Schlitze jetzt wie im Biege-PDF: dunkle Schlitze mit Stegen, Biegelinien rot für M und blau für V.",
+    "fr": "Une seule section du panneau latéral reste ouverte à la fois : en ouvrir une ferme les autres. Une nouvelle sculpture commence par une configuration guidée du panneau, avec des conseils calculés sur ce modèle et cette taille (faces, plus petit côté, épaisseur de tôle, platine, nervures…) ; le catalogue de serrurerie lance aussi son guide. «Ne plus la proposer» le désactive ; Aide → Configuration guidée le fait revenir. Dans la vue Tôles, les fentes apparaissent maintenant comme dans le PDF de pliage : fentes sombres avec leurs ponts, lignes de pli rouges pour M et bleues pour V.",
+    "es": "En el panel lateral queda abierta una sola sección a la vez: al abrir una se cierran las demás. Una escultura nueva empieza con una configuración guiada por el panel, con consejos calculados sobre ese modelo y ese tamaño (caras, lado más corto, espesor de chapa, placa base, costillas…); el catálogo de cerrajería también inicia su guía. «No proponerla más» la apaga; Ayuda → Configuración guiada la vuelve a mostrar. En la vista Chapas las ranuras ahora se ven como en el PDF de plegado: ranuras oscuras con sus puentes, líneas de pliegue rojas para M y azules para V.",
+    "pt": "No painel lateral fica aberta uma só secção de cada vez: abrir uma fecha as outras. Uma escultura nova começa com uma configuração guiada pelo painel, com conselhos calculados para esse modelo e esse tamanho (faces, lado mais curto, espessura da chapa, placa de base, nervuras…); o catálogo de serralharia também inicia o seu guia. «Não propor mais» desliga-a; Ajuda → Configuração guiada volta a mostrá-la. Na vista Chapas as ranhuras aparecem agora como no PDF de dobragem: ranhuras escuras com as pontes, linhas de dobra vermelhas para M e azuis para V.",
+    "ja": "サイドパネルは一度に1つのセクションだけが開きます（開くと他が閉じます）。新しい彫刻ではパネルのガイド付き設定が始まり、そのモデルとサイズに合わせた助言（面数、最短辺、板厚、ベースプレート、リブなど）を表示します。板金カタログもガイドを開始します。「今後は表示しない」でオフ、ヘルプ → ガイド付き設定で再表示できます。板ビューのスロットは折り曲げPDFと同じ表示になりました：ブリッジ付きの濃いスロット、折り線は M が赤、V が青。"
   },
   "history": [
+    {
+      "date": "2026-12-21T10:32:27Z",
+      "version": "1.3.266",
+      "notes": {
+        "en": "Only one section of the side panel is open at a time: opening one closes the others. A new sculpture starts with a step-by-step guide through the panel, with advice worked out on that model and size (faces, shortest edge, sheet thickness, base plate, ribs…); the metalwork catalogue starts its guide too. «Do not propose it again» turns it off; Help → Step-by-step setup brings it back. In the Sheets view the slots now show as in the folding PDF: dark slots with their bridges, bend lines red for M and blue for V.",
+        "it": "Nel pannello a sinistra resta aperta una sola sezione alla volta: aprendone una si chiudono le altre. Una nuova scultura parte con una procedura guidata nel pannello, con consigli calcolati su quel modello e quella misura (facce, lato più corto, spessore della lamiera, piastra, centine…); anche i lavori del catalogo di carpenteria partono con la loro procedura. «Non proporla più» la spegne; Aiuto → Procedura guidata di questo lavoro la riporta. Nella vista Lamiere le asole ora si vedono come nel PDF di piegatura: asole scure con i loro ponticelli, linee di piega rosse per M e blu per V.",
+        "de": "Im Seitenbereich ist immer nur ein Abschnitt offen: das Öffnen eines Abschnitts schließt die anderen. Eine neue Skulptur beginnt mit einer Schritt-für-Schritt-Anleitung durch den Bereich, mit Ratschlägen zu diesem Modell und dieser Größe (Flächen, kürzeste Kante, Blechdicke, Bodenplatte, Spanten…); auch der Metallbau-Katalog startet seine Anleitung. «Nicht mehr vorschlagen» schaltet sie ab; Hilfe → Schritt-für-Schritt-Einrichtung holt sie zurück. In der Ansicht Bleche erscheinen die Schlitze jetzt wie im Biege-PDF: dunkle Schlitze mit Stegen, Biegelinien rot für M und blau für V.",
+        "fr": "Une seule section du panneau latéral reste ouverte à la fois : en ouvrir une ferme les autres. Une nouvelle sculpture commence par une configuration guidée du panneau, avec des conseils calculés sur ce modèle et cette taille (faces, plus petit côté, épaisseur de tôle, platine, nervures…) ; le catalogue de serrurerie lance aussi son guide. «Ne plus la proposer» le désactive ; Aide → Configuration guidée le fait revenir. Dans la vue Tôles, les fentes apparaissent maintenant comme dans le PDF de pliage : fentes sombres avec leurs ponts, lignes de pli rouges pour M et bleues pour V.",
+        "es": "En el panel lateral queda abierta una sola sección a la vez: al abrir una se cierran las demás. Una escultura nueva empieza con una configuración guiada por el panel, con consejos calculados sobre ese modelo y ese tamaño (caras, lado más corto, espesor de chapa, placa base, costillas…); el catálogo de cerrajería también inicia su guía. «No proponerla más» la apaga; Ayuda → Configuración guiada la vuelve a mostrar. En la vista Chapas las ranuras ahora se ven como en el PDF de plegado: ranuras oscuras con sus puentes, líneas de pliegue rojas para M y azules para V.",
+        "pt": "No painel lateral fica aberta uma só secção de cada vez: abrir uma fecha as outras. Uma escultura nova começa com uma configuração guiada pelo painel, com conselhos calculados para esse modelo e esse tamanho (faces, lado mais curto, espessura da chapa, placa de base, nervuras…); o catálogo de serralharia também inicia o seu guia. «Não propor mais» desliga-a; Ajuda → Configuração guiada volta a mostrá-la. Na vista Chapas as ranhuras aparecem agora como no PDF de dobragem: ranhuras escuras com as pontes, linhas de dobra vermelhas para M e azuis para V.",
+        "ja": "サイドパネルは一度に1つのセクションだけが開きます（開くと他が閉じます）。新しい彫刻ではパネルのガイド付き設定が始まり、そのモデルとサイズに合わせた助言（面数、最短辺、板厚、ベースプレート、リブなど）を表示します。板金カタログもガイドを開始します。「今後は表示しない」でオフ、ヘルプ → ガイド付き設定で再表示できます。板ビューのスロットは折り曲げPDFと同じ表示になりました：ブリッジ付きの濃いスロット、折り線は M が赤、V が青。"
+      }
+    },
     {
       "date": "2026-12-21T10:19:18Z",
       "version": "1.3.265",
@@ -518,28 +531,15 @@
         "pt": "Tubos e escapes: silenciadores (redondos, ovais), ressonadores, catalisadores, reduções e trechos flexíveis no tubo; os comprados vão para a lista de compras, os feitos de chapa dão as planificações a cortar (corpo, cones, tubo perfurado) e o seu custo.",
         "ja": "管と排気：管にサイレンサー（丸型・楕円）、レゾネーター、触媒、レデューサー、フレキシブル管を配置。購入品は購入リストへ、板金製作品は切断用の展開図（外筒、コーン、多孔インナー管）と費用が出ます。"
       }
-    },
-    {
-      "date": "2026-12-09T23:50:21Z",
-      "version": "1.3.226",
-      "notes": {
-        "en": "Railings: when posts or handrail do not pass the check, the program proposes the lightest profile that holds, with one click.",
-        "it": "Ringhiere: quando pilastri o corrimano non passano il controllo, il programma propone il profilo più leggero che regge, con un clic.",
-        "de": "Geländer: wenn Pfosten oder Handlauf die Prüfung nicht bestehen, schlägt das Programm mit einem Klick das leichteste Profil vor, das hält.",
-        "fr": "Garde-corps : quand les poteaux ou la main courante ne passent pas le contrôle, le programme propose en un clic le profilé le plus léger qui tient.",
-        "es": "Barandillas: cuando los pilares o el pasamanos no pasan el control, el programa propone con un clic el perfil más ligero que aguanta.",
-        "pt": "Guarda-corpos: quando os pilares ou o corrimão não passam na verificação, o programa propõe com um clique o perfil mais leve que aguenta.",
-        "ja": "手すり：支柱や手すりがチェックを通らないとき、耐える最も軽い形材をワンクリックで提案します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.265",
+    "version": "1.3.266",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "9198fc93efdcf0f54702d5e8c56883acf12f85aa3add12ce1bf502d684eb40ec"
+        "sha256": "3650852fa8b796ac8c85c3f012a15ae9312c26c27e60bd10b7dc1d157b68ebff"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "fb3d85ba00c1eb4f54aa12e7ad03f22387552737fcb684c3d30c370b18dbace4"
+        "sha256": "ec987a3c2978dcd7ae5f7ac097e23a5f6c083a5b76c29629b7594fce5df19458"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "a7255afc336818d96f600351793d0510d49ca870d1845e9eaa99a24dec9b6226"
+          "sha256": "0c331d3ea1753dc6842df483d3b92e6fe9be72d93acf04b6cca17340453ba9d6"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "eff9abd84f032975290fc7e013bda8a11be4159b8fd6f6834c93097723d7d501"
+          "sha256": "1cbceb25b1f8f5753bc6b684d117ff8616c0c44377531ab94117732eb31260e9"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "11383caa5e43f69e3e0794e3227f6e56cd099cabd2b87e2704a12c0281ecfccd"
+          "sha256": "96f5ea00a29ed8469731dfd12977fbfc7e1dc0482cb8b8a49f8c6099d50e1049"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "8e39dbbb6f1bfb6bfd5a48f52c4a62bb86056a55ac3753525283d1feaa0363d2"
+          "sha256": "5a34c6e08c1dc7f105b4648bcf63a1df24a5b8397248194068a6f96b8b1717e0"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "f011fa6e8295f39a91759d482b481043d90c274445f98edb5df2fb2ac7c00110"
+          "sha256": "dfcf5003016cb5afd8698149ebabee8fc93b3d2dddcca9fa2a6d8456ec647f24"
         }
       ]
     }

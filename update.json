@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.277",
-  "notes": "Gallery: 11 new low poly animals ready for sheet metal (stag with antlers, deer, wolf, fox, husky, shiba inu, bull, cow, horse, donkey, alpaca).",
+  "latest": "1.3.278",
+  "notes": "Gallery: 243 more ready-made models (animals, fish, dinosaurs, dragons, chess pieces, mushrooms, trees, skulls) with free licences. The author and licence of each model are kept.",
   "notes_i18n": {
-    "en": "Gallery: 11 new low poly animals ready for sheet metal (stag with antlers, deer, wolf, fox, husky, shiba inu, bull, cow, horse, donkey, alpaca).",
-    "it": "Galleria: 11 nuovi animali low poly pronti per la lamiera (cervo con le corna, cerbiatto, lupo, volpe, husky, shiba inu, toro, mucca, cavallo, asino, alpaca).",
-    "de": "Galerie: 11 neue Low-Poly-Tiere für Blech (Hirsch, Reh, Wolf, Fuchs, Husky, Shiba Inu, Stier, Kuh, Pferd, Esel, Alpaka).",
-    "fr": "Galerie : 11 nouveaux animaux low poly pour la tôle (cerf, biche, loup, renard, husky, shiba inu, taureau, vache, cheval, âne, alpaga).",
-    "es": "Galería: 11 animales low poly nuevos para chapa (ciervo, corzo, lobo, zorro, husky, shiba inu, toro, vaca, caballo, burro, alpaca).",
-    "pt": "Galeria: 11 novos animais low poly para chapa (cervo, corça, lobo, raposa, husky, shiba inu, touro, vaca, cavalo, burro, alpaca).",
-    "ja": "ギャラリー：板金向けのローポリ動物を11体追加しました。"
+    "en": "Gallery: 243 more ready-made models (animals, fish, dinosaurs, dragons, chess pieces, mushrooms, trees, skulls) with free licences. The author and licence of each model are kept.",
+    "it": "Galleria: 243 modelli pronti in più (animali, pesci, dinosauri, draghi, scacchi, funghi, alberi, teschi) con licenze libere. Di ogni modello restano autore e licenza.",
+    "de": "Galerie: 243 weitere fertige Modelle (Tiere, Fische, Dinosaurier, Drachen, Schachfiguren, Pilze, Bäume, Schädel) mit freien Lizenzen.",
+    "fr": "Galerie : 243 modèles prêts en plus (animaux, poissons, dinosaures, dragons, pièces d'échecs, champignons, arbres, crânes) sous licences libres.",
+    "es": "Galería: 243 modelos listos más (animales, peces, dinosaurios, dragones, piezas de ajedrez, setas, árboles, calaveras) con licencias libres.",
+    "pt": "Galeria: mais 243 modelos prontos (animais, peixes, dinossauros, dragões, peças de xadrez, cogumelos, árvores, caveiras) com licenças livres.",
+    "ja": "ギャラリー：自由なライセンスの既製モデルを243体追加しました（動物、魚、恐竜、ドラゴン、チェスの駒、キノコ、木、頭蓋骨）。"
   },
   "history": [
+    {
+      "date": "2026-12-21T19:01:52Z",
+      "version": "1.3.278",
+      "notes": {
+        "en": "Gallery: 243 more ready-made models (animals, fish, dinosaurs, dragons, chess pieces, mushrooms, trees, skulls) with free licences. The author and licence of each model are kept.",
+        "it": "Galleria: 243 modelli pronti in più (animali, pesci, dinosauri, draghi, scacchi, funghi, alberi, teschi) con licenze libere. Di ogni modello restano autore e licenza.",
+        "de": "Galerie: 243 weitere fertige Modelle (Tiere, Fische, Dinosaurier, Drachen, Schachfiguren, Pilze, Bäume, Schädel) mit freien Lizenzen.",
+        "fr": "Galerie : 243 modèles prêts en plus (animaux, poissons, dinosaures, dragons, pièces d'échecs, champignons, arbres, crânes) sous licences libres.",
+        "es": "Galería: 243 modelos listos más (animales, peces, dinosaurios, dragones, piezas de ajedrez, setas, árboles, calaveras) con licencias libres.",
+        "pt": "Galeria: mais 243 modelos prontos (animais, peixes, dinossauros, dragões, peças de xadrez, cogumelos, árvores, caveiras) com licenças livres.",
+        "ja": "ギャラリー：自由なライセンスの既製モデルを243体追加しました（動物、魚、恐竜、ドラゴン、チェスの駒、キノコ、木、頭蓋骨）。"
+      }
+    },
     {
       "date": "2026-12-21T18:03:27Z",
       "version": "1.3.277",
@@ -518,23 +531,10 @@
         "pt": "Chapas decorativas: novo botão «Gerar o desenho de novo». O mesmo desenho é refeito de outro jeito (outras posições ao acaso, motivo deslocado ou girado), quantas vezes quiser, sempre com pontes sólidas; «Primeira versão» volta ao original. A versão escolhida fica salva no projeto.",
         "ja": "装飾板に「柄を作り直す」ボタンを追加。同じ柄を別の形で描き直します（ランダムな配置、ずらした・回転した模様）。何度でも可能で、つなぎは常に丈夫です。「最初の版」で元に戻ります。選んだ版はプロジェクトに保存されます。"
       }
-    },
-    {
-      "date": "2026-12-14T11:30:32Z",
-      "version": "1.3.238",
-      "notes": {
-        "en": "111 new designs for ornamental sheets in 7 families (geometric tiles, Japanese and Moorish, nature, lines, gradients, Art Deco, symbols). Every design keeps metal bridges of at least 8 mm and never cuts away more than half of the sheet, so it holds together after cutting and fitting; sheets without a frame get fixing holes all along the edges.",
-        "it": "111 disegni nuovi per le lamiere ornamentali in 7 famiglie (geometrici, giapponesi e moreschi, natura, linee, sfumature, Art Déco, simboli). Ogni disegno tiene ponti di metallo di almeno 8 mm e non asporta mai più di metà della lamiera: resta intero dopo il taglio e il montaggio; le lamiere senza telaio hanno i fori di fissaggio lungo tutti i bordi.",
-        "de": "111 neue Muster für Zierbleche in 7 Familien (geometrisch, japanisch und maurisch, Natur, Linien, Verläufe, Art déco, Symbole). Jedes Muster behält Metallstege von mindestens 8 mm und schneidet nie mehr als die Hälfte des Blechs aus: es hält nach dem Schneiden und Montieren; Bleche ohne Rahmen bekommen Befestigungslöcher an allen Rändern.",
-        "fr": "111 nouveaux motifs pour les tôles décoratives en 7 familles (géométriques, japonais et mauresques, nature, lignes, dégradés, Art déco, symboles). Chaque motif garde des ponts de métal d'au moins 8 mm et ne découpe jamais plus de la moitié de la tôle : elle reste solide après la découpe et la pose ; les tôles sans cadre ont des trous de fixation sur tous les bords.",
-        "es": "111 diseños nuevos para chapas decorativas en 7 familias (geométricos, japoneses y moriscos, naturaleza, líneas, degradados, art déco, símbolos). Cada diseño mantiene puentes de metal de al menos 8 mm y nunca recorta más de la mitad de la chapa: se mantiene entera tras el corte y el montaje; las chapas sin marco llevan agujeros de fijación en todos los bordes.",
-        "pt": "111 desenhos novos para chapas decorativas em 7 famílias (geométricos, japoneses e mouriscos, natureza, linhas, degradês, art déco, símbolos). Cada desenho mantém pontes de metal de pelo menos 8 mm e nunca recorta mais da metade da chapa: continua inteira depois do corte e da montagem; as chapas sem moldura têm furos de fixação em todas as bordas.",
-        "ja": "装飾板の新しい柄を7系統111種追加（幾何学、和柄とムーア風、自然、ライン、グラデーション、アール・デコ、シンボル）。どの柄も金属のつなぎ幅を8 mm以上保ち、板の半分以上はくり抜かないので、切断・取り付け後もばらけません。枠なしの板には縁全体に固定穴を付けます。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.277",
+    "version": "1.3.278",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d46112e66a9d8eb0819bb145f80366a94e98be27bbfee0b05ee14a1ce6f3f0a2"
+        "sha256": "e990df63ffcaebc3586b37f540c40521c43208736594ef0a44ccbd0886ac5839"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "4b5846f660a10f1f09b222f9e99366c542fd8bcd530ae436a7297f98d606e0f6"
+          "sha256": "8165006eea091ca8c66951c67b6d432fdbb65d9b87673277a22f35a9746d7ff7"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "08f68027bcf5be96716afa63112c1667a88dad9df110f41df13821b125f0c939"
+          "sha256": "c4e5cc8bc2544131aa6401a8f77fbee5fdfd823d8e03d5f8e7de874aec2677a0"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "2b55992fdfab69d5b14436c752560fbc18a342bbd23d6e5d94b64e5dd0f6a408"
+          "sha256": "759505d62662002aaeb0ea33d482f616542bfd99f7b939bb9a329b7e33f594a0"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "89d5624cac1ce4566f714595b58abae463f2ecde2cbc861b246a0173e08b6bab"
+          "sha256": "0866f2a697d208463313b1e2ba6e173cdcb7910485afdf8a3309ea80ab821988"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "e1d3912ca89613212a9ac816b9b2b4022bb7b88911884eb4ddbee77577fbbe1a"
+          "sha256": "8b27cd6f413d15a49b6ff5b71b3a030cff1a54b86509cf73145fac55e741cfa2"
         }
       ]
     }

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.279",
-  "notes": "The ready-made model gallery (in AutoSculpt Studio) is now all low poly: 1,188 models already reduced to the sculpture AutoSculpt 3D makes, checked, with new previews; vehicles, monuments and the models that fell apart are gone. The download is 17 MB instead of 190.",
+  "latest": "1.3.280",
+  "notes": "Ready-made gallery redone for 60 cm sculptures (330 facets, sides of at least 10 mm): opened in AutoSculpt 3D they stay as in the preview.",
   "notes_i18n": {
-    "en": "The ready-made model gallery (in AutoSculpt Studio) is now all low poly: 1,188 models already reduced to the sculpture AutoSculpt 3D makes, checked, with new previews; vehicles, monuments and the models that fell apart are gone. The download is 17 MB instead of 190.",
-    "it": "La galleria di modelli pronti (in AutoSculpt Studio) ora è tutta low poly: 1.188 modelli già ridotti alla scultura che fa AutoSculpt 3D, controllati, con anteprime nuove; veicoli, monumenti e i modelli che andavano a pezzi sono stati tolti. Lo scaricamento è di 17 MB invece di 190.",
-    "de": "Die Galerie fertiger Modelle (in AutoSculpt Studio) ist jetzt ganz Low Poly: 1.188 Modelle, schon auf die Skulptur von AutoSculpt 3D reduziert, geprüft, mit neuen Vorschauen; Fahrzeuge, Denkmäler und zerfallende Modelle wurden entfernt. Der Download hat 17 MB statt 190.",
-    "fr": "La galerie de modèles prêts (dans AutoSculpt Studio) est maintenant entièrement low poly : 1 188 modèles déjà réduits à la sculpture d'AutoSculpt 3D, contrôlés, avec de nouveaux aperçus ; véhicules, monuments et modèles qui se défaisaient ont été retirés. Le téléchargement fait 17 Mo au lieu de 190.",
-    "es": "La galería de modelos listos (en AutoSculpt Studio) ahora es toda low poly: 1.188 modelos ya reducidos a la escultura de AutoSculpt 3D, comprobados, con vistas previas nuevas; se quitaron vehículos, monumentos y los modelos que se deshacían. La descarga es de 17 MB en lugar de 190.",
-    "pt": "A galeria de modelos prontos (no AutoSculpt Studio) agora é toda low poly: 1.188 modelos já reduzidos à escultura do AutoSculpt 3D, verificados, com novas pré-visualizações; veículos, monumentos e os modelos que se desfaziam foram retirados. O download é de 17 MB em vez de 190.",
-    "ja": "完成モデルのギャラリー（AutoSculpt Studio 内）はすべてローポリになりました：AutoSculpt 3D の彫刻に減らして確認済みの 1,188 モデル、新しいプレビュー付き。乗り物・記念碑・バラバラになるモデルは削除しました。ダウンロードは 190 MB から 17 MB になりました。"
+    "en": "Ready-made gallery redone for 60 cm sculptures (330 facets, sides of at least 10 mm): opened in AutoSculpt 3D they stay as in the preview.",
+    "it": "Galleria di modelli pronti rifatta per sculture da 60 cm (330 facce, lati di almeno 10 mm): aperti in AutoSculpt 3D restano come nell'anteprima.",
+    "de": "Galerie fertiger Modelle für 60-cm-Skulpturen neu gemacht (330 Facetten, Seiten ab 10 mm): in AutoSculpt 3D geöffnet bleiben sie wie in der Vorschau.",
+    "fr": "Galerie de modèles prêts refaite pour des sculptures de 60 cm (330 facettes, côtés d'au moins 10 mm) : ouverts dans AutoSculpt 3D, ils restent comme dans l'aperçu.",
+    "es": "Galería de modelos listos rehecha para esculturas de 60 cm (330 caras, lados de al menos 10 mm): abiertos en AutoSculpt 3D quedan como en la vista previa.",
+    "pt": "Galeria de modelos prontos refeita para esculturas de 60 cm (330 faces, lados de pelo menos 10 mm): abertos no AutoSculpt 3D ficam como na pré-visualização.",
+    "ja": "完成モデルのギャラリーを 60 cm の彫刻用に作り直しました（330 面、辺は 10 mm 以上）：AutoSculpt 3D で開いてもプレビューのままです。"
   },
   "history": [
+    {
+      "date": "2026-12-21T21:14:19Z",
+      "version": "1.3.280",
+      "notes": {
+        "en": "Ready-made gallery redone for 60 cm sculptures (330 facets, sides of at least 10 mm): opened in AutoSculpt 3D they stay as in the preview.",
+        "it": "Galleria di modelli pronti rifatta per sculture da 60 cm (330 facce, lati di almeno 10 mm): aperti in AutoSculpt 3D restano come nell'anteprima.",
+        "de": "Galerie fertiger Modelle für 60-cm-Skulpturen neu gemacht (330 Facetten, Seiten ab 10 mm): in AutoSculpt 3D geöffnet bleiben sie wie in der Vorschau.",
+        "fr": "Galerie de modèles prêts refaite pour des sculptures de 60 cm (330 facettes, côtés d'au moins 10 mm) : ouverts dans AutoSculpt 3D, ils restent comme dans l'aperçu.",
+        "es": "Galería de modelos listos rehecha para esculturas de 60 cm (330 caras, lados de al menos 10 mm): abiertos en AutoSculpt 3D quedan como en la vista previa.",
+        "pt": "Galeria de modelos prontos refeita para esculturas de 60 cm (330 faces, lados de pelo menos 10 mm): abertos no AutoSculpt 3D ficam como na pré-visualização.",
+        "ja": "完成モデルのギャラリーを 60 cm の彫刻用に作り直しました（330 面、辺は 10 mm 以上）：AutoSculpt 3D で開いてもプレビューのままです。"
+      }
+    },
     {
       "date": "2026-12-21T20:23:29Z",
       "version": "1.3.279",
@@ -518,23 +531,10 @@
         "pt": "Novo lema: «Da ideia à realidade», o mesmo do kit do logotipo da FerroAcciaio.",
         "ja": "新しいモットー：「アイデアを現実に」。FerroAcciaioのロゴキットと同じです。"
       }
-    },
-    {
-      "date": "2026-12-14T18:06:29Z",
-      "version": "1.3.240",
-      "notes": {
-        "en": "Ornamental sheets: new option for folded edges. The four edges are bent backwards at the press brake, to bolt the panel to a frame or to the next one, or as a cassette panel hung on rails with nothing showing on the face. Developed blank, bend lines in the DXF and bending in the quote.",
-        "it": "Lamiere ornamentali: nuova opzione dei bordi piegati. I quattro bordi si piegano all'indietro alla pressa, per imbullonare il pannello a un telaio o a quello accanto, oppure come pannello a cassetta appeso a guide, senza fissaggi in vista. Sviluppo calcolato, linee di piega nel DXF e piegatura nel preventivo.",
-        "de": "Ornamentbleche: neue Option abgekantete Ränder. Die vier Ränder werden an der Abkantpresse nach hinten gebogen, zum Verschrauben an einem Rahmen oder am Nachbarpaneel, oder als Kassettenpaneel an Schienen eingehängt, ohne sichtbare Befestigung. Abwicklung, Biegelinien im DXF und Abkanten im Angebot.",
-        "fr": "Tôles ornementales : nouvelle option bords pliés. Les quatre bords sont pliés vers l'arrière à la presse, pour boulonner le panneau à un cadre ou au voisin, ou en panneau cassette accroché sur rails, sans fixation visible. Flan développé, lignes de pli dans le DXF et pliage dans le devis.",
-        "es": "Chapas ornamentales: nueva opción de bordes plegados. Los cuatro bordes se pliegan hacia atrás en la plegadora, para atornillar el panel a un bastidor o al vecino, o como panel de casete colgado en rieles, sin fijaciones a la vista. Desarrollo calculado, líneas de pliegue en el DXF y plegado en el presupuesto.",
-        "pt": "Chapas ornamentais: nova opção de bordas dobradas. As quatro bordas dobram-se para trás na prensa, para aparafusar o painel a um quadro ou ao vizinho, ou como painel cassete pendurado em trilhos, sem fixações à vista. Planificação calculada, linhas de dobra no DXF e dobragem no orçamento.",
-        "ja": "装飾板：縁の折り曲げオプションを追加。四辺をプレスで裏側へ曲げ、フレームや隣のパネルにボルト固定、またはレールに掛けるカセットパネルにでき、表面に固定具が見えません。展開寸法、DXFの曲げ線、見積の曲げ加工に対応。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.279",
+    "version": "1.3.280",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "7a06eda802b482c9ce5228dc6f1e6a30e29eff47d81852e6187dcf0e1c5bdf13"
+        "sha256": "9d6ad402b30e26b6665db5265590884f599003f9835a2fac6e7d173206f152f6"
       }
     ]
   },

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.264",
-  "notes": "Sheets view: click one or more pieces to choose them, then «See the chosen pieces in 3D» opens a window with those pieces in orange, the pieces they are welded to in blue, and if you like the whole sculpture; it turns by itself and can be turned with the mouse.",
+  "latest": "1.3.265",
+  "notes": "File → Open recent… (Ctrl+Shift+O, ⌘⇧O on Mac): the last 20 projects with picture, folder and date. Before closing the open work for something new (a model from AutoSculpt Studio, a new project, opening a file) the program always asks: Save / Don't save / Cancel, or «Close it and go on» when it is already saved.",
   "notes_i18n": {
-    "en": "Sheets view: click one or more pieces to choose them, then «See the chosen pieces in 3D» opens a window with those pieces in orange, the pieces they are welded to in blue, and if you like the whole sculpture; it turns by itself and can be turned with the mouse.",
-    "it": "Vista Lamiere: clicca uno o più pezzi per sceglierli, poi «Vedi in 3D i pezzi scelti» apre una finestra con quei pezzi in arancione, quelli a cui sono saldati in azzurro e, se vuoi, tutta la scultura; gira da sola e si gira con il mouse.",
-    "de": "Ansicht Bleche: ein oder mehrere Teile anklicken, dann öffnet «Gewählte Teile in 3D ansehen» ein Fenster mit diesen Teilen in Orange, den angeschweißten Teilen in Blau und auf Wunsch der ganzen Skulptur; es dreht sich selbst und lässt sich mit der Maus drehen.",
-    "fr": "Vue Tôles : cliquez une ou plusieurs pièces pour les choisir, puis «Voir les pièces choisies en 3D» ouvre une fenêtre avec ces pièces en orange, les pièces soudées en bleu et, si vous voulez, toute la sculpture ; elle tourne seule et se tourne à la souris.",
-    "es": "Vista Chapas: haz clic en una o más piezas para elegirlas y «Ver en 3D las piezas elegidas» abre una ventana con esas piezas en naranja, las soldadas a ellas en azul y, si quieres, toda la escultura; gira sola y se gira con el ratón.",
-    "pt": "Vista Chapas: clique numa ou mais peças para as escolher e «Ver em 3D as peças escolhidas» abre uma janela com essas peças a laranja, as soldadas a elas a azul e, se quiser, toda a escultura; gira sozinha e roda-se com o rato.",
-    "ja": "板ビュー：パーツを1つ以上クリックして選び、「選んだパーツを3Dで見る」を押すと、選んだパーツをオレンジ、溶接される隣のパーツを青、必要なら彫刻全体を表示するウィンドウが開きます。自動で回転し、マウスでも回せます。"
+    "en": "File → Open recent… (Ctrl+Shift+O, ⌘⇧O on Mac): the last 20 projects with picture, folder and date. Before closing the open work for something new (a model from AutoSculpt Studio, a new project, opening a file) the program always asks: Save / Don't save / Cancel, or «Close it and go on» when it is already saved.",
+    "it": "File → Apri recenti… (Ctrl+Maiusc+O, ⌘⇧O sul Mac): gli ultimi 20 progetti con immagine, cartella e data. Prima di chiudere il lavoro aperto per uno nuovo (un modello da AutoSculpt Studio, un nuovo progetto, un file aperto) il programma chiede sempre: Salva / Non salvare / Annulla, oppure «Chiudilo e continua» se è già salvato.",
+    "de": "Datei → Zuletzt geöffnet… (Strg+Umschalt+O, ⌘⇧O auf dem Mac): die letzten 20 Projekte mit Bild, Ordner und Datum. Bevor die offene Arbeit für etwas Neues geschlossen wird (Modell aus AutoSculpt Studio, neues Projekt, geöffnete Datei), fragt das Programm immer: Speichern / Nicht speichern / Abbrechen, oder «Schließen und weiter», wenn sie schon gespeichert ist.",
+    "fr": "Fichier → Ouvrir un fichier récent… (Ctrl+Maj+O, ⌘⇧O sur Mac) : les 20 derniers projets avec image, dossier et date. Avant de fermer le travail ouvert pour un nouveau (modèle d'AutoSculpt Studio, nouveau projet, fichier ouvert), le programme demande toujours : Enregistrer / Ne pas enregistrer / Annuler, ou «Le fermer et continuer» s'il est déjà enregistré.",
+    "es": "Archivo → Abrir recientes… (Ctrl+Mayús+O, ⌘⇧O en Mac): los últimos 20 proyectos con imagen, carpeta y fecha. Antes de cerrar el trabajo abierto por uno nuevo (modelo de AutoSculpt Studio, nuevo proyecto, archivo abierto) el programa pregunta siempre: Guardar / No guardar / Cancelar, o «Cerrarlo y seguir» si ya está guardado.",
+    "pt": "Ficheiro → Abrir recentes… (Ctrl+Shift+O, ⌘⇧O no Mac): os últimos 20 projetos com imagem, pasta e data. Antes de fechar o trabalho aberto por um novo (modelo do AutoSculpt Studio, novo projeto, ficheiro aberto) o programa pergunta sempre: Guardar / Não guardar / Cancelar, ou «Fechar e continuar» se já estiver guardado.",
+    "ja": "ファイル → 最近使ったファイルを開く…（Ctrl+Shift+O、Mac は ⌘⇧O）：最近の20件のプロジェクトを画像・フォルダ・日付付きで表示します。開いている作業を新しいもの（AutoSculpt Studio のモデル、新しいプロジェクト、開いたファイル）のために閉じる前に、必ず「保存／保存しない／キャンセル」、保存済みなら「閉じて続ける」と確認します。"
   },
   "history": [
+    {
+      "date": "2026-12-21T10:19:18Z",
+      "version": "1.3.265",
+      "notes": {
+        "en": "File → Open recent… (Ctrl+Shift+O, ⌘⇧O on Mac): the last 20 projects with picture, folder and date. Before closing the open work for something new (a model from AutoSculpt Studio, a new project, opening a file) the program always asks: Save / Don't save / Cancel, or «Close it and go on» when it is already saved.",
+        "it": "File → Apri recenti… (Ctrl+Maiusc+O, ⌘⇧O sul Mac): gli ultimi 20 progetti con immagine, cartella e data. Prima di chiudere il lavoro aperto per uno nuovo (un modello da AutoSculpt Studio, un nuovo progetto, un file aperto) il programma chiede sempre: Salva / Non salvare / Annulla, oppure «Chiudilo e continua» se è già salvato.",
+        "de": "Datei → Zuletzt geöffnet… (Strg+Umschalt+O, ⌘⇧O auf dem Mac): die letzten 20 Projekte mit Bild, Ordner und Datum. Bevor die offene Arbeit für etwas Neues geschlossen wird (Modell aus AutoSculpt Studio, neues Projekt, geöffnete Datei), fragt das Programm immer: Speichern / Nicht speichern / Abbrechen, oder «Schließen und weiter», wenn sie schon gespeichert ist.",
+        "fr": "Fichier → Ouvrir un fichier récent… (Ctrl+Maj+O, ⌘⇧O sur Mac) : les 20 derniers projets avec image, dossier et date. Avant de fermer le travail ouvert pour un nouveau (modèle d'AutoSculpt Studio, nouveau projet, fichier ouvert), le programme demande toujours : Enregistrer / Ne pas enregistrer / Annuler, ou «Le fermer et continuer» s'il est déjà enregistré.",
+        "es": "Archivo → Abrir recientes… (Ctrl+Mayús+O, ⌘⇧O en Mac): los últimos 20 proyectos con imagen, carpeta y fecha. Antes de cerrar el trabajo abierto por uno nuevo (modelo de AutoSculpt Studio, nuevo proyecto, archivo abierto) el programa pregunta siempre: Guardar / No guardar / Cancelar, o «Cerrarlo y seguir» si ya está guardado.",
+        "pt": "Ficheiro → Abrir recentes… (Ctrl+Shift+O, ⌘⇧O no Mac): os últimos 20 projetos com imagem, pasta e data. Antes de fechar o trabalho aberto por um novo (modelo do AutoSculpt Studio, novo projeto, ficheiro aberto) o programa pergunta sempre: Guardar / Não guardar / Cancelar, ou «Fechar e continuar» se já estiver guardado.",
+        "ja": "ファイル → 最近使ったファイルを開く…（Ctrl+Shift+O、Mac は ⌘⇧O）：最近の20件のプロジェクトを画像・フォルダ・日付付きで表示します。開いている作業を新しいもの（AutoSculpt Studio のモデル、新しいプロジェクト、開いたファイル）のために閉じる前に、必ず「保存／保存しない／キャンセル」、保存済みなら「閉じて続ける」と確認します。"
+      }
+    },
     {
       "date": "2026-12-21T10:14:57Z",
       "version": "1.3.264",
@@ -518,28 +531,15 @@
         "pt": "Guarda-corpos: quando os pilares ou o corrimão não passam na verificação, o programa propõe com um clique o perfil mais leve que aguenta.",
         "ja": "手すり：支柱や手すりがチェックを通らないとき、耐える最も軽い形材をワンクリックで提案します。"
       }
-    },
-    {
-      "date": "2026-12-09T23:43:22Z",
-      "version": "1.3.225",
-      "notes": {
-        "en": "Sculptures: about a fifth fewer pieces to weld (small neighbouring pieces are joined into one). Railings along an existing stair: every post on its tread, sloping rails cut to the right angle. Pipes: bend marks on the straight tube and trim after bending.",
-        "it": "Sculture: circa un quinto di pezzi in meno da saldare (i pezzi piccoli vicini si uniscono in uno). Ringhiere lungo una scala esistente: ogni pilastro sulla sua pedata, correnti inclinati tagliati all'angolo giusto. Tubi: segni delle curve sul tubo dritto e coda da tagliare dopo la piega.",
-        "de": "Skulpturen: etwa ein Fünftel weniger Teile zum Schweißen (kleine benachbarte Teile werden zusammengelegt). Geländer an einer bestehenden Treppe: jeder Pfosten auf seiner Stufe, geneigte Holme im richtigen Winkel geschnitten. Rohre: Biegemarken am geraden Rohr und Überlänge nach dem Biegen.",
-        "fr": "Sculptures : environ un cinquième de pièces en moins à souder (les petites pièces voisines sont réunies). Garde-corps le long d'un escalier existant : chaque poteau sur sa marche, lisses inclinées coupées au bon angle. Tubes : repères des cintrages sur le tube droit et surlongueur coupée après cintrage.",
-        "es": "Esculturas: cerca de un quinto menos de piezas que soldar (las piezas pequeñas vecinas se unen). Barandillas a lo largo de una escalera existente: cada pilar en su huella, largueros inclinados cortados al ángulo correcto. Tubos: marcas de las curvas en el tubo recto y sobrante a cortar tras curvar.",
-        "pt": "Esculturas: cerca de um quinto a menos de peças para soldar (as peças pequenas vizinhas se unem). Guarda-corpos ao longo de uma escada existente: cada pilar no seu piso, corrimãos inclinados cortados no ângulo certo. Tubos: marcas das curvas no tubo reto e sobra a cortar após curvar.",
-        "ja": "彫刻：溶接する部品が約5分の1減りました（隣り合う小さな部品をまとめます）。既存の階段に沿った手すり：各支柱を踏面に立て、傾斜した横材を正しい角度で切断。管：まっすぐな管上の曲げマークと曲げ後に切る余長。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.264",
+    "version": "1.3.265",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "2cf392047678b3f9efc1a8256617de9c701936c976150a8bb01c8f5ae9bf256d"
+        "sha256": "9198fc93efdcf0f54702d5e8c56883acf12f85aa3add12ce1bf502d684eb40ec"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "d56e344bf6a9bcbad39f6c24db92b25259d1b22eff217d3a3336f644c13759a4"
+        "sha256": "fb3d85ba00c1eb4f54aa12e7ad03f22387552737fcb684c3d30c370b18dbace4"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "eb3a36163a1c0e59114b06022033765e56c7beebe8e4ed252fbf99a960c0d48b"
+          "sha256": "a7255afc336818d96f600351793d0510d49ca870d1845e9eaa99a24dec9b6226"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "71117e5312253a342a999d9be363d48446b357a1d0144fe85bf6895a213ca81d"
+          "sha256": "eff9abd84f032975290fc7e013bda8a11be4159b8fd6f6834c93097723d7d501"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "c469a6b6e4435535058da7542e8e66bf4e8b2404adcab105b97aa9ec266acd41"
+          "sha256": "11383caa5e43f69e3e0794e3227f6e56cd099cabd2b87e2704a12c0281ecfccd"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "a70322ca33fbcfcaf3ae83a711aca36a2bd5e44078b9588a9e03e43705feca47"
+          "sha256": "8e39dbbb6f1bfb6bfd5a48f52c4a62bb86056a55ac3753525283d1feaa0363d2"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "674f141a2419ad294c96a535e26c0d78a31af260a6fa7e08805adb3dd84e2774"
+          "sha256": "f011fa6e8295f39a91759d482b481043d90c274445f98edb5df2fb2ac7c00110"
         }
       ]
     }

@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.267",
-  "notes": "Fixed the error «undefined is not an object (i.id)» when moving the mouse over the Pieces view during the 360° view of a piece. The single-piece views (360° and «See the chosen pieces in 3D») now show only the chosen piece: the touching pieces and the rest of the sculpture appear only if you ask with their buttons.",
+  "latest": "1.3.268",
+  "notes": "Several pieces at once: in the 3D view Shift (or Ctrl/⌘) + click adds pieces to the choice, and «On their own, 360°» shows only those; in the 360° view Shift + click adds or takes out pieces. When you close the program with a work open it now always asks (Save / Quit without saving / Cancel, or Quit if it is already saved) and says where the file is. File → Show the projects folder (new projects go in Documents › AutoSculpt 3D). Updates on Windows: a folder locked by Windows no longer stops the installation.",
   "notes_i18n": {
-    "en": "Fixed the error «undefined is not an object (i.id)» when moving the mouse over the Pieces view during the 360° view of a piece. The single-piece views (360° and «See the chosen pieces in 3D») now show only the chosen piece: the touching pieces and the rest of the sculpture appear only if you ask with their buttons.",
-    "it": "Corretto l'errore «undefined is not an object (i.id)» passando col mouse sulla vista Pezzi durante la vista a 360° di un pezzo. Le viste del pezzo singolo (360° e «Vedi in 3D i pezzi scelti») ora mostrano solo il pezzo scelto: i pezzi contigui e il resto della scultura compaiono solo se li chiedi con i loro pulsanti.",
-    "de": "Fehler «undefined is not an object (i.id)» behoben, der beim Bewegen der Maus über die Teile-Ansicht während der 360°-Ansicht eines Teils auftrat. Die Einzelteil-Ansichten (360° und «Gewählte Teile in 3D ansehen») zeigen jetzt nur das gewählte Teil: angrenzende Teile und der Rest der Skulptur erscheinen nur auf Wunsch über ihre Schaltflächen.",
-    "fr": "Corrigé l'erreur «undefined is not an object (i.id)» en passant la souris sur la vue Pièces pendant la vue 360° d'une pièce. Les vues d'une seule pièce (360° et «Voir les pièces choisies en 3D») montrent maintenant seulement la pièce choisie : les pièces voisines et le reste de la sculpture n'apparaissent que si vous les demandez avec leurs boutons.",
-    "es": "Corregido el error «undefined is not an object (i.id)» al pasar el ratón por la vista Piezas durante la vista 360° de una pieza. Las vistas de una sola pieza (360° y «Ver en 3D las piezas elegidas») muestran ahora solo la pieza elegida: las piezas contiguas y el resto de la escultura aparecen solo si los pides con sus botones.",
-    "pt": "Corrigido o erro «undefined is not an object (i.id)» ao passar o rato pela vista Peças durante a vista 360° de uma peça. As vistas de uma só peça (360° e «Ver em 3D as peças escolhidas») mostram agora só a peça escolhida: as peças contíguas e o resto da escultura só aparecem se as pedir com os seus botões.",
-    "ja": "パーツの360°表示中にパーツビューでマウスを動かすと出たエラー「undefined is not an object (i.id)」を修正しました。単体パーツの表示（360°と「選んだパーツを3Dで見る」）は選んだパーツだけを表示し、隣接パーツや彫刻の残りはボタンで指定したときだけ表示します。"
+    "en": "Several pieces at once: in the 3D view Shift (or Ctrl/⌘) + click adds pieces to the choice, and «On their own, 360°» shows only those; in the 360° view Shift + click adds or takes out pieces. When you close the program with a work open it now always asks (Save / Quit without saving / Cancel, or Quit if it is already saved) and says where the file is. File → Show the projects folder (new projects go in Documents › AutoSculpt 3D). Updates on Windows: a folder locked by Windows no longer stops the installation.",
+    "it": "Più pezzi insieme: nella vista 3D Maiusc (o Ctrl/⌘) + clic aggiunge pezzi alla scelta, e «Da soli, a 360°» mostra solo quelli; nella vista a 360° Maiusc + clic aggiunge o toglie pezzi. Chiudendo il programma con un lavoro aperto ora chiede sempre (Salva / Esci senza salvare / Annulla, oppure Esci se è già salvato) e dice dov'è il file. File → Mostra la cartella dei progetti (i progetti nuovi vanno in Documenti › AutoSculpt 3D). Aggiornamenti su Windows: una cartella bloccata da Windows non ferma più l'installazione.",
+    "de": "Mehrere Teile auf einmal: in der 3D-Ansicht fügt Umschalt (oder Strg/⌘) + Klick Teile zur Auswahl hinzu, und «Allein, 360°» zeigt nur diese; in der 360°-Ansicht fügt Umschalt + Klick Teile hinzu oder entfernt sie. Beim Schließen des Programms mit offener Arbeit wird jetzt immer gefragt (Speichern / Ohne Speichern beenden / Abbrechen, oder Beenden, wenn sie gespeichert ist), mit dem Speicherort der Datei. Datei → Projektordner zeigen (neue Projekte liegen unter Dokumente › AutoSculpt 3D). Updates unter Windows: ein von Windows gesperrter Ordner stoppt die Installation nicht mehr.",
+    "fr": "Plusieurs pièces à la fois : dans la vue 3D, Maj (ou Ctrl/⌘) + clic ajoute des pièces au choix, et «Seules, à 360°» montre seulement celles-ci ; dans la vue 360°, Maj + clic ajoute ou retire des pièces. En fermant le programme avec un travail ouvert, il demande maintenant toujours (Enregistrer / Quitter sans enregistrer / Annuler, ou Quitter s'il est enregistré) et indique où est le fichier. Fichier → Afficher le dossier des projets (les nouveaux projets vont dans Documents › AutoSculpt 3D). Mises à jour sous Windows : un dossier verrouillé par Windows n'arrête plus l'installation.",
+    "es": "Varias piezas a la vez: en la vista 3D Mayús (o Ctrl/⌘) + clic añade piezas a la selección, y «Solas, a 360°» muestra solo esas; en la vista 360° Mayús + clic añade o quita piezas. Al cerrar el programa con un trabajo abierto ahora pregunta siempre (Guardar / Salir sin guardar / Cancelar, o Salir si ya está guardado) e indica dónde está el archivo. Archivo → Mostrar la carpeta de los proyectos (los proyectos nuevos van a Documentos › AutoSculpt 3D). Actualizaciones en Windows: una carpeta bloqueada por Windows ya no detiene la instalación.",
+    "pt": "Várias peças de uma vez: na vista 3D Shift (ou Ctrl/⌘) + clique junta peças à escolha, e «Sozinhas, a 360°» mostra só essas; na vista 360° Shift + clique junta ou tira peças. Ao fechar o programa com um trabalho aberto pergunta agora sempre (Guardar / Sair sem guardar / Cancelar, ou Sair se já estiver guardado) e diz onde está o ficheiro. Ficheiro → Mostrar a pasta dos projetos (os projetos novos vão para Documentos › AutoSculpt 3D). Atualizações no Windows: uma pasta bloqueada pelo Windows já não para a instalação.",
+    "ja": "複数パーツの同時選択：3D ビューで Shift（または Ctrl/⌘）+ クリックでパーツを追加し、「単独で360°」でそれらだけを表示します。360°ビューでは Shift + クリックで追加・削除できます。作業を開いたままプログラムを閉じると必ず確認するようになりました（保存／保存せずに終了／キャンセル、保存済みなら終了）。ファイルの場所も表示します。ファイル → プロジェクトのフォルダを表示（新しいプロジェクトは 書類 › AutoSculpt 3D）。Windows の更新：Windows にロックされたフォルダがあってもインストールが止まらなくなりました。"
   },
   "history": [
+    {
+      "date": "2026-12-21T10:53:10Z",
+      "version": "1.3.268",
+      "notes": {
+        "en": "Several pieces at once: in the 3D view Shift (or Ctrl/⌘) + click adds pieces to the choice, and «On their own, 360°» shows only those; in the 360° view Shift + click adds or takes out pieces. When you close the program with a work open it now always asks (Save / Quit without saving / Cancel, or Quit if it is already saved) and says where the file is. File → Show the projects folder (new projects go in Documents › AutoSculpt 3D). Updates on Windows: a folder locked by Windows no longer stops the installation.",
+        "it": "Più pezzi insieme: nella vista 3D Maiusc (o Ctrl/⌘) + clic aggiunge pezzi alla scelta, e «Da soli, a 360°» mostra solo quelli; nella vista a 360° Maiusc + clic aggiunge o toglie pezzi. Chiudendo il programma con un lavoro aperto ora chiede sempre (Salva / Esci senza salvare / Annulla, oppure Esci se è già salvato) e dice dov'è il file. File → Mostra la cartella dei progetti (i progetti nuovi vanno in Documenti › AutoSculpt 3D). Aggiornamenti su Windows: una cartella bloccata da Windows non ferma più l'installazione.",
+        "de": "Mehrere Teile auf einmal: in der 3D-Ansicht fügt Umschalt (oder Strg/⌘) + Klick Teile zur Auswahl hinzu, und «Allein, 360°» zeigt nur diese; in der 360°-Ansicht fügt Umschalt + Klick Teile hinzu oder entfernt sie. Beim Schließen des Programms mit offener Arbeit wird jetzt immer gefragt (Speichern / Ohne Speichern beenden / Abbrechen, oder Beenden, wenn sie gespeichert ist), mit dem Speicherort der Datei. Datei → Projektordner zeigen (neue Projekte liegen unter Dokumente › AutoSculpt 3D). Updates unter Windows: ein von Windows gesperrter Ordner stoppt die Installation nicht mehr.",
+        "fr": "Plusieurs pièces à la fois : dans la vue 3D, Maj (ou Ctrl/⌘) + clic ajoute des pièces au choix, et «Seules, à 360°» montre seulement celles-ci ; dans la vue 360°, Maj + clic ajoute ou retire des pièces. En fermant le programme avec un travail ouvert, il demande maintenant toujours (Enregistrer / Quitter sans enregistrer / Annuler, ou Quitter s'il est enregistré) et indique où est le fichier. Fichier → Afficher le dossier des projets (les nouveaux projets vont dans Documents › AutoSculpt 3D). Mises à jour sous Windows : un dossier verrouillé par Windows n'arrête plus l'installation.",
+        "es": "Varias piezas a la vez: en la vista 3D Mayús (o Ctrl/⌘) + clic añade piezas a la selección, y «Solas, a 360°» muestra solo esas; en la vista 360° Mayús + clic añade o quita piezas. Al cerrar el programa con un trabajo abierto ahora pregunta siempre (Guardar / Salir sin guardar / Cancelar, o Salir si ya está guardado) e indica dónde está el archivo. Archivo → Mostrar la carpeta de los proyectos (los proyectos nuevos van a Documentos › AutoSculpt 3D). Actualizaciones en Windows: una carpeta bloqueada por Windows ya no detiene la instalación.",
+        "pt": "Várias peças de uma vez: na vista 3D Shift (ou Ctrl/⌘) + clique junta peças à escolha, e «Sozinhas, a 360°» mostra só essas; na vista 360° Shift + clique junta ou tira peças. Ao fechar o programa com um trabalho aberto pergunta agora sempre (Guardar / Sair sem guardar / Cancelar, ou Sair se já estiver guardado) e diz onde está o ficheiro. Ficheiro → Mostrar a pasta dos projetos (os projetos novos vão para Documentos › AutoSculpt 3D). Atualizações no Windows: uma pasta bloqueada pelo Windows já não para a instalação.",
+        "ja": "複数パーツの同時選択：3D ビューで Shift（または Ctrl/⌘）+ クリックでパーツを追加し、「単独で360°」でそれらだけを表示します。360°ビューでは Shift + クリックで追加・削除できます。作業を開いたままプログラムを閉じると必ず確認するようになりました（保存／保存せずに終了／キャンセル、保存済みなら終了）。ファイルの場所も表示します。ファイル → プロジェクトのフォルダを表示（新しいプロジェクトは 書類 › AutoSculpt 3D）。Windows の更新：Windows にロックされたフォルダがあってもインストールが止まらなくなりました。"
+      }
+    },
     {
       "date": "2026-12-21T10:41:43Z",
       "version": "1.3.267",
@@ -518,38 +531,25 @@
         "pt": "Serralharia: os montantes redondos que terminam num corrimão redondo agora são cortados em boca de lobo: a lista de corte indica a sela, o comprimento até à ponta e os gabaritos 1:1 para imprimir (PDF); um montante mais grosso que o corrimão recebe uma chapinha na ponta.",
         "ja": "金物：丸い手すりで終わる丸い支柱は鞍形（フィッシュマウス）に切断されるようになりました。切断リストに鞍形、先端までの長さ、印刷用の原寸型紙（PDF）が出ます。手すりより太い支柱には上端の当て板が付きます。"
       }
-    },
-    {
-      "date": "2026-12-10T00:04:58Z",
-      "version": "1.3.228",
-      "notes": {
-        "en": "New tool: fish-mouth template for round tubes (any diameters, angle and offset), printed at 1:1 to wrap round the tube, or as DXF for the tube laser.",
-        "it": "Strumento nuovo: dima a bocca di pesce per tubi tondi (qualsiasi diametro, angolo e scostamento), stampata in scala 1:1 da avvolgere attorno al tubo, o in DXF per il laser tubo.",
-        "de": "Neues Werkzeug: Schablone für Rohrausschnitte an Rundrohren (beliebige Durchmesser, Winkel und Versatz), 1:1 gedruckt zum Umwickeln oder als DXF für den Rohrlaser.",
-        "fr": "Nouvel outil : gabarit en gueule de loup pour tubes ronds (tous diamètres, angle et décalage), imprimé à 1:1 pour l'enrouler autour du tube, ou en DXF pour le laser tube.",
-        "es": "Herramienta nueva: plantilla de boca de pez para tubos redondos (cualquier diámetro, ángulo y desplazamiento), impresa a escala 1:1 para envolver el tubo, o en DXF para el láser de tubo.",
-        "pt": "Ferramenta nova: gabarito boca de peixe para tubos redondos (qualquer diâmetro, ângulo e deslocamento), impresso em 1:1 para enrolar no tubo, ou em DXF para o laser de tubo.",
-        "ja": "新しいツール：丸管用フィッシュマウス型紙（任意の径・角度・軸ずれ）。原寸で印刷して管に巻くか、パイプレーザー用のDXFで出力。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.267",
+    "version": "1.3.268",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "329a8e5404f341f57dfc2f76e48f7e859c11ae026916262be1f72ebad28ed1ed"
+        "sha256": "e5022ab681bc3a3eb5d1da4f410fcb26ba83886571d29afb30a3adb60d436372"
       }
     ]
   },
   "app": {
-    "version": "1.3.50",
+    "version": "1.3.51",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "dbc364098345b54665de820381ff771b4361e74ff81586b7beb661b0d70b86f6"
+        "sha256": "9ae8b78ac07d40161bc581ba8edd977b06558762239746dcf3e122e2c984e97d"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "3a8a591d075c51e80934ce347bfe37535739441330a2975d8095b1802ee2cf40"
+          "sha256": "7af8617de2d520f9aa3cca9326e96d8d3807d2b3dea1bcb705c3d4b064bde9a7"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "ea94768aadc117eb3a6fde968d69e1f93a35898caef9e9c27505f5a42c1da9b2"
+          "sha256": "e0e104ce4c34d23d6e5d7a0940dcbd359f7f615a9ec11d7b73032ca8cf3af3a3"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "474420bb1cee8985dc89b48287e93c735c5e34ac1504f7298cb01e5b87590c20"
+          "sha256": "db74f62f1eb6a485a031f25e07d86c7c287d8e5e67582fb2880c0edfd7b9d0ce"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "05765787ffa1c6b1d617cac8ad0a092204a83edb281726cdb1c6bc80379e837c"
+          "sha256": "b191deac67e80b1002bb0179ec45d87f88bae906a5652aed1217c3733ced48f4"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "33ce3fe07e4df5101512fe8d97d4315bb7680248b8223fe2f77034a3e351306e"
+          "sha256": "2916ebddde7f91eff627d7a79bc8240147884ea51d9578886c4f522f247f9262"
         }
       ]
     }

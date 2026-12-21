@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.259",
-  "notes": "3D view: metals now have a real surface — brushed lines on stainless, aluminium, brass and copper, mill scale on mild steel, rust patches on Corten, zinc crystals on galvanised, orange peel on paint — on sculptures and metalwork. Graphics cards that cannot draw the studio reflections (old Macs with Catalina) no longer show the metal black. No more black specks on the reflective floor.",
+  "latest": "1.3.260",
+  "notes": "Models sent from AutoSculpt Studio now always open: the program reads them itself instead of waiting for a message from macOS that sometimes never arrived.",
   "notes_i18n": {
-    "en": "3D view: metals now have a real surface — brushed lines on stainless, aluminium, brass and copper, mill scale on mild steel, rust patches on Corten, zinc crystals on galvanised, orange peel on paint — on sculptures and metalwork. Graphics cards that cannot draw the studio reflections (old Macs with Catalina) no longer show the metal black. No more black specks on the reflective floor.",
-    "it": "Vista 3D: i metalli ora hanno una superficie vera — satinatura sull'inox, l'alluminio, l'ottone e il rame, calamina sul ferro, chiazze di ruggine sul Corten, cristalli di zinco sul zincato, buccia d'arancia sulla vernice — nelle sculture e nella carpenteria. Sulle schede grafiche che non sanno disegnare i riflessi (Mac vecchi con Catalina) il metallo non viene più nero. Tolti i puntini neri dal pavimento riflettente.",
-    "de": "3D-Ansicht: Metalle haben jetzt eine echte Oberfläche — Schliff auf Edelstahl, Aluminium, Messing und Kupfer, Zunder auf Stahl, Rostflecken auf Corten, Zinkblumen auf verzinktem Stahl, Orangenhaut auf Lack. Auf alten Grafikkarten (Mac mit Catalina) ist das Metall nicht mehr schwarz. Keine schwarzen Punkte mehr auf dem spiegelnden Boden.",
-    "fr": "Vue 3D : les métaux ont maintenant une vraie surface — brossé sur l'inox, l'aluminium, le laiton et le cuivre, calamine sur l'acier, taches de rouille sur le Corten, cristaux de zinc sur le galvanisé, peau d'orange sur la peinture. Sur les cartes graphiques anciennes (Mac avec Catalina) le métal n'est plus noir. Plus de points noirs sur le sol réfléchissant.",
-    "es": "Vista 3D: los metales tienen ahora una superficie real — satinado en inox, aluminio, latón y cobre, calamina en el acero, manchas de óxido en el Corten, cristales de zinc en el galvanizado, piel de naranja en la pintura. En tarjetas gráficas antiguas (Mac con Catalina) el metal ya no sale negro. Sin puntos negros en el suelo reflectante.",
-    "pt": "Vista 3D: os metais têm agora uma superfície real — escovado no inox, alumínio, latão e cobre, carepa no aço, manchas de ferrugem no Corten, cristais de zinco no galvanizado, casca de laranja na pintura. Em placas gráficas antigas (Mac com Catalina) o metal já não fica preto. Sem pontos pretos no chão espelhado.",
-    "ja": "3D表示：金属に本物の表面感が付きました（ステンレス・アルミ・真鍮・銅のヘアライン、鋼の黒皮、コルテンの錆、亜鉛めっきのスパングル、塗装のゆず肌）。古いグラフィック（Catalinaの古いMac）でも金属が黒くなりません。反射する床の黒い点も解消しました。"
+    "en": "Models sent from AutoSculpt Studio now always open: the program reads them itself instead of waiting for a message from macOS that sometimes never arrived.",
+    "it": "I modelli mandati da AutoSculpt Studio ora si aprono sempre: il programma li legge da sé invece di aspettare un messaggio di macOS che a volte non arrivava.",
+    "de": "Von AutoSculpt Studio gesendete Modelle öffnen sich jetzt immer: Das Programm liest sie selbst, statt auf eine Meldung von macOS zu warten, die manchmal nie ankam.",
+    "fr": "Les modèles envoyés par AutoSculpt Studio s'ouvrent maintenant toujours : le programme les lit lui-même au lieu d'attendre un message de macOS qui parfois n'arrivait pas.",
+    "es": "Los modelos enviados desde AutoSculpt Studio ahora se abren siempre: el programa los lee él mismo en lugar de esperar un mensaje de macOS que a veces no llegaba.",
+    "pt": "Os modelos enviados pelo AutoSculpt Studio agora abrem sempre: o programa lê-os sozinho em vez de esperar uma mensagem do macOS que às vezes não chegava.",
+    "ja": "AutoSculpt Studio から送ったモデルが必ず開くようになりました。届かないことがあった macOS のメッセージを待たず、プログラム自身が読み込みます。"
   },
   "history": [
+    {
+      "date": "2026-12-21T08:27:53Z",
+      "version": "1.3.260",
+      "notes": {
+        "en": "Models sent from AutoSculpt Studio now always open: the program reads them itself instead of waiting for a message from macOS that sometimes never arrived.",
+        "it": "I modelli mandati da AutoSculpt Studio ora si aprono sempre: il programma li legge da sé invece di aspettare un messaggio di macOS che a volte non arrivava.",
+        "de": "Von AutoSculpt Studio gesendete Modelle öffnen sich jetzt immer: Das Programm liest sie selbst, statt auf eine Meldung von macOS zu warten, die manchmal nie ankam.",
+        "fr": "Les modèles envoyés par AutoSculpt Studio s'ouvrent maintenant toujours : le programme les lit lui-même au lieu d'attendre un message de macOS qui parfois n'arrivait pas.",
+        "es": "Los modelos enviados desde AutoSculpt Studio ahora se abren siempre: el programa los lee él mismo en lugar de esperar un mensaje de macOS que a veces no llegaba.",
+        "pt": "Os modelos enviados pelo AutoSculpt Studio agora abrem sempre: o programa lê-os sozinho em vez de esperar uma mensagem do macOS que às vezes não chegava.",
+        "ja": "AutoSculpt Studio から送ったモデルが必ず開くようになりました。届かないことがあった macOS のメッセージを待たず、プログラム自身が読み込みます。"
+      }
+    },
     {
       "date": "2026-12-18T13:19:55Z",
       "version": "1.3.259",
@@ -518,38 +531,25 @@
         "pt": "O AutoSculpt 3D agora também funciona em Macs com processador Intel, a partir do macOS 10.15 Catalina: há um instalador próprio na página de downloads.",
         "ja": "AutoSculpt 3D は Intel プロセッサ搭載の Mac（macOS 10.15 Catalina 以降）でも動作するようになりました。ダウンロードページに専用のインストーラーがあります。"
       }
-    },
-    {
-      "date": "2026-12-03T15:46:39Z",
-      "version": "1.3.220",
-      "notes": {
-        "it": "Nuovo strumento «Pesi e tagli veloci» (menu Strumenti): scrivi i pezzi da tagliare e il programma ti dice quante barre comprare, come tagliarle, i chili e il costo, con la scheda di taglio in PDF.",
-        "en": "New tool «Quick weights and cuts» (Tools menu): type the pieces to cut and the program tells you how many bars to buy, how to cut them, the kilograms and the cost, with a cutting sheet in PDF.",
-        "de": "Neues Werkzeug «Gewichte und Zuschnitte schnell» (Menü Werkzeuge): Teile eingeben, und das Programm sagt, wie viele Stangen zu kaufen sind, wie sie zu schneiden sind, Gewicht und Kosten, mit Schneideplan als PDF.",
-        "fr": "Nouvel outil «Poids et coupes rapides» (menu Outils) : saisissez les pièces à couper et le programme indique combien de barres acheter, comment les couper, les kilos et le coût, avec une feuille de coupe en PDF.",
-        "es": "Nueva herramienta «Pesos y cortes rápidos» (menú Herramientas): escribe las piezas a cortar y el programa te dice cuántas barras comprar, cómo cortarlas, los kilos y el coste, con la hoja de corte en PDF.",
-        "pt": "Nova ferramenta «Pesos e cortes rápidos» (menu Ferramentas): escreva as peças a cortar e o programa diz quantas barras comprar, como cortá-las, os quilos e o custo, com a folha de corte em PDF.",
-        "ja": "新しいツール「重量と切断のクイック計算」（ツールメニュー）：切断する部品を入力すると、購入する定尺材の本数、切断方法、重量、費用を表示し、切断表をPDFで出力します。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.259",
+    "version": "1.3.260",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "f2cada694fd2de18b63c1e06ac56f8091bb97eacad0ab17b4b5cb24993f45c67"
+        "sha256": "6968125db9282e06515363d638588f9f5d204d7f68b7fc3bce6808d929150a1c"
       }
     ]
   },
   "app": {
-    "version": "1.3.49",
+    "version": "1.3.50",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "26d4477c59218f89bbca5901da959e86d8400df5db05bd3f339d3cefea752b59"
+        "sha256": "6516a4d95d20e0d37ead50fffe550778493197906843400eee672bc13f282b61"
       }
     ]
   },
@@ -567,7 +567,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/fal/runner.py",
-          "sha256": "7067ca22dd307b169905a214fb136f8f09264884a4a3ab7b7aa125a098f4eb78"
+          "sha256": "1da15e586dfd4c9922fe7ba304e59d75a764a4ba40d8ddf299736382c43d4e65"
         }
       ]
     },
@@ -584,7 +584,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/gemini/runner.py",
-          "sha256": "4a7b97985a1b42a4747169bcb6d16230d47ec87a38b51b60d3482b77fb4c9278"
+          "sha256": "e4fab0df13e3cbd0c24f77df02ea320940b6eb371a21c3f572de486882b15bf6"
         },
         {
           "path": "prompts.json",
@@ -606,7 +606,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/meshy/runner.py",
-          "sha256": "9ef8fe5f78bb3e95bf7ad16bf00f35b9a67ff90d31fa1afe1d1e95e75fd9c4cd"
+          "sha256": "f23cb56a009688d559753a23dc024ef8d3a3cc5d77ac8ffca1e1b4222ad47fc7"
         }
       ]
     },
@@ -623,7 +623,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/tripo/runner.py",
-          "sha256": "c61055935d5dd1e87088a5c622408ff6f486651f2a761c6bd0f5b545bde984b3"
+          "sha256": "797cecc26bf6842a07a99768359cdc6a9930f7a8217cfb6a3e7a327b47cc1def"
         }
       ]
     },
@@ -640,7 +640,7 @@
         {
           "path": "runner.py",
           "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/engines/triposg/runner.py",
-          "sha256": "614113492aedd50538fb37139e44d1b5c9590a002dcd239771e9c630576658be"
+          "sha256": "1a709b624b9042d09bbcf67eb15cff8ec218065081633609446e8cffbc294114"
         }
       ]
     }

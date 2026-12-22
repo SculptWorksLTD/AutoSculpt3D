@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.286",
-  "notes": "The menu bar of the Mac and Windows now shows the new menus (it refused more than ten and kept the old ones).",
+  "latest": "1.3.287",
+  "notes": "The Mac menu bar hides the menus of the other areas and shows the explanations of the commands.",
   "notes_i18n": {
-    "en": "The menu bar of the Mac and Windows now shows the new menus (it refused more than ten and kept the old ones).",
-    "it": "La barra dei menu di Mac e Windows ora mostra i menu nuovi (ne rifiutava più di dieci e teneva quelli vecchi).",
-    "de": "Die Menüleiste von Mac und Windows zeigt jetzt die neuen Menüs (mehr als zehn wurden abgelehnt und die alten blieben).",
-    "fr": "La barre de menus du Mac et de Windows affiche maintenant les nouveaux menus (elle en refusait plus de dix et gardait les anciens).",
-    "es": "La barra de menús de Mac y Windows ahora muestra los menús nuevos (rechazaba más de diez y mantenía los antiguos).",
-    "pt": "A barra de menus do Mac e do Windows agora mostra os menus novos (recusava mais de dez e mantinha os antigos).",
-    "ja": "Mac と Windows のメニューバーに新しいメニューが表示されるようになりました（10 個を超えると受け付けず、古いメニューのままでした）。"
+    "en": "The Mac menu bar hides the menus of the other areas and shows the explanations of the commands.",
+    "it": "La barra dei menu del Mac nasconde i menu delle altre aree e mostra la spiegazione dei comandi.",
+    "de": "Die Menüleiste des Mac blendet die Menüs der anderen Bereiche aus und zeigt die Erklärungen der Befehle.",
+    "fr": "La barre de menus du Mac masque les menus des autres espaces et affiche l'explication des commandes.",
+    "es": "La barra de menús del Mac oculta los menús de las otras áreas y muestra la explicación de los comandos.",
+    "pt": "A barra de menus do Mac oculta os menus das outras áreas e mostra a explicação dos comandos.",
+    "ja": "Mac のメニューバーは他の作業エリアのメニューを隠し、コマンドの説明を表示します。"
   },
   "history": [
+    {
+      "date": "2026-12-22T14:52:24Z",
+      "version": "1.3.287",
+      "notes": {
+        "en": "The Mac menu bar hides the menus of the other areas and shows the explanations of the commands.",
+        "it": "La barra dei menu del Mac nasconde i menu delle altre aree e mostra la spiegazione dei comandi.",
+        "de": "Die Menüleiste des Mac blendet die Menüs der anderen Bereiche aus und zeigt die Erklärungen der Befehle.",
+        "fr": "La barre de menus du Mac masque les menus des autres espaces et affiche l'explication des commandes.",
+        "es": "La barra de menús del Mac oculta los menús de las otras áreas y muestra la explicación de los comandos.",
+        "pt": "A barra de menus do Mac oculta os menus das outras áreas e mostra a explicação dos comandos.",
+        "ja": "Mac のメニューバーは他の作業エリアのメニューを隠し、コマンドの説明を表示します。"
+      }
+    },
     {
       "date": "2026-12-22T14:44:35Z",
       "version": "1.3.286",
@@ -518,38 +531,25 @@
         "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
         "ja": "古い Mac での起動診断をより詳しくしました。"
       }
-    },
-    {
-      "date": "2026-12-17T15:08:40Z",
-      "version": "1.3.246",
-      "notes": {
-        "en": "macOS Catalina: the program now starts (3D view switched on before the page loads).",
-        "it": "macOS Catalina: il programma ora parte (vista 3D attivata prima di caricare la pagina).",
-        "de": "macOS Catalina: Das Programm startet jetzt (3D-Ansicht vor dem Laden der Seite eingeschaltet).",
-        "fr": "macOS Catalina : le programme démarre désormais (vue 3D activée avant le chargement de la page).",
-        "es": "macOS Catalina: el programa ya arranca (vista 3D activada antes de cargar la página).",
-        "pt": "macOS Catalina: o programa agora inicia (vista 3D ativada antes de carregar a página).",
-        "ja": "macOS Catalina：プログラムが起動するようになりました（ページの読み込み前に 3D 表示を有効化）。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.286",
+    "version": "1.3.287",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "6d9bdb2d6b3ea3459a12095abb55d0a25e65d5d0ec90e57ef39a9a29d8538f13"
+        "sha256": "63cb7ee241b5c464529b3275ad60182adf6469ee1864142079d236feb383a5d7"
       }
     ]
   },
   "app": {
-    "version": "1.3.54",
+    "version": "1.3.55",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "b94c29920f4975f32ed299178b9abb882308540209e66c3f66ce6c9eb8b67574"
+        "sha256": "9b0e74ab0e2aad2baa95c259920697f8590f7a74f1b5232293a0154b024756b1"
       }
     ]
   },

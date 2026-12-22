@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.280",
-  "notes": "Ready-made gallery redone for 60 cm sculptures (330 facets, sides of at least 10 mm): opened in AutoSculpt 3D they stay as in the preview.",
+  "latest": "1.3.281",
+  "notes": "Gallery rebuilt: 1169 models kept whole (ears, legs, tails), made one closed solid with about 6000 facets. AutoSculpt 3D reduces them to the facets of the sculpture.",
   "notes_i18n": {
-    "en": "Ready-made gallery redone for 60 cm sculptures (330 facets, sides of at least 10 mm): opened in AutoSculpt 3D they stay as in the preview.",
-    "it": "Galleria di modelli pronti rifatta per sculture da 60 cm (330 facce, lati di almeno 10 mm): aperti in AutoSculpt 3D restano come nell'anteprima.",
-    "de": "Galerie fertiger Modelle für 60-cm-Skulpturen neu gemacht (330 Facetten, Seiten ab 10 mm): in AutoSculpt 3D geöffnet bleiben sie wie in der Vorschau.",
-    "fr": "Galerie de modèles prêts refaite pour des sculptures de 60 cm (330 facettes, côtés d'au moins 10 mm) : ouverts dans AutoSculpt 3D, ils restent comme dans l'aperçu.",
-    "es": "Galería de modelos listos rehecha para esculturas de 60 cm (330 caras, lados de al menos 10 mm): abiertos en AutoSculpt 3D quedan como en la vista previa.",
-    "pt": "Galeria de modelos prontos refeita para esculturas de 60 cm (330 faces, lados de pelo menos 10 mm): abertos no AutoSculpt 3D ficam como na pré-visualização.",
-    "ja": "完成モデルのギャラリーを 60 cm の彫刻用に作り直しました（330 面、辺は 10 mm 以上）：AutoSculpt 3D で開いてもプレビューのままです。"
+    "en": "Gallery rebuilt: 1169 models kept whole (ears, legs, tails), made one closed solid with about 6000 facets. AutoSculpt 3D reduces them to the facets of the sculpture.",
+    "it": "Galleria rifatta: 1169 modelli tenuti interi (orecchie, zampe, code), resi un solido chiuso da circa 6000 facce. Le facce della scultura le fa AutoSculpt 3D quando la prepari.",
+    "de": "Galerie neu erstellt: 1169 Modelle vollständig erhalten (Ohren, Beine, Schwänze), als geschlossener Körper mit etwa 6000 Flächen. AutoSculpt 3D reduziert sie auf die Flächen der Skulptur.",
+    "fr": "Galerie refaite : 1169 modèles gardés entiers (oreilles, pattes, queues), en un solide fermé d'environ 6000 faces. AutoSculpt 3D les réduit aux facettes de la sculpture.",
+    "es": "Galería rehecha: 1169 modelos completos (orejas, patas, colas), un sólido cerrado de unas 6000 caras. AutoSculpt 3D los reduce a las caras de la escultura.",
+    "pt": "Galeria refeita: 1169 modelos inteiros (orelhas, patas, caudas), um sólido fechado de cerca de 6000 faces. O AutoSculpt 3D reduz às faces da escultura.",
+    "ja": "ギャラリーを作り直しました：耳・脚・尾が欠けない1169個のモデルを、約6000面の閉じた立体にしました。彫刻の面数は AutoSculpt 3D が減らします。"
   },
   "history": [
+    {
+      "date": "2026-12-22T08:21:23Z",
+      "version": "1.3.281",
+      "notes": {
+        "en": "Gallery rebuilt: 1169 models kept whole (ears, legs, tails), made one closed solid with about 6000 facets. AutoSculpt 3D reduces them to the facets of the sculpture.",
+        "it": "Galleria rifatta: 1169 modelli tenuti interi (orecchie, zampe, code), resi un solido chiuso da circa 6000 facce. Le facce della scultura le fa AutoSculpt 3D quando la prepari.",
+        "de": "Galerie neu erstellt: 1169 Modelle vollständig erhalten (Ohren, Beine, Schwänze), als geschlossener Körper mit etwa 6000 Flächen. AutoSculpt 3D reduziert sie auf die Flächen der Skulptur.",
+        "fr": "Galerie refaite : 1169 modèles gardés entiers (oreilles, pattes, queues), en un solide fermé d'environ 6000 faces. AutoSculpt 3D les réduit aux facettes de la sculpture.",
+        "es": "Galería rehecha: 1169 modelos completos (orejas, patas, colas), un sólido cerrado de unas 6000 caras. AutoSculpt 3D los reduce a las caras de la escultura.",
+        "pt": "Galeria refeita: 1169 modelos inteiros (orelhas, patas, caudas), um sólido fechado de cerca de 6000 faces. O AutoSculpt 3D reduz às faces da escultura.",
+        "ja": "ギャラリーを作り直しました：耳・脚・尾が欠けない1169個のモデルを、約6000面の閉じた立体にしました。彫刻の面数は AutoSculpt 3D が減らします。"
+      }
+    },
     {
       "date": "2026-12-21T21:14:19Z",
       "version": "1.3.280",
@@ -518,23 +531,10 @@
         "pt": "Se o programa não conseguir iniciar, agora explica o motivo na tela em vez de ficar preto.",
         "ja": "プログラムが起動できない場合、黒い画面のままにせず理由を表示するようになりました。"
       }
-    },
-    {
-      "date": "2026-12-16T19:27:35Z",
-      "version": "1.3.241",
-      "notes": {
-        "en": "New motto: «From idea to reality», now the same as the FerroAcciaio logo kit.",
-        "it": "Nuovo motto: «Dall'idea alla realtà», lo stesso del kit del logo di FerroAcciaio.",
-        "de": "Neues Motto: «Von der Idee zur Wirklichkeit», jetzt wie im Logo-Kit von FerroAcciaio.",
-        "fr": "Nouvelle devise : « De l'idée à la réalité », la même que dans le kit du logo FerroAcciaio.",
-        "es": "Nuevo lema: «De la idea a la realidad», el mismo del kit del logotipo de FerroAcciaio.",
-        "pt": "Novo lema: «Da ideia à realidade», o mesmo do kit do logotipo da FerroAcciaio.",
-        "ja": "新しいモットー：「アイデアを現実に」。FerroAcciaioのロゴキットと同じです。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.280",
+    "version": "1.3.281",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "9d6ad402b30e26b6665db5265590884f599003f9835a2fac6e7d173206f152f6"
+        "sha256": "55094fd14985ddb01d3eae144af70b748f0b8a9096c5014f961fe804b6683e63"
       }
     ]
   },

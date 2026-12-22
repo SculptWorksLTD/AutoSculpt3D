@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.287",
-  "notes": "The Mac menu bar hides the menus of the other areas and shows the explanations of the commands.",
+  "latest": "1.3.288",
+  "notes": "Model gallery redone: low poly models keep their flat faces (no more stair-step stripes); 1,100 models.",
   "notes_i18n": {
-    "en": "The Mac menu bar hides the menus of the other areas and shows the explanations of the commands.",
-    "it": "La barra dei menu del Mac nasconde i menu delle altre aree e mostra la spiegazione dei comandi.",
-    "de": "Die Menüleiste des Mac blendet die Menüs der anderen Bereiche aus und zeigt die Erklärungen der Befehle.",
-    "fr": "La barre de menus du Mac masque les menus des autres espaces et affiche l'explication des commandes.",
-    "es": "La barra de menús del Mac oculta los menús de las otras áreas y muestra la explicación de los comandos.",
-    "pt": "A barra de menus do Mac oculta os menus das outras áreas e mostra a explicação dos comandos.",
-    "ja": "Mac のメニューバーは他の作業エリアのメニューを隠し、コマンドの説明を表示します。"
+    "en": "Model gallery redone: low poly models keep their flat faces (no more stair-step stripes); 1,100 models.",
+    "it": "Galleria dei modelli rifatta: i modelli low poly tengono le loro facce piatte (niente più striscette a gradini); 1.100 modelli.",
+    "de": "Modellgalerie neu erstellt: Low-Poly-Modelle behalten ihre flachen Flächen (keine Treppenstreifen mehr); 1.100 Modelle.",
+    "fr": "Galerie de modèles refaite : les modèles low poly gardent leurs faces planes (plus de rayures en escalier) ; 1 100 modèles.",
+    "es": "Galería de modelos rehecha: los modelos low poly conservan sus caras planas (sin rayitas escalonadas); 1.100 modelos.",
+    "pt": "Galeria de modelos refeita: os modelos low poly mantêm as faces planas (sem listrinhas em degraus); 1.100 modelos.",
+    "ja": "モデルギャラリーを作り直しました。ローポリモデルは平らな面を保ちます（階段状の縞はなし）。1,100 モデル。"
   },
   "history": [
+    {
+      "date": "2026-12-22T15:54:03Z",
+      "version": "1.3.288",
+      "notes": {
+        "en": "Model gallery redone: low poly models keep their flat faces (no more stair-step stripes); 1,100 models.",
+        "it": "Galleria dei modelli rifatta: i modelli low poly tengono le loro facce piatte (niente più striscette a gradini); 1.100 modelli.",
+        "de": "Modellgalerie neu erstellt: Low-Poly-Modelle behalten ihre flachen Flächen (keine Treppenstreifen mehr); 1.100 Modelle.",
+        "fr": "Galerie de modèles refaite : les modèles low poly gardent leurs faces planes (plus de rayures en escalier) ; 1 100 modèles.",
+        "es": "Galería de modelos rehecha: los modelos low poly conservan sus caras planas (sin rayitas escalonadas); 1.100 modelos.",
+        "pt": "Galeria de modelos refeita: os modelos low poly mantêm as faces planas (sem listrinhas em degraus); 1.100 modelos.",
+        "ja": "モデルギャラリーを作り直しました。ローポリモデルは平らな面を保ちます（階段状の縞はなし）。1,100 モデル。"
+      }
+    },
     {
       "date": "2026-12-22T14:52:24Z",
       "version": "1.3.287",
@@ -518,23 +531,10 @@
         "pt": "Um clique fora de uma janela que abre no início (novidades, dados da empresa, tour guiado) agora a fecha: o programa não parece mais travado.",
         "ja": "起動時に開くウィンドウ（新機能、会社情報、ガイドツアー）の外をクリックすると閉じるようになりました。プログラムが止まったように見えることはもうありません。"
       }
-    },
-    {
-      "date": "2026-12-17T15:28:25Z",
-      "version": "1.3.247",
-      "notes": {
-        "en": "More detailed start-up diagnostics for older Macs.",
-        "it": "Diagnosi dell'avvio più dettagliata per i Mac più vecchi.",
-        "de": "Genauere Startdiagnose für ältere Macs.",
-        "fr": "Diagnostic du démarrage plus détaillé pour les Mac plus anciens.",
-        "es": "Diagnóstico del arranque más detallado para los Mac más antiguos.",
-        "pt": "Diagnóstico de inicialização mais detalhado para Macs mais antigos.",
-        "ja": "古い Mac での起動診断をより詳しくしました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.287",
+    "version": "1.3.288",
     "files": [
       {
         "path": "AutoSculpt3D.html",
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "9b0e74ab0e2aad2baa95c259920697f8590f7a74f1b5232293a0154b024756b1"
+        "sha256": "4cd399a3707e1877f0443abc4d0316e9a23f27efef8dc0f8d171abad6cf029a2"
       }
     ]
   },

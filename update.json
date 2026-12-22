@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.283",
-  "notes": "The faces follow the size of the sculpture: if you choose more or fewer by hand, a new size keeps the same share; the quote at other sizes uses the right faces for each size.",
+  "latest": "1.3.284",
+  "notes": "Bend lines: dashes of 3 mm with 3 mm bridges; small bends are only engraved (up to 15° at 1 mm, 10° at 1.5, 5° at 2, adjustable; long bends always cut); the test sample has plates to try it. Sculptures stand on their own: a head or bust gets a flat bottom wide enough. Flat back for the wall: the side without the face is cut, even if the model is turned; depth also in millimetres.",
   "notes_i18n": {
-    "en": "The faces follow the size of the sculpture: if you choose more or fewer by hand, a new size keeps the same share; the quote at other sizes uses the right faces for each size.",
-    "it": "Le facce seguono la misura della scultura: se le scegli tu, più o meno, cambiando misura resta la stessa proporzione; anche il preventivo a più misure usa le facce giuste per ogni misura.",
-    "de": "Die Flächen folgen der Größe der Skulptur: wählst du mehr oder weniger, bleibt bei einer neuen Größe derselbe Anteil; auch das Angebot in mehreren Größen nutzt für jede Größe die passenden Flächen.",
-    "fr": "Les faces suivent la taille de la sculpture : si tu en choisis plus ou moins, une nouvelle taille garde la même proportion ; le devis en plusieurs tailles utilise les bonnes faces pour chaque taille.",
-    "es": "Las caras siguen la medida de la escultura: si eliges más o menos, al cambiar la medida se mantiene la misma proporción; el presupuesto en varias medidas usa las caras adecuadas para cada una.",
-    "pt": "As faces acompanham o tamanho da escultura: se você escolher mais ou menos, um novo tamanho mantém a mesma proporção; o orçamento em vários tamanhos usa as faces certas para cada um.",
-    "ja": "面の数は彫刻のサイズに合わせて変わります。手で増減した場合もサイズを変えると同じ割合が保たれ、複数サイズの見積もりも各サイズに合った面の数を使います。"
+    "en": "Bend lines: dashes of 3 mm with 3 mm bridges; small bends are only engraved (up to 15° at 1 mm, 10° at 1.5, 5° at 2, adjustable; long bends always cut); the test sample has plates to try it. Sculptures stand on their own: a head or bust gets a flat bottom wide enough. Flat back for the wall: the side without the face is cut, even if the model is turned; depth also in millimetres.",
+    "it": "Linee di piega: tagli da 3 mm con ponticelli da 3 mm; le pieghe piccole sono solo incise (fino a 15° con 1 mm, 10° con 1,5, 5° con 2, regolabile; le pieghe lunghe sempre tagliate); il campione di prova ha le piastrine per provarlo. Le sculture stanno in piedi da sole: una testa o un busto ha il fondo piatto abbastanza largo. Retro piatto da parete: si taglia il lato senza il viso anche se il modello è girato; profondità anche in millimetri.",
+    "de": "Biegelinien: Schnitte von 3 mm mit 3-mm-Stegen; kleine Biegungen werden nur graviert (bis 15° bei 1 mm, 10° bei 1,5, 5° bei 2, einstellbar; lange Biegungen immer geschnitten); das Testmuster hat Plättchen zum Ausprobieren. Skulpturen stehen von selbst: ein Kopf oder eine Büste bekommt einen ausreichend breiten flachen Boden. Flache Rückseite für die Wand: Die Seite ohne Gesicht wird abgeschnitten, auch wenn das Modell gedreht ist; Tiefe auch in Millimetern.",
+    "fr": "Lignes de pli : découpes de 3 mm avec ponts de 3 mm ; les petits plis sont seulement gravés (jusqu'à 15° à 1 mm, 10° à 1,5, 5° à 2, réglable ; les plis longs toujours découpés) ; l'échantillon d'essai a des plaquettes pour le tester. Les sculptures tiennent debout seules : une tête ou un buste reçoit un dessous plat assez large. Dos plat pour le mur : le côté sans le visage est coupé même si le modèle est tourné ; profondeur aussi en millimètres.",
+    "es": "Líneas de pliegue: cortes de 3 mm con puentes de 3 mm; los pliegues pequeños solo se graban (hasta 15° con 1 mm, 10° con 1,5, 5° con 2, ajustable; los pliegues largos siempre cortados); la muestra de prueba tiene placas para probarlo. Las esculturas se sostienen solas: una cabeza o un busto recibe un fondo plano bastante ancho. Parte trasera plana para la pared: se corta el lado sin la cara aunque el modelo esté girado; profundidad también en milímetros.",
+    "pt": "Linhas de dobra: cortes de 3 mm com pontes de 3 mm; dobras pequenas são apenas gravadas (até 15° com 1 mm, 10° com 1,5, 5° com 2, ajustável; dobras longas sempre cortadas); a amostra de teste tem placas para experimentar. As esculturas ficam de pé sozinhas: uma cabeça ou um busto recebe um fundo plano largo o bastante. Fundo plano para a parede: corta-se o lado sem o rosto mesmo com o modelo virado; profundidade também em milímetros.",
+    "ja": "折り線：3 mmの切り込みと3 mmのブリッジ。小さな折り目は刻印のみ（1 mmで15°、1.5 mmで10°、2 mmで5°まで、調整可能。長い折り目は常に切り込み）。テストサンプルに試し用のプレートがあります。彫刻は単独で立ちます。頭部や胸像には十分な幅の平らな底がつきます。壁掛け用の平らな背面：モデルの向きに関係なく顔のない側を切り落とします。奥行きはミリメートルでも指定できます。"
   },
   "history": [
+    {
+      "date": "2026-12-22T12:34:41Z",
+      "version": "1.3.284",
+      "notes": {
+        "en": "Bend lines: dashes of 3 mm with 3 mm bridges; small bends are only engraved (up to 15° at 1 mm, 10° at 1.5, 5° at 2, adjustable; long bends always cut); the test sample has plates to try it. Sculptures stand on their own: a head or bust gets a flat bottom wide enough. Flat back for the wall: the side without the face is cut, even if the model is turned; depth also in millimetres.",
+        "it": "Linee di piega: tagli da 3 mm con ponticelli da 3 mm; le pieghe piccole sono solo incise (fino a 15° con 1 mm, 10° con 1,5, 5° con 2, regolabile; le pieghe lunghe sempre tagliate); il campione di prova ha le piastrine per provarlo. Le sculture stanno in piedi da sole: una testa o un busto ha il fondo piatto abbastanza largo. Retro piatto da parete: si taglia il lato senza il viso anche se il modello è girato; profondità anche in millimetri.",
+        "de": "Biegelinien: Schnitte von 3 mm mit 3-mm-Stegen; kleine Biegungen werden nur graviert (bis 15° bei 1 mm, 10° bei 1,5, 5° bei 2, einstellbar; lange Biegungen immer geschnitten); das Testmuster hat Plättchen zum Ausprobieren. Skulpturen stehen von selbst: ein Kopf oder eine Büste bekommt einen ausreichend breiten flachen Boden. Flache Rückseite für die Wand: Die Seite ohne Gesicht wird abgeschnitten, auch wenn das Modell gedreht ist; Tiefe auch in Millimetern.",
+        "fr": "Lignes de pli : découpes de 3 mm avec ponts de 3 mm ; les petits plis sont seulement gravés (jusqu'à 15° à 1 mm, 10° à 1,5, 5° à 2, réglable ; les plis longs toujours découpés) ; l'échantillon d'essai a des plaquettes pour le tester. Les sculptures tiennent debout seules : une tête ou un buste reçoit un dessous plat assez large. Dos plat pour le mur : le côté sans le visage est coupé même si le modèle est tourné ; profondeur aussi en millimètres.",
+        "es": "Líneas de pliegue: cortes de 3 mm con puentes de 3 mm; los pliegues pequeños solo se graban (hasta 15° con 1 mm, 10° con 1,5, 5° con 2, ajustable; los pliegues largos siempre cortados); la muestra de prueba tiene placas para probarlo. Las esculturas se sostienen solas: una cabeza o un busto recibe un fondo plano bastante ancho. Parte trasera plana para la pared: se corta el lado sin la cara aunque el modelo esté girado; profundidad también en milímetros.",
+        "pt": "Linhas de dobra: cortes de 3 mm com pontes de 3 mm; dobras pequenas são apenas gravadas (até 15° com 1 mm, 10° com 1,5, 5° com 2, ajustável; dobras longas sempre cortadas); a amostra de teste tem placas para experimentar. As esculturas ficam de pé sozinhas: uma cabeça ou um busto recebe um fundo plano largo o bastante. Fundo plano para a parede: corta-se o lado sem o rosto mesmo com o modelo virado; profundidade também em milímetros.",
+        "ja": "折り線：3 mmの切り込みと3 mmのブリッジ。小さな折り目は刻印のみ（1 mmで15°、1.5 mmで10°、2 mmで5°まで、調整可能。長い折り目は常に切り込み）。テストサンプルに試し用のプレートがあります。彫刻は単独で立ちます。頭部や胸像には十分な幅の平らな底がつきます。壁掛け用の平らな背面：モデルの向きに関係なく顔のない側を切り落とします。奥行きはミリメートルでも指定できます。"
+      }
+    },
     {
       "date": "2026-12-22T11:06:37Z",
       "version": "1.3.283",
@@ -518,28 +531,15 @@
         "pt": "Corrige a janela preta no macOS Catalina.",
         "ja": "macOS Catalina でウィンドウが黒いままになる問題を修正しました。"
       }
-    },
-    {
-      "date": "2026-12-17T14:13:54Z",
-      "version": "1.3.243",
-      "notes": {
-        "en": "Better start-up diagnostics for older Macs (macOS Catalina).",
-        "it": "Diagnosi dell'avvio migliorata per i Mac più vecchi (macOS Catalina).",
-        "de": "Bessere Startdiagnose für ältere Macs (macOS Catalina).",
-        "fr": "Meilleur diagnostic du démarrage sur les Mac plus anciens (macOS Catalina).",
-        "es": "Mejor diagnóstico del arranque en los Mac más antiguos (macOS Catalina).",
-        "pt": "Diagnóstico de inicialização melhorado para Macs mais antigos (macOS Catalina).",
-        "ja": "古い Mac（macOS Catalina）での起動診断を改善しました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.283",
+    "version": "1.3.284",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "2c4d8947a9d955e530bb5cb298ae84d89adc6867798ee257e56c617f6d7464cc"
+        "sha256": "aaa986665738069a645ca95e73e361c8bd798cd157ba82a1ce91d20504cbcc1a"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "ea263b22dc4b1e84b4d1741e253a048b13527d457dce0db993a4ad3fe1b61ba5"
+        "sha256": "2d2ad6ec79fcfb30ca2aaa8f3e591b42cba91f0d73c37489b4a3edd4f07cd030"
       }
     ]
   },

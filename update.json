@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.281",
-  "notes": "Gallery rebuilt: 1169 models kept whole (ears, legs, tails), made one closed solid with about 6000 facets. AutoSculpt 3D reduces them to the facets of the sculpture.",
+  "latest": "1.3.282",
+  "notes": "Gallery rebuilt: 1095 clean models, with no bases or ground under them; models that lost parts when the base was removed were dropped. New «Realism» bar in place of «Even facets» and «Small details» (75% for every new project). «Three proposals side by side» are now: already good, more detailed, very detailed.",
   "notes_i18n": {
-    "en": "Gallery rebuilt: 1169 models kept whole (ears, legs, tails), made one closed solid with about 6000 facets. AutoSculpt 3D reduces them to the facets of the sculpture.",
-    "it": "Galleria rifatta: 1169 modelli tenuti interi (orecchie, zampe, code), resi un solido chiuso da circa 6000 facce. Le facce della scultura le fa AutoSculpt 3D quando la prepari.",
-    "de": "Galerie neu erstellt: 1169 Modelle vollständig erhalten (Ohren, Beine, Schwänze), als geschlossener Körper mit etwa 6000 Flächen. AutoSculpt 3D reduziert sie auf die Flächen der Skulptur.",
-    "fr": "Galerie refaite : 1169 modèles gardés entiers (oreilles, pattes, queues), en un solide fermé d'environ 6000 faces. AutoSculpt 3D les réduit aux facettes de la sculpture.",
-    "es": "Galería rehecha: 1169 modelos completos (orejas, patas, colas), un sólido cerrado de unas 6000 caras. AutoSculpt 3D los reduce a las caras de la escultura.",
-    "pt": "Galeria refeita: 1169 modelos inteiros (orelhas, patas, caudas), um sólido fechado de cerca de 6000 faces. O AutoSculpt 3D reduz às faces da escultura.",
-    "ja": "ギャラリーを作り直しました：耳・脚・尾が欠けない1169個のモデルを、約6000面の閉じた立体にしました。彫刻の面数は AutoSculpt 3D が減らします。"
+    "it": "Galleria rifatta: 1095 modelli puliti, senza basi né terreno sotto; quelli che perdevano parti togliendo la base sono stati scartati. Nuova barra «Realismo» al posto di «Faccette regolari» e «Piccoli dettagli» (75% per ogni progetto nuovo). «Tre proposte affiancate» ora sono: già bella, più dettagliata, molto dettagliata.",
+    "en": "Gallery rebuilt: 1095 clean models, with no bases or ground under them; models that lost parts when the base was removed were dropped. New «Realism» bar in place of «Even facets» and «Small details» (75% for every new project). «Three proposals side by side» are now: already good, more detailed, very detailed.",
+    "de": "Galerie neu: 1095 saubere Modelle ohne Sockel und Boden; Modelle, die beim Entfernen des Sockels Teile verloren, wurden entfernt. Neuer Regler «Realismus» statt «Gleichmäßige Facetten» und «Kleine Details» (75 % für jedes neue Projekt). «Drei Vorschläge nebeneinander»: schon gut, detaillierter, sehr detailliert.",
+    "fr": "Galerie refaite : 1095 modèles propres, sans socle ni sol ; ceux qui perdaient des parties en retirant le socle ont été écartés. Nouvelle barre « Réalisme » à la place de « Facettes régulières » et « Petits détails » (75 % pour chaque nouveau projet). « Trois propositions côte à côte » : déjà belle, plus détaillée, très détaillée.",
+    "es": "Galería rehecha: 1095 modelos limpios, sin bases ni terreno debajo; se descartaron los que perdían partes al quitar la base. Nueva barra «Realismo» en lugar de «Facetas regulares» y «Detalles pequeños» (75% en cada proyecto nuevo). «Tres propuestas lado a lado»: ya bonita, más detallada, muy detallada.",
+    "pt": "Galeria refeita: 1095 modelos limpos, sem bases nem terreno; os que perdiam partes ao tirar a base foram descartados. Nova barra «Realismo» no lugar de «Facetas regulares» e «Pequenos detalhes» (75% em cada projeto novo). «Três propostas lado a lado»: já bonita, mais detalhada, muito detalhada.",
+    "ja": "ギャラリーを作り直しました：台座や地面のない1095のモデル。台座を外すと部分が欠けるモデルは除外しました。「均一なファセット」と「細部」の代わりに新しい「リアルさ」バー（新しいプロジェクトは75%）。「3つの提案」は、そのままで良い・より詳細・とても詳細になりました。"
   },
   "history": [
+    {
+      "date": "2026-12-22T09:45:53Z",
+      "version": "1.3.282",
+      "notes": {
+        "it": "Galleria rifatta: 1095 modelli puliti, senza basi né terreno sotto; quelli che perdevano parti togliendo la base sono stati scartati. Nuova barra «Realismo» al posto di «Faccette regolari» e «Piccoli dettagli» (75% per ogni progetto nuovo). «Tre proposte affiancate» ora sono: già bella, più dettagliata, molto dettagliata.",
+        "en": "Gallery rebuilt: 1095 clean models, with no bases or ground under them; models that lost parts when the base was removed were dropped. New «Realism» bar in place of «Even facets» and «Small details» (75% for every new project). «Three proposals side by side» are now: already good, more detailed, very detailed.",
+        "de": "Galerie neu: 1095 saubere Modelle ohne Sockel und Boden; Modelle, die beim Entfernen des Sockels Teile verloren, wurden entfernt. Neuer Regler «Realismus» statt «Gleichmäßige Facetten» und «Kleine Details» (75 % für jedes neue Projekt). «Drei Vorschläge nebeneinander»: schon gut, detaillierter, sehr detailliert.",
+        "fr": "Galerie refaite : 1095 modèles propres, sans socle ni sol ; ceux qui perdaient des parties en retirant le socle ont été écartés. Nouvelle barre « Réalisme » à la place de « Facettes régulières » et « Petits détails » (75 % pour chaque nouveau projet). « Trois propositions côte à côte » : déjà belle, plus détaillée, très détaillée.",
+        "es": "Galería rehecha: 1095 modelos limpios, sin bases ni terreno debajo; se descartaron los que perdían partes al quitar la base. Nueva barra «Realismo» en lugar de «Facetas regulares» y «Detalles pequeños» (75% en cada proyecto nuevo). «Tres propuestas lado a lado»: ya bonita, más detallada, muy detallada.",
+        "pt": "Galeria refeita: 1095 modelos limpos, sem bases nem terreno; os que perdiam partes ao tirar a base foram descartados. Nova barra «Realismo» no lugar de «Facetas regulares» e «Pequenos detalhes» (75% em cada projeto novo). «Três propostas lado a lado»: já bonita, mais detalhada, muito detalhada.",
+        "ja": "ギャラリーを作り直しました：台座や地面のない1095のモデル。台座を外すと部分が欠けるモデルは除外しました。「均一なファセット」と「細部」の代わりに新しい「リアルさ」バー（新しいプロジェクトは75%）。「3つの提案」は、そのままで良い・より詳細・とても詳細になりました。"
+      }
+    },
     {
       "date": "2026-12-22T08:21:23Z",
       "version": "1.3.281",
@@ -518,28 +531,15 @@
         "pt": "Se o programa não conseguir iniciar, agora explica o motivo na tela em vez de ficar preto.",
         "ja": "プログラムが起動できない場合、黒い画面のままにせず理由を表示するようになりました。"
       }
-    },
-    {
-      "date": "2026-12-17T13:59:44Z",
-      "version": "1.3.241",
-      "notes": {
-        "en": "If the program cannot start, it now explains why on screen instead of showing a black window.",
-        "it": "Se il programma non riesce a partire, ora spiega il motivo sullo schermo invece di restare nero.",
-        "de": "Wenn das Programm nicht starten kann, zeigt es jetzt den Grund an statt eines schwarzen Fensters.",
-        "fr": "Si le programme ne peut pas démarrer, il en affiche maintenant la raison au lieu d'une fenêtre noire.",
-        "es": "Si el programa no puede iniciarse, ahora explica el motivo en pantalla en lugar de quedarse en negro.",
-        "pt": "Se o programa não conseguir iniciar, agora explica o motivo na tela em vez de ficar preto.",
-        "ja": "プログラムが起動できない場合、黒い画面のままにせず理由を表示するようになりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.281",
+    "version": "1.3.282",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "e9e633168b3c61f4e0f9917b6525c68e8e1edd8e1e02b2869ba70a36945a5fc4"
+        "sha256": "9df5fadca26386b659444474df20322c8fd9aa872d12e1a8d5e90ed0f07c53d3"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "55094fd14985ddb01d3eae144af70b748f0b8a9096c5014f961fe804b6683e63"
+        "sha256": "8cfae59c4af977a204a199b81d8bf9b90e39e8afb8f3ece722e4466384be6b04"
       }
     ]
   },

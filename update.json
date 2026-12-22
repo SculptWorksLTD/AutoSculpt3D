@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.282",
-  "notes": "Gallery rebuilt: 1095 clean models, with no bases or ground under them; models that lost parts when the base was removed were dropped. New «Realism» bar in place of «Even facets» and «Small details» (75% for every new project). «Three proposals side by side» are now: already good, more detailed, very detailed.",
+  "latest": "1.3.283",
+  "notes": "The faces follow the size of the sculpture: if you choose more or fewer by hand, a new size keeps the same share; the quote at other sizes uses the right faces for each size.",
   "notes_i18n": {
-    "it": "Galleria rifatta: 1095 modelli puliti, senza basi né terreno sotto; quelli che perdevano parti togliendo la base sono stati scartati. Nuova barra «Realismo» al posto di «Faccette regolari» e «Piccoli dettagli» (75% per ogni progetto nuovo). «Tre proposte affiancate» ora sono: già bella, più dettagliata, molto dettagliata.",
-    "en": "Gallery rebuilt: 1095 clean models, with no bases or ground under them; models that lost parts when the base was removed were dropped. New «Realism» bar in place of «Even facets» and «Small details» (75% for every new project). «Three proposals side by side» are now: already good, more detailed, very detailed.",
-    "de": "Galerie neu: 1095 saubere Modelle ohne Sockel und Boden; Modelle, die beim Entfernen des Sockels Teile verloren, wurden entfernt. Neuer Regler «Realismus» statt «Gleichmäßige Facetten» und «Kleine Details» (75 % für jedes neue Projekt). «Drei Vorschläge nebeneinander»: schon gut, detaillierter, sehr detailliert.",
-    "fr": "Galerie refaite : 1095 modèles propres, sans socle ni sol ; ceux qui perdaient des parties en retirant le socle ont été écartés. Nouvelle barre « Réalisme » à la place de « Facettes régulières » et « Petits détails » (75 % pour chaque nouveau projet). « Trois propositions côte à côte » : déjà belle, plus détaillée, très détaillée.",
-    "es": "Galería rehecha: 1095 modelos limpios, sin bases ni terreno debajo; se descartaron los que perdían partes al quitar la base. Nueva barra «Realismo» en lugar de «Facetas regulares» y «Detalles pequeños» (75% en cada proyecto nuevo). «Tres propuestas lado a lado»: ya bonita, más detallada, muy detallada.",
-    "pt": "Galeria refeita: 1095 modelos limpos, sem bases nem terreno; os que perdiam partes ao tirar a base foram descartados. Nova barra «Realismo» no lugar de «Facetas regulares» e «Pequenos detalhes» (75% em cada projeto novo). «Três propostas lado a lado»: já bonita, mais detalhada, muito detalhada.",
-    "ja": "ギャラリーを作り直しました：台座や地面のない1095のモデル。台座を外すと部分が欠けるモデルは除外しました。「均一なファセット」と「細部」の代わりに新しい「リアルさ」バー（新しいプロジェクトは75%）。「3つの提案」は、そのままで良い・より詳細・とても詳細になりました。"
+    "en": "The faces follow the size of the sculpture: if you choose more or fewer by hand, a new size keeps the same share; the quote at other sizes uses the right faces for each size.",
+    "it": "Le facce seguono la misura della scultura: se le scegli tu, più o meno, cambiando misura resta la stessa proporzione; anche il preventivo a più misure usa le facce giuste per ogni misura.",
+    "de": "Die Flächen folgen der Größe der Skulptur: wählst du mehr oder weniger, bleibt bei einer neuen Größe derselbe Anteil; auch das Angebot in mehreren Größen nutzt für jede Größe die passenden Flächen.",
+    "fr": "Les faces suivent la taille de la sculpture : si tu en choisis plus ou moins, une nouvelle taille garde la même proportion ; le devis en plusieurs tailles utilise les bonnes faces pour chaque taille.",
+    "es": "Las caras siguen la medida de la escultura: si eliges más o menos, al cambiar la medida se mantiene la misma proporción; el presupuesto en varias medidas usa las caras adecuadas para cada una.",
+    "pt": "As faces acompanham o tamanho da escultura: se você escolher mais ou menos, um novo tamanho mantém a mesma proporção; o orçamento em vários tamanhos usa as faces certas para cada um.",
+    "ja": "面の数は彫刻のサイズに合わせて変わります。手で増減した場合もサイズを変えると同じ割合が保たれ、複数サイズの見積もりも各サイズに合った面の数を使います。"
   },
   "history": [
+    {
+      "date": "2026-12-22T11:06:37Z",
+      "version": "1.3.283",
+      "notes": {
+        "en": "The faces follow the size of the sculpture: if you choose more or fewer by hand, a new size keeps the same share; the quote at other sizes uses the right faces for each size.",
+        "it": "Le facce seguono la misura della scultura: se le scegli tu, più o meno, cambiando misura resta la stessa proporzione; anche il preventivo a più misure usa le facce giuste per ogni misura.",
+        "de": "Die Flächen folgen der Größe der Skulptur: wählst du mehr oder weniger, bleibt bei einer neuen Größe derselbe Anteil; auch das Angebot in mehreren Größen nutzt für jede Größe die passenden Flächen.",
+        "fr": "Les faces suivent la taille de la sculpture : si tu en choisis plus ou moins, une nouvelle taille garde la même proportion ; le devis en plusieurs tailles utilise les bonnes faces pour chaque taille.",
+        "es": "Las caras siguen la medida de la escultura: si eliges más o menos, al cambiar la medida se mantiene la misma proporción; el presupuesto en varias medidas usa las caras adecuadas para cada una.",
+        "pt": "As faces acompanham o tamanho da escultura: se você escolher mais ou menos, um novo tamanho mantém a mesma proporção; o orçamento em vários tamanhos usa as faces certas para cada um.",
+        "ja": "面の数は彫刻のサイズに合わせて変わります。手で増減した場合もサイズを変えると同じ割合が保たれ、複数サイズの見積もりも各サイズに合った面の数を使います。"
+      }
+    },
     {
       "date": "2026-12-22T09:45:53Z",
       "version": "1.3.282",
@@ -518,28 +531,15 @@
         "pt": "Diagnóstico de inicialização melhorado para Macs mais antigos (macOS Catalina).",
         "ja": "古い Mac（macOS Catalina）での起動診断を改善しました。"
       }
-    },
-    {
-      "date": "2026-12-17T14:02:05Z",
-      "version": "1.3.242",
-      "notes": {
-        "en": "If the program cannot start, it now explains why on screen instead of showing a black window.",
-        "it": "Se il programma non riesce a partire, ora spiega il motivo sullo schermo invece di restare nero.",
-        "de": "Wenn das Programm nicht starten kann, zeigt es jetzt den Grund an statt eines schwarzen Fensters.",
-        "fr": "Si le programme ne peut pas démarrer, il en affiche maintenant la raison au lieu d'une fenêtre noire.",
-        "es": "Si el programa no puede iniciarse, ahora explica el motivo en pantalla en lugar de quedarse en negro.",
-        "pt": "Se o programa não conseguir iniciar, agora explica o motivo na tela em vez de ficar preto.",
-        "ja": "プログラムが起動できない場合、黒い画面のままにせず理由を表示するようになりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.282",
+    "version": "1.3.283",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "9df5fadca26386b659444474df20322c8fd9aa872d12e1a8d5e90ed0f07c53d3"
+        "sha256": "2c4d8947a9d955e530bb5cb298ae84d89adc6867798ee257e56c617f6d7464cc"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "8cfae59c4af977a204a199b81d8bf9b90e39e8afb8f3ece722e4466384be6b04"
+        "sha256": "ea263b22dc4b1e84b4d1741e253a048b13527d457dce0db993a4ad3fe1b61ba5"
       }
     ]
   },

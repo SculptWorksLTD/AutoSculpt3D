@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.285",
-  "notes": "Clearer menus: only the commands of the work you have open, with a short explanation on each. New simple interface for beginners (View → Simple interface), a line under every section that says what it is for, and Help → Workshop words explained. The sculpture panel follows the work in four stages. The 360° video no longer changes size while recording.",
+  "latest": "1.3.286",
+  "notes": "The menu bar of the Mac and Windows now shows the new menus (it refused more than ten and kept the old ones).",
   "notes_i18n": {
-    "en": "Clearer menus: only the commands of the work you have open, with a short explanation on each. New simple interface for beginners (View → Simple interface), a line under every section that says what it is for, and Help → Workshop words explained. The sculpture panel follows the work in four stages. The 360° video no longer changes size while recording.",
-    "it": "Menu più chiari: solo i comandi del lavoro aperto, con una breve spiegazione su ognuno. Nuova interfaccia semplice per chi inizia (Visualizza → Interfaccia semplice), una riga sotto ogni sezione che dice a cosa serve e Aiuto → Le parole dell'officina spiegate. Il pannello delle sculture segue il lavoro in quattro tappe. Il video a 360° non cambia più misura durante la registrazione.",
-    "de": "Übersichtlichere Menüs: nur die Befehle der offenen Arbeit, jeweils mit kurzer Erklärung. Neue einfache Oberfläche für Einsteiger (Ansicht → Einfache Oberfläche), eine Zeile unter jedem Abschnitt, die sagt, wofür er ist, und Hilfe → Werkstattwörter erklärt. Der Skulpturen-Bereich folgt der Arbeit in vier Schritten. Das 360°-Video ändert beim Aufnehmen nicht mehr die Größe.",
-    "fr": "Menus plus clairs : seulement les commandes du travail ouvert, avec une courte explication. Nouvelle interface simple pour débuter (Affichage → Interface simple), une ligne sous chaque section qui dit à quoi elle sert et Aide → Les mots de l'atelier expliqués. Le panneau des sculptures suit le travail en quatre étapes. La vidéo à 360° ne change plus de taille pendant l'enregistrement.",
-    "es": "Menús más claros: solo los comandos del trabajo abierto, con una breve explicación en cada uno. Nueva interfaz sencilla para principiantes (Ver → Interfaz sencilla), una línea bajo cada sección que dice para qué sirve y Ayuda → Las palabras del taller explicadas. El panel de las esculturas sigue el trabajo en cuatro etapas. El vídeo de 360° ya no cambia de tamaño al grabar.",
-    "pt": "Menus mais claros: só os comandos do trabalho aberto, com uma breve explicação em cada um. Nova interface simples para iniciantes (Exibir → Interface simples), uma linha sob cada seção que diz para que serve e Ajuda → As palavras da oficina explicadas. O painel das esculturas segue o trabalho em quatro etapas. O vídeo de 360° não muda mais de tamanho durante a gravação.",
-    "ja": "メニューを整理：開いている作業のコマンドだけを短い説明つきで表示します。初心者向けの新しいシンプル表示（表示 → シンプル表示）、各セクションの用途を示す一行、ヘルプ →「工場用語の説明」を追加。彫刻のパネルは4段階で作業を進めます。360°動画の録画中にサイズが変わる問題を修正しました。"
+    "en": "The menu bar of the Mac and Windows now shows the new menus (it refused more than ten and kept the old ones).",
+    "it": "La barra dei menu di Mac e Windows ora mostra i menu nuovi (ne rifiutava più di dieci e teneva quelli vecchi).",
+    "de": "Die Menüleiste von Mac und Windows zeigt jetzt die neuen Menüs (mehr als zehn wurden abgelehnt und die alten blieben).",
+    "fr": "La barre de menus du Mac et de Windows affiche maintenant les nouveaux menus (elle en refusait plus de dix et gardait les anciens).",
+    "es": "La barra de menús de Mac y Windows ahora muestra los menús nuevos (rechazaba más de diez y mantenía los antiguos).",
+    "pt": "A barra de menus do Mac e do Windows agora mostra os menus novos (recusava mais de dez e mantinha os antigos).",
+    "ja": "Mac と Windows のメニューバーに新しいメニューが表示されるようになりました（10 個を超えると受け付けず、古いメニューのままでした）。"
   },
   "history": [
+    {
+      "date": "2026-12-22T14:44:35Z",
+      "version": "1.3.286",
+      "notes": {
+        "en": "The menu bar of the Mac and Windows now shows the new menus (it refused more than ten and kept the old ones).",
+        "it": "La barra dei menu di Mac e Windows ora mostra i menu nuovi (ne rifiutava più di dieci e teneva quelli vecchi).",
+        "de": "Die Menüleiste von Mac und Windows zeigt jetzt die neuen Menüs (mehr als zehn wurden abgelehnt und die alten blieben).",
+        "fr": "La barre de menus du Mac et de Windows affiche maintenant les nouveaux menus (elle en refusait plus de dix et gardait les anciens).",
+        "es": "La barra de menús de Mac y Windows ahora muestra los menús nuevos (rechazaba más de diez y mantenía los antiguos).",
+        "pt": "A barra de menus do Mac e do Windows agora mostra os menus novos (recusava mais de dez e mantinha os antigos).",
+        "ja": "Mac と Windows のメニューバーに新しいメニューが表示されるようになりました（10 個を超えると受け付けず、古いメニューのままでした）。"
+      }
+    },
     {
       "date": "2026-12-22T13:23:18Z",
       "version": "1.3.285",
@@ -518,38 +531,25 @@
         "pt": "macOS Catalina: o programa agora inicia (vista 3D ativada antes de carregar a página).",
         "ja": "macOS Catalina：プログラムが起動するようになりました（ページの読み込み前に 3D 表示を有効化）。"
       }
-    },
-    {
-      "date": "2026-12-17T14:45:50Z",
-      "version": "1.3.245",
-      "notes": {
-        "en": "macOS Catalina: the 3D view is switched on in the program window.",
-        "it": "macOS Catalina: la vista 3D viene attivata nella finestra del programma.",
-        "de": "macOS Catalina: Die 3D-Ansicht wird im Programmfenster eingeschaltet.",
-        "fr": "macOS Catalina : la vue 3D est activée dans la fenêtre du programme.",
-        "es": "macOS Catalina: la vista 3D se activa en la ventana del programa.",
-        "pt": "macOS Catalina: a vista 3D é ativada na janela do programa.",
-        "ja": "macOS Catalina：プログラムのウィンドウで 3D 表示を有効にします。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.285",
+    "version": "1.3.286",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "e8cbf5c1f10043bcbbee9502d17abe8eff804eda83dfb7060af768afeb12e667"
+        "sha256": "6d9bdb2d6b3ea3459a12095abb55d0a25e65d5d0ec90e57ef39a9a29d8538f13"
       }
     ]
   },
   "app": {
-    "version": "1.3.53",
+    "version": "1.3.54",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "0dff0cadceaef0e1024b14f4a7c75c88bef83bc5169960e11e093a2025ee77d7"
+        "sha256": "b94c29920f4975f32ed299178b9abb882308540209e66c3f66ce6c9eb8b67574"
       }
     ]
   },

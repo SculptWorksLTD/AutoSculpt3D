@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.289",
-  "notes": "New program icon: a hexagon in the style of the FerroAcciaio mark.",
+  "latest": "1.3.290",
+  "notes": "Metalwork: new view tools above the 3D (display by profile colour, see-through or edges; section plane; exploded view; leaves opening; cutting-list numbers on the pieces; no perspective; isolate and hide). The panel now has the same steps and the same Mockup section as the sculptures.",
   "notes_i18n": {
-    "it": "Nuova icona del programma: esagono nello stile del marchio FerroAcciaio.",
-    "en": "New program icon: a hexagon in the style of the FerroAcciaio mark.",
-    "de": "Neues Programmsymbol: ein Sechseck im Stil der Marke FerroAcciaio.",
-    "fr": "Nouvelle icône du programme : un hexagone dans le style de la marque FerroAcciaio.",
-    "es": "Nuevo icono del programa: un hexágono al estilo de la marca FerroAcciaio.",
-    "pt": "Novo ícone do programa: um hexágono no estilo da marca FerroAcciaio.",
-    "ja": "新しいプログラムアイコン：FerroAcciaio のマークと同じスタイルの六角形。"
+    "en": "Metalwork: new view tools above the 3D (display by profile colour, see-through or edges; section plane; exploded view; leaves opening; cutting-list numbers on the pieces; no perspective; isolate and hide). The panel now has the same steps and the same Mockup section as the sculptures.",
+    "it": "Carpenteria: nuovi strumenti di vista sopra il 3D (colori per profilo, trasparente o spigoli; sezione; esploso; apertura delle ante; numeri della distinta sui pezzi; senza prospettiva; isola e nascondi). Il pannello ha ora le stesse tappe e la stessa sezione Mockup delle sculture.",
+    "de": "Metallbau: neue Ansichtswerkzeuge über dem 3D (Farben je Profil, durchsichtig oder Kanten; Schnitt; Explosionsansicht; Öffnen der Flügel; Nummern der Zuschnittliste an den Teilen; ohne Perspektive; isolieren und ausblenden). Das Bedienfeld hat jetzt dieselben Schritte und denselben Mockup-Abschnitt wie die Skulpturen.",
+    "fr": "Serrurerie : nouveaux outils de vue au-dessus de la 3D (couleurs par profil, transparent ou arêtes ; coupe ; vue éclatée ; ouverture des vantaux ; numéros de la liste de débit sur les pièces ; sans perspective ; isoler et masquer). Le panneau a maintenant les mêmes étapes et la même section Rendu que les sculptures.",
+    "es": "Carpintería metálica: nuevas herramientas de vista sobre el 3D (colores por perfil, transparente o aristas; sección; vista explosionada; apertura de las hojas; números de la lista de corte en las piezas; sin perspectiva; aislar y ocultar). El panel tiene ahora las mismas etapas y la misma sección Maqueta que las esculturas.",
+    "pt": "Serralheria: novas ferramentas de vista acima do 3D (cores por perfil, transparente ou arestas; corte; vista explodida; abertura das folhas; números da lista de corte nas peças; sem perspectiva; isolar e ocultar). O painel agora tem as mesmas etapas e a mesma seção Mockup das esculturas.",
+    "ja": "金属加工：3Dの上に新しい表示ツール（プロファイル別の色、透視、エッジ表示、断面、分解図、扉の開閉、部材への切断リスト番号、パースなし、分離表示と非表示）。パネルは彫刻と同じステップとモックアップセクションになりました。"
   },
   "history": [
+    {
+      "date": "2026-12-23T08:20:59Z",
+      "version": "1.3.290",
+      "notes": {
+        "en": "Metalwork: new view tools above the 3D (display by profile colour, see-through or edges; section plane; exploded view; leaves opening; cutting-list numbers on the pieces; no perspective; isolate and hide). The panel now has the same steps and the same Mockup section as the sculptures.",
+        "it": "Carpenteria: nuovi strumenti di vista sopra il 3D (colori per profilo, trasparente o spigoli; sezione; esploso; apertura delle ante; numeri della distinta sui pezzi; senza prospettiva; isola e nascondi). Il pannello ha ora le stesse tappe e la stessa sezione Mockup delle sculture.",
+        "de": "Metallbau: neue Ansichtswerkzeuge über dem 3D (Farben je Profil, durchsichtig oder Kanten; Schnitt; Explosionsansicht; Öffnen der Flügel; Nummern der Zuschnittliste an den Teilen; ohne Perspektive; isolieren und ausblenden). Das Bedienfeld hat jetzt dieselben Schritte und denselben Mockup-Abschnitt wie die Skulpturen.",
+        "fr": "Serrurerie : nouveaux outils de vue au-dessus de la 3D (couleurs par profil, transparent ou arêtes ; coupe ; vue éclatée ; ouverture des vantaux ; numéros de la liste de débit sur les pièces ; sans perspective ; isoler et masquer). Le panneau a maintenant les mêmes étapes et la même section Rendu que les sculptures.",
+        "es": "Carpintería metálica: nuevas herramientas de vista sobre el 3D (colores por perfil, transparente o aristas; sección; vista explosionada; apertura de las hojas; números de la lista de corte en las piezas; sin perspectiva; aislar y ocultar). El panel tiene ahora las mismas etapas y la misma sección Maqueta que las esculturas.",
+        "pt": "Serralheria: novas ferramentas de vista acima do 3D (cores por perfil, transparente ou arestas; corte; vista explodida; abertura das folhas; números da lista de corte nas peças; sem perspectiva; isolar e ocultar). O painel agora tem as mesmas etapas e a mesma seção Mockup das esculturas.",
+        "ja": "金属加工：3Dの上に新しい表示ツール（プロファイル別の色、透視、エッジ表示、断面、分解図、扉の開閉、部材への切断リスト番号、パースなし、分離表示と非表示）。パネルは彫刻と同じステップとモックアップセクションになりました。"
+      }
+    },
     {
       "date": "2026-12-23T07:20:05Z",
       "version": "1.3.289",
@@ -518,28 +531,15 @@
         "pt": "Se a janela não conseguir abrir, o programa agora instala a atualização sozinho e recarrega.",
         "ja": "ウィンドウが起動できない場合、プログラムが自動で更新をインストールして再読み込みします。"
       }
-    },
-    {
-      "date": "2026-12-18T08:03:46Z",
-      "version": "1.3.251",
-      "notes": {
-        "en": "AutoSculpt 3D now starts on older Macs too (macOS Catalina).",
-        "it": "AutoSculpt 3D ora parte anche sui Mac più vecchi (macOS Catalina).",
-        "de": "AutoSculpt 3D startet jetzt auch auf älteren Macs (macOS Catalina).",
-        "fr": "AutoSculpt 3D démarre désormais aussi sur les Mac plus anciens (macOS Catalina).",
-        "es": "AutoSculpt 3D ahora también arranca en Mac más antiguos (macOS Catalina).",
-        "pt": "O AutoSculpt 3D agora também abre em Macs mais antigos (macOS Catalina).",
-        "ja": "AutoSculpt 3D は古い Mac（macOS Catalina）でも起動するようになりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.289",
+    "version": "1.3.290",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "26400d64d2ceba6847e00859eb968161ae73d9377861bd2df58c72cc2007b03e"
+        "sha256": "20e6198d46a29905cbf16755d2bb057aa9c244adb1fc1647e1a565a06641c5f2"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "9649ad94182fce4b43c233a43d14e174fe81124c0fd6284efbe11ae987516185"
+        "sha256": "208005bbeaa4d80ae1ca221667108afe5698b8adfdf60e3d58df569f48686498"
       },
       {
         "path": "icon.png",

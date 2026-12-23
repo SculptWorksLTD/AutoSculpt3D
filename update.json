@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.288",
-  "notes": "Model gallery redone: low poly models keep their flat faces (no more stair-step stripes); 1,100 models.",
+  "latest": "1.3.289",
+  "notes": "New program icon: a hexagon in the style of the FerroAcciaio mark.",
   "notes_i18n": {
-    "en": "Model gallery redone: low poly models keep their flat faces (no more stair-step stripes); 1,100 models.",
-    "it": "Galleria dei modelli rifatta: i modelli low poly tengono le loro facce piatte (niente più striscette a gradini); 1.100 modelli.",
-    "de": "Modellgalerie neu erstellt: Low-Poly-Modelle behalten ihre flachen Flächen (keine Treppenstreifen mehr); 1.100 Modelle.",
-    "fr": "Galerie de modèles refaite : les modèles low poly gardent leurs faces planes (plus de rayures en escalier) ; 1 100 modèles.",
-    "es": "Galería de modelos rehecha: los modelos low poly conservan sus caras planas (sin rayitas escalonadas); 1.100 modelos.",
-    "pt": "Galeria de modelos refeita: os modelos low poly mantêm as faces planas (sem listrinhas em degraus); 1.100 modelos.",
-    "ja": "モデルギャラリーを作り直しました。ローポリモデルは平らな面を保ちます（階段状の縞はなし）。1,100 モデル。"
+    "it": "Nuova icona del programma: esagono nello stile del marchio FerroAcciaio.",
+    "en": "New program icon: a hexagon in the style of the FerroAcciaio mark.",
+    "de": "Neues Programmsymbol: ein Sechseck im Stil der Marke FerroAcciaio.",
+    "fr": "Nouvelle icône du programme : un hexagone dans le style de la marque FerroAcciaio.",
+    "es": "Nuevo icono del programa: un hexágono al estilo de la marca FerroAcciaio.",
+    "pt": "Novo ícone do programa: um hexágono no estilo da marca FerroAcciaio.",
+    "ja": "新しいプログラムアイコン：FerroAcciaio のマークと同じスタイルの六角形。"
   },
   "history": [
+    {
+      "date": "2026-12-23T07:20:05Z",
+      "version": "1.3.289",
+      "notes": {
+        "it": "Nuova icona del programma: esagono nello stile del marchio FerroAcciaio.",
+        "en": "New program icon: a hexagon in the style of the FerroAcciaio mark.",
+        "de": "Neues Programmsymbol: ein Sechseck im Stil der Marke FerroAcciaio.",
+        "fr": "Nouvelle icône du programme : un hexagone dans le style de la marque FerroAcciaio.",
+        "es": "Nuevo icono del programa: un hexágono al estilo de la marca FerroAcciaio.",
+        "pt": "Novo ícone do programa: um hexágono no estilo da marca FerroAcciaio.",
+        "ja": "新しいプログラムアイコン：FerroAcciaio のマークと同じスタイルの六角形。"
+      }
+    },
     {
       "date": "2026-12-22T15:54:03Z",
       "version": "1.3.288",
@@ -518,38 +531,30 @@
         "pt": "O AutoSculpt 3D agora também abre em Macs mais antigos (macOS Catalina).",
         "ja": "AutoSculpt 3D は古い Mac（macOS Catalina）でも起動するようになりました。"
       }
-    },
-    {
-      "date": "2026-12-18T07:53:30Z",
-      "version": "1.3.250",
-      "notes": {
-        "en": "A click outside a window that opens at start-up (news, company details, guided tour) now closes it: the program never seems blocked.",
-        "it": "Un clic fuori da una finestra che si apre all'avvio (novità, dati dell'azienda, giro guidato) ora la chiude: il programma non sembra più bloccato.",
-        "de": "Ein Klick außerhalb eines Fensters, das sich beim Start öffnet (Neuigkeiten, Firmendaten, Rundgang), schließt es jetzt: Das Programm wirkt nie mehr blockiert.",
-        "fr": "Un clic en dehors d'une fenêtre ouverte au démarrage (nouveautés, coordonnées de l'entreprise, visite guidée) la ferme désormais : le programme ne semble plus bloqué.",
-        "es": "Un clic fuera de una ventana que se abre al inicio (novedades, datos de la empresa, recorrido guiado) ahora la cierra: el programa ya no parece bloqueado.",
-        "pt": "Um clique fora de uma janela que abre no início (novidades, dados da empresa, tour guiado) agora a fecha: o programa não parece mais travado.",
-        "ja": "起動時に開くウィンドウ（新機能、会社情報、ガイドツアー）の外をクリックすると閉じるようになりました。プログラムが止まったように見えることはもうありません。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.288",
+    "version": "1.3.289",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "63cb7ee241b5c464529b3275ad60182adf6469ee1864142079d236feb383a5d7"
+        "sha256": "26400d64d2ceba6847e00859eb968161ae73d9377861bd2df58c72cc2007b03e"
       }
     ]
   },
   "app": {
-    "version": "1.3.55",
+    "version": "1.3.56",
     "files": [
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "4cd399a3707e1877f0443abc4d0316e9a23f27efef8dc0f8d171abad6cf029a2"
+        "sha256": "9649ad94182fce4b43c233a43d14e174fe81124c0fd6284efbe11ae987516185"
+      },
+      {
+        "path": "icon.png",
+        "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/icon.png",
+        "sha256": "280c254da2ea6d081f43117c8efc45cd2bc3f2a0a32734fcbff630e311db5088"
       }
     ]
   },

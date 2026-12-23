@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.290",
-  "notes": "Metalwork: new view tools above the 3D (display by profile colour, see-through or edges; section plane; exploded view; leaves opening; cutting-list numbers on the pieces; no perspective; isolate and hide). The panel now has the same steps and the same Mockup section as the sculptures.",
+  "latest": "1.3.291",
+  "notes": "Metalwork: «Free building» — start from an empty space, add profiles, arcs and plates, stretch them by dragging or by numbers; ends snap together and are mitred by themselves. Plus the new view tools of 1.3.290.",
   "notes_i18n": {
-    "en": "Metalwork: new view tools above the 3D (display by profile colour, see-through or edges; section plane; exploded view; leaves opening; cutting-list numbers on the pieces; no perspective; isolate and hide). The panel now has the same steps and the same Mockup section as the sculptures.",
-    "it": "Carpenteria: nuovi strumenti di vista sopra il 3D (colori per profilo, trasparente o spigoli; sezione; esploso; apertura delle ante; numeri della distinta sui pezzi; senza prospettiva; isola e nascondi). Il pannello ha ora le stesse tappe e la stessa sezione Mockup delle sculture.",
-    "de": "Metallbau: neue Ansichtswerkzeuge über dem 3D (Farben je Profil, durchsichtig oder Kanten; Schnitt; Explosionsansicht; Öffnen der Flügel; Nummern der Zuschnittliste an den Teilen; ohne Perspektive; isolieren und ausblenden). Das Bedienfeld hat jetzt dieselben Schritte und denselben Mockup-Abschnitt wie die Skulpturen.",
-    "fr": "Serrurerie : nouveaux outils de vue au-dessus de la 3D (couleurs par profil, transparent ou arêtes ; coupe ; vue éclatée ; ouverture des vantaux ; numéros de la liste de débit sur les pièces ; sans perspective ; isoler et masquer). Le panneau a maintenant les mêmes étapes et la même section Rendu que les sculptures.",
-    "es": "Carpintería metálica: nuevas herramientas de vista sobre el 3D (colores por perfil, transparente o aristas; sección; vista explosionada; apertura de las hojas; números de la lista de corte en las piezas; sin perspectiva; aislar y ocultar). El panel tiene ahora las mismas etapas y la misma sección Maqueta que las esculturas.",
-    "pt": "Serralheria: novas ferramentas de vista acima do 3D (cores por perfil, transparente ou arestas; corte; vista explodida; abertura das folhas; números da lista de corte nas peças; sem perspectiva; isolar e ocultar). O painel agora tem as mesmas etapas e a mesma seção Mockup das esculturas.",
-    "ja": "金属加工：3Dの上に新しい表示ツール（プロファイル別の色、透視、エッジ表示、断面、分解図、扉の開閉、部材への切断リスト番号、パースなし、分離表示と非表示）。パネルは彫刻と同じステップとモックアップセクションになりました。"
+    "en": "Metalwork: «Free building» — start from an empty space, add profiles, arcs and plates, stretch them by dragging or by numbers; ends snap together and are mitred by themselves. Plus the new view tools of 1.3.290.",
+    "it": "Carpenteria: «Creazione libera» — parti da uno spazio vuoto, aggiungi profili, archi e piastre, allungali trascinando o scrivendo le misure; le estremità si agganciano e vanno a quartabuono da sole. In più i nuovi strumenti di vista della 1.3.290.",
+    "de": "Metallbau: «Freies Bauen» — mit einem leeren Raum beginnen, Profile, Bögen und Platten hinzufügen, sie durch Ziehen oder mit Zahlen verlängern; die Enden rasten ein und werden von selbst auf Gehrung geschnitten. Dazu die neuen Ansichtswerkzeuge der 1.3.290.",
+    "fr": "Serrurerie : « Création libre » — partez d'un espace vide, ajoutez profils, arcs et platines, étirez-les en les faisant glisser ou par les cotes ; les extrémités s'accrochent et sont coupées d'onglet d'elles-mêmes. Plus les nouveaux outils de vue de la 1.3.290.",
+    "es": "Carpintería metálica: «Creación libre» — empiece desde un espacio vacío, añada perfiles, arcos y placas, alárguelos arrastrando o con medidas; los extremos se enganchan y se cortan a inglete solos. Además las nuevas herramientas de vista de la 1.3.290.",
+    "pt": "Serralheria: «Criação livre» — comece de um espaço vazio, adicione perfis, arcos e placas, estique-os arrastando ou com medidas; as pontas se encaixam e são cortadas em meia-esquadria sozinhas. Mais as novas ferramentas de vista da 1.3.290.",
+    "ja": "金属加工：「自由作成」— 空の空間から始め、プロファイル・円弧・プレートを追加し、ドラッグや数値で伸ばせます。端は自動でスナップして留め継ぎになります。1.3.290の新しい表示ツールも含みます。"
   },
   "history": [
+    {
+      "date": "2026-12-23T08:35:52Z",
+      "version": "1.3.291",
+      "notes": {
+        "en": "Metalwork: «Free building» — start from an empty space, add profiles, arcs and plates, stretch them by dragging or by numbers; ends snap together and are mitred by themselves. Plus the new view tools of 1.3.290.",
+        "it": "Carpenteria: «Creazione libera» — parti da uno spazio vuoto, aggiungi profili, archi e piastre, allungali trascinando o scrivendo le misure; le estremità si agganciano e vanno a quartabuono da sole. In più i nuovi strumenti di vista della 1.3.290.",
+        "de": "Metallbau: «Freies Bauen» — mit einem leeren Raum beginnen, Profile, Bögen und Platten hinzufügen, sie durch Ziehen oder mit Zahlen verlängern; die Enden rasten ein und werden von selbst auf Gehrung geschnitten. Dazu die neuen Ansichtswerkzeuge der 1.3.290.",
+        "fr": "Serrurerie : « Création libre » — partez d'un espace vide, ajoutez profils, arcs et platines, étirez-les en les faisant glisser ou par les cotes ; les extrémités s'accrochent et sont coupées d'onglet d'elles-mêmes. Plus les nouveaux outils de vue de la 1.3.290.",
+        "es": "Carpintería metálica: «Creación libre» — empiece desde un espacio vacío, añada perfiles, arcos y placas, alárguelos arrastrando o con medidas; los extremos se enganchan y se cortan a inglete solos. Además las nuevas herramientas de vista de la 1.3.290.",
+        "pt": "Serralheria: «Criação livre» — comece de um espaço vazio, adicione perfis, arcos e placas, estique-os arrastando ou com medidas; as pontas se encaixam e são cortadas em meia-esquadria sozinhas. Mais as novas ferramentas de vista da 1.3.290.",
+        "ja": "金属加工：「自由作成」— 空の空間から始め、プロファイル・円弧・プレートを追加し、ドラッグや数値で伸ばせます。端は自動でスナップして留め継ぎになります。1.3.290の新しい表示ツールも含みます。"
+      }
+    },
     {
       "date": "2026-12-23T08:20:59Z",
       "version": "1.3.290",
@@ -518,28 +531,15 @@
         "pt": "Janelas e diálogos agora aparecem corretamente em Macs mais antigos (macOS Catalina).",
         "ja": "古い Mac（macOS Catalina）でもウィンドウとダイアログが正しく表示されるようになりました。"
       }
-    },
-    {
-      "date": "2026-12-18T08:23:43Z",
-      "version": "1.3.251",
-      "notes": {
-        "en": "If the window cannot start, the program now installs the update by itself and reloads.",
-        "it": "Se la finestra non riesce a partire, ora il programma installa da solo l'aggiornamento e ricarica.",
-        "de": "Wenn das Fenster nicht starten kann, installiert das Programm das Update jetzt selbst und lädt neu.",
-        "fr": "Si la fenêtre ne démarre pas, le programme installe désormais la mise à jour tout seul et recharge.",
-        "es": "Si la ventana no arranca, el programa ahora instala la actualización por sí solo y recarga.",
-        "pt": "Se a janela não conseguir abrir, o programa agora instala a atualização sozinho e recarrega.",
-        "ja": "ウィンドウが起動できない場合、プログラムが自動で更新をインストールして再読み込みします。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.290",
+    "version": "1.3.291",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "20e6198d46a29905cbf16755d2bb057aa9c244adb1fc1647e1a565a06641c5f2"
+        "sha256": "a7cfb8a7680d15882453748dcc0747cc04cc9c23fca197c9e83e5e4dcfeb3e29"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "208005bbeaa4d80ae1ca221667108afe5698b8adfdf60e3d58df569f48686498"
+        "sha256": "60360fae16075d2336d6c908a1947da3821c9d896966b9d587beca84736c8fb5"
       },
       {
         "path": "icon.png",

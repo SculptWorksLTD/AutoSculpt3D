@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.291",
-  "notes": "Metalwork: «Free building» — start from an empty space, add profiles, arcs and plates, stretch them by dragging or by numbers; ends snap together and are mitred by themselves. Plus the new view tools of 1.3.290.",
+  "latest": "1.3.292",
+  "notes": "Metalwork: «Stress: does it hold?» colours the pieces from green to red and shows the bent shape; assembly step by step in 3D; the program points out pieces that pass through each other; width, height and depth change by dragging the dots on the 3D. Fixed stairs, mezzanines and bollards where some profiles passed through each other.",
   "notes_i18n": {
-    "en": "Metalwork: «Free building» — start from an empty space, add profiles, arcs and plates, stretch them by dragging or by numbers; ends snap together and are mitred by themselves. Plus the new view tools of 1.3.290.",
-    "it": "Carpenteria: «Creazione libera» — parti da uno spazio vuoto, aggiungi profili, archi e piastre, allungali trascinando o scrivendo le misure; le estremità si agganciano e vanno a quartabuono da sole. In più i nuovi strumenti di vista della 1.3.290.",
-    "de": "Metallbau: «Freies Bauen» — mit einem leeren Raum beginnen, Profile, Bögen und Platten hinzufügen, sie durch Ziehen oder mit Zahlen verlängern; die Enden rasten ein und werden von selbst auf Gehrung geschnitten. Dazu die neuen Ansichtswerkzeuge der 1.3.290.",
-    "fr": "Serrurerie : « Création libre » — partez d'un espace vide, ajoutez profils, arcs et platines, étirez-les en les faisant glisser ou par les cotes ; les extrémités s'accrochent et sont coupées d'onglet d'elles-mêmes. Plus les nouveaux outils de vue de la 1.3.290.",
-    "es": "Carpintería metálica: «Creación libre» — empiece desde un espacio vacío, añada perfiles, arcos y placas, alárguelos arrastrando o con medidas; los extremos se enganchan y se cortan a inglete solos. Además las nuevas herramientas de vista de la 1.3.290.",
-    "pt": "Serralheria: «Criação livre» — comece de um espaço vazio, adicione perfis, arcos e placas, estique-os arrastando ou com medidas; as pontas se encaixam e são cortadas em meia-esquadria sozinhas. Mais as novas ferramentas de vista da 1.3.290.",
-    "ja": "金属加工：「自由作成」— 空の空間から始め、プロファイル・円弧・プレートを追加し、ドラッグや数値で伸ばせます。端は自動でスナップして留め継ぎになります。1.3.290の新しい表示ツールも含みます。"
+    "it": "Carpenteria: «Sollecitazioni: regge?» colora i pezzi dal verde al rosso e mostra la deformata; montaggio passo passo in 3D; il programma segnala i pezzi che si compenetrano; larghezza, altezza e profondità si cambiano trascinando i pallini sul 3D. Corretti scale, soppalchi e dissuasori dove alcuni profili si attraversavano.",
+    "en": "Metalwork: «Stress: does it hold?» colours the pieces from green to red and shows the bent shape; assembly step by step in 3D; the program points out pieces that pass through each other; width, height and depth change by dragging the dots on the 3D. Fixed stairs, mezzanines and bollards where some profiles passed through each other.",
+    "de": "Stahlbau: «Belastung: hält es?» färbt die Teile von Grün bis Rot und zeigt die Biegelinie; Montage Schritt für Schritt in 3D; das Programm meldet Teile, die sich durchdringen; Breite, Höhe und Tiefe ändern sich durch Ziehen der Punkte im 3D. Treppen, Bühnen und Poller korrigiert, bei denen sich Profile durchdrangen.",
+    "fr": "Serrurerie : «Contraintes : ça tient ?» colore les pièces du vert au rouge et montre la déformée ; montage pas à pas en 3D ; le programme signale les pièces qui se traversent ; largeur, hauteur et profondeur se changent en tirant les points sur la 3D. Escaliers, mezzanines et bornes corrigés là où des profilés se traversaient.",
+    "es": "Cerrajería: «Esfuerzos: ¿aguanta?» colorea las piezas del verde al rojo y muestra la deformada; montaje paso a paso en 3D; el programa señala las piezas que se atraviesan; ancho, alto y fondo se cambian arrastrando los puntos en el 3D. Corregidas escaleras, entreplantas y bolardos donde algunos perfiles se atravesaban.",
+    "pt": "Serralharia: «Esforços: aguenta?» pinta as peças do verde ao vermelho e mostra a deformada; montagem passo a passo em 3D; o programa assinala as peças que se atravessam; largura, altura e profundidade mudam-se arrastando os pontos no 3D. Corrigidas escadas, mezaninos e pilaretes onde alguns perfis se atravessavam.",
+    "ja": "金属加工：「応力：持ちこたえるか」で部材を緑から赤に色分けし変形形状を表示、3Dで手順ごとの組立、貫通している部材の指摘、3D上の点をドラッグして幅・高さ・奥行を変更。一部の形材が貫通していた階段・中二階・車止めを修正。"
   },
   "history": [
+    {
+      "date": "2026-12-23T10:09:40Z",
+      "version": "1.3.292",
+      "notes": {
+        "it": "Carpenteria: «Sollecitazioni: regge?» colora i pezzi dal verde al rosso e mostra la deformata; montaggio passo passo in 3D; il programma segnala i pezzi che si compenetrano; larghezza, altezza e profondità si cambiano trascinando i pallini sul 3D. Corretti scale, soppalchi e dissuasori dove alcuni profili si attraversavano.",
+        "en": "Metalwork: «Stress: does it hold?» colours the pieces from green to red and shows the bent shape; assembly step by step in 3D; the program points out pieces that pass through each other; width, height and depth change by dragging the dots on the 3D. Fixed stairs, mezzanines and bollards where some profiles passed through each other.",
+        "de": "Stahlbau: «Belastung: hält es?» färbt die Teile von Grün bis Rot und zeigt die Biegelinie; Montage Schritt für Schritt in 3D; das Programm meldet Teile, die sich durchdringen; Breite, Höhe und Tiefe ändern sich durch Ziehen der Punkte im 3D. Treppen, Bühnen und Poller korrigiert, bei denen sich Profile durchdrangen.",
+        "fr": "Serrurerie : «Contraintes : ça tient ?» colore les pièces du vert au rouge et montre la déformée ; montage pas à pas en 3D ; le programme signale les pièces qui se traversent ; largeur, hauteur et profondeur se changent en tirant les points sur la 3D. Escaliers, mezzanines et bornes corrigés là où des profilés se traversaient.",
+        "es": "Cerrajería: «Esfuerzos: ¿aguanta?» colorea las piezas del verde al rojo y muestra la deformada; montaje paso a paso en 3D; el programa señala las piezas que se atraviesan; ancho, alto y fondo se cambian arrastrando los puntos en el 3D. Corregidas escaleras, entreplantas y bolardos donde algunos perfiles se atravesaban.",
+        "pt": "Serralharia: «Esforços: aguenta?» pinta as peças do verde ao vermelho e mostra a deformada; montagem passo a passo em 3D; o programa assinala as peças que se atravessam; largura, altura e profundidade mudam-se arrastando os pontos no 3D. Corrigidas escadas, mezaninos e pilaretes onde alguns perfis se atravessavam.",
+        "ja": "金属加工：「応力：持ちこたえるか」で部材を緑から赤に色分けし変形形状を表示、3Dで手順ごとの組立、貫通している部材の指摘、3D上の点をドラッグして幅・高さ・奥行を変更。一部の形材が貫通していた階段・中二階・車止めを修正。"
+      }
+    },
     {
       "date": "2026-12-23T08:35:52Z",
       "version": "1.3.291",
@@ -518,28 +531,15 @@
         "pt": "Portões: novo topo «Arco duplo», um arco em cada folha.",
         "ja": "門扉：上部に「ダブルアーチ」（扉ごとに1つのアーチ）を追加しました。"
       }
-    },
-    {
-      "date": "2026-12-18T09:17:24Z",
-      "version": "1.3.252",
-      "notes": {
-        "en": "Windows and dialogs now show correctly on older Macs (macOS Catalina).",
-        "it": "Finestre e richieste ora si vedono correttamente anche sui Mac più vecchi (macOS Catalina).",
-        "de": "Fenster und Dialoge werden jetzt auch auf älteren Macs (macOS Catalina) richtig angezeigt.",
-        "fr": "Les fenêtres et boîtes de dialogue s'affichent désormais correctement sur les Mac plus anciens (macOS Catalina).",
-        "es": "Las ventanas y diálogos ahora se ven correctamente en Mac más antiguos (macOS Catalina).",
-        "pt": "Janelas e diálogos agora aparecem corretamente em Macs mais antigos (macOS Catalina).",
-        "ja": "古い Mac（macOS Catalina）でもウィンドウとダイアログが正しく表示されるようになりました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.291",
+    "version": "1.3.292",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "a7cfb8a7680d15882453748dcc0747cc04cc9c23fca197c9e83e5e4dcfeb3e29"
+        "sha256": "7229fb479dc57f596f0ecf591fdffb61146955f7478c30d90db4d17b0e73cd34"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "60360fae16075d2336d6c908a1947da3821c9d896966b9d587beca84736c8fb5"
+        "sha256": "5efbb43275bfde7698bb5291635a82b6ce643e20df9522f280d0b064467b198a"
       },
       {
         "path": "icon.png",

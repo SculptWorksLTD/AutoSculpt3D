@@ -1,17 +1,30 @@
 {
   "product": "AutoSculpt 3D",
-  "latest": "1.3.292",
-  "notes": "Metalwork: «Stress: does it hold?» colours the pieces from green to red and shows the bent shape; assembly step by step in 3D; the program points out pieces that pass through each other; width, height and depth change by dragging the dots on the 3D. Fixed stairs, mezzanines and bollards where some profiles passed through each other.",
+  "latest": "1.3.293",
+  "notes": "Interactive assembly in 3D: one web page that works without internet, for the workshop tablet, the phone or the client. Step by step the new pieces fly into place, you turn and zoom, tap a piece to see its number and flat shape, and tick what is done. Also for metalwork (Summary) and in the package for sale. New: the paper model as a DXF to cut cardboard or MDF with the laser.",
   "notes_i18n": {
-    "it": "Carpenteria: «Sollecitazioni: regge?» colora i pezzi dal verde al rosso e mostra la deformata; montaggio passo passo in 3D; il programma segnala i pezzi che si compenetrano; larghezza, altezza e profondità si cambiano trascinando i pallini sul 3D. Corretti scale, soppalchi e dissuasori dove alcuni profili si attraversavano.",
-    "en": "Metalwork: «Stress: does it hold?» colours the pieces from green to red and shows the bent shape; assembly step by step in 3D; the program points out pieces that pass through each other; width, height and depth change by dragging the dots on the 3D. Fixed stairs, mezzanines and bollards where some profiles passed through each other.",
-    "de": "Stahlbau: «Belastung: hält es?» färbt die Teile von Grün bis Rot und zeigt die Biegelinie; Montage Schritt für Schritt in 3D; das Programm meldet Teile, die sich durchdringen; Breite, Höhe und Tiefe ändern sich durch Ziehen der Punkte im 3D. Treppen, Bühnen und Poller korrigiert, bei denen sich Profile durchdrangen.",
-    "fr": "Serrurerie : «Contraintes : ça tient ?» colore les pièces du vert au rouge et montre la déformée ; montage pas à pas en 3D ; le programme signale les pièces qui se traversent ; largeur, hauteur et profondeur se changent en tirant les points sur la 3D. Escaliers, mezzanines et bornes corrigés là où des profilés se traversaient.",
-    "es": "Cerrajería: «Esfuerzos: ¿aguanta?» colorea las piezas del verde al rojo y muestra la deformada; montaje paso a paso en 3D; el programa señala las piezas que se atraviesan; ancho, alto y fondo se cambian arrastrando los puntos en el 3D. Corregidas escaleras, entreplantas y bolardos donde algunos perfiles se atravesaban.",
-    "pt": "Serralharia: «Esforços: aguenta?» pinta as peças do verde ao vermelho e mostra a deformada; montagem passo a passo em 3D; o programa assinala as peças que se atravessam; largura, altura e profundidade mudam-se arrastando os pontos no 3D. Corrigidas escadas, mezaninos e pilaretes onde alguns perfis se atravessavam.",
-    "ja": "金属加工：「応力：持ちこたえるか」で部材を緑から赤に色分けし変形形状を表示、3Dで手順ごとの組立、貫通している部材の指摘、3D上の点をドラッグして幅・高さ・奥行を変更。一部の形材が貫通していた階段・中二階・車止めを修正。"
+    "en": "Interactive assembly in 3D: one web page that works without internet, for the workshop tablet, the phone or the client. Step by step the new pieces fly into place, you turn and zoom, tap a piece to see its number and flat shape, and tick what is done. Also for metalwork (Summary) and in the package for sale. New: the paper model as a DXF to cut cardboard or MDF with the laser.",
+    "it": "Montaggio interattivo in 3D: una pagina web che funziona anche senza internet, per il tablet dell'officina, il telefono o il cliente. Passo per passo i pezzi nuovi arrivano al loro posto, giri e ingrandisci, tocchi un pezzo per vedere numero e forma in piano, spunti quello che è fatto. Anche per la carpenteria (Riepilogo) e nel pacchetto da vendere. Nuovo: il modellino di carta come DXF per tagliare cartone o MDF al laser.",
+    "de": "Interaktive Montage in 3D: eine Webseite, die auch ohne Internet funktioniert, für das Werkstatt-Tablet, das Handy oder den Kunden. Schritt für Schritt fliegen die neuen Teile an ihren Platz, drehen und zoomen, Teil antippen für Nummer und flache Form, Erledigtes abhaken. Auch für Metallbau (Übersicht) und im Verkaufspaket. Neu: das Papiermodell als DXF, um Karton oder MDF mit dem Laser zu schneiden.",
+    "fr": "Montage interactif en 3D : une page web qui marche même sans internet, pour la tablette de l'atelier, le téléphone ou le client. Étape par étape les nouvelles pièces arrivent à leur place, on tourne et on zoome, on touche une pièce pour voir son numéro et sa forme à plat, on coche ce qui est fait. Aussi pour la métallerie (Résumé) et dans le paquet à vendre. Nouveau : la maquette en papier en DXF pour couper du carton ou du MDF au laser.",
+    "es": "Montaje interactivo en 3D: una página web que funciona también sin internet, para la tableta del taller, el teléfono o el cliente. Paso a paso las piezas nuevas llegan a su sitio, giras y amplías, tocas una pieza para ver su número y su forma plana, y marcas lo hecho. También para cerrajería (Resumen) y en el paquete para vender. Nuevo: la maqueta de papel como DXF para cortar cartón o MDF con láser.",
+    "pt": "Montagem interativa em 3D: uma página web que funciona também sem internet, para o tablet da oficina, o celular ou o cliente. Passo a passo as peças novas chegam ao lugar, você gira e amplia, toca uma peça para ver o número e a forma plana, e marca o que está feito. Também para serralheria (Resumo) e no pacote para vender. Novo: a maquete de papel em DXF para cortar papelão ou MDF a laser.",
+    "ja": "インタラクティブ3D組立：インターネットなしでも動くWebページ。工場のタブレット、スマートフォン、お客様向け。1ステップずつ新しい部品が所定の位置に入り、回転・拡大、部品をタップすると番号と展開形状、終わった作業にチェック。金属加工（概要）と販売用パッケージにも。新機能：紙模型をDXFで出力し、段ボールやMDFをレーザーで切断できます。"
   },
   "history": [
+    {
+      "date": "2026-12-25T13:37:58Z",
+      "version": "1.3.293",
+      "notes": {
+        "en": "Interactive assembly in 3D: one web page that works without internet, for the workshop tablet, the phone or the client. Step by step the new pieces fly into place, you turn and zoom, tap a piece to see its number and flat shape, and tick what is done. Also for metalwork (Summary) and in the package for sale. New: the paper model as a DXF to cut cardboard or MDF with the laser.",
+        "it": "Montaggio interattivo in 3D: una pagina web che funziona anche senza internet, per il tablet dell'officina, il telefono o il cliente. Passo per passo i pezzi nuovi arrivano al loro posto, giri e ingrandisci, tocchi un pezzo per vedere numero e forma in piano, spunti quello che è fatto. Anche per la carpenteria (Riepilogo) e nel pacchetto da vendere. Nuovo: il modellino di carta come DXF per tagliare cartone o MDF al laser.",
+        "de": "Interaktive Montage in 3D: eine Webseite, die auch ohne Internet funktioniert, für das Werkstatt-Tablet, das Handy oder den Kunden. Schritt für Schritt fliegen die neuen Teile an ihren Platz, drehen und zoomen, Teil antippen für Nummer und flache Form, Erledigtes abhaken. Auch für Metallbau (Übersicht) und im Verkaufspaket. Neu: das Papiermodell als DXF, um Karton oder MDF mit dem Laser zu schneiden.",
+        "fr": "Montage interactif en 3D : une page web qui marche même sans internet, pour la tablette de l'atelier, le téléphone ou le client. Étape par étape les nouvelles pièces arrivent à leur place, on tourne et on zoome, on touche une pièce pour voir son numéro et sa forme à plat, on coche ce qui est fait. Aussi pour la métallerie (Résumé) et dans le paquet à vendre. Nouveau : la maquette en papier en DXF pour couper du carton ou du MDF au laser.",
+        "es": "Montaje interactivo en 3D: una página web que funciona también sin internet, para la tableta del taller, el teléfono o el cliente. Paso a paso las piezas nuevas llegan a su sitio, giras y amplías, tocas una pieza para ver su número y su forma plana, y marcas lo hecho. También para cerrajería (Resumen) y en el paquete para vender. Nuevo: la maqueta de papel como DXF para cortar cartón o MDF con láser.",
+        "pt": "Montagem interativa em 3D: uma página web que funciona também sem internet, para o tablet da oficina, o celular ou o cliente. Passo a passo as peças novas chegam ao lugar, você gira e amplia, toca uma peça para ver o número e a forma plana, e marca o que está feito. Também para serralheria (Resumo) e no pacote para vender. Novo: a maquete de papel em DXF para cortar papelão ou MDF a laser.",
+        "ja": "インタラクティブ3D組立：インターネットなしでも動くWebページ。工場のタブレット、スマートフォン、お客様向け。1ステップずつ新しい部品が所定の位置に入り、回転・拡大、部品をタップすると番号と展開形状、終わった作業にチェック。金属加工（概要）と販売用パッケージにも。新機能：紙模型をDXFで出力し、段ボールやMDFをレーザーで切断できます。"
+      }
+    },
     {
       "date": "2026-12-23T10:09:40Z",
       "version": "1.3.292",
@@ -518,28 +531,15 @@
         "pt": "Chapas: nova «Prova em papel» — as chapas escolhidas em tamanho real (folhas A4 ou A3 para unir) ou reduzidas, para conferir antes do corte.",
         "ja": "板：新しい「紙に試し印刷」— 選んだ板を実寸（つなぎ合わせるA4/A3）または縮小で印刷し、切断前に確認できます。"
       }
-    },
-    {
-      "date": "2026-12-18T09:31:35Z",
-      "version": "1.3.253",
-      "notes": {
-        "en": "Gates: new «Double arch» top, one arch on each leaf.",
-        "it": "Cancelli: nuova parte alta «Doppio arco», un arco per ogni anta.",
-        "de": "Tore: neue Oberkante «Doppelbogen», ein Bogen pro Flügel.",
-        "fr": "Portails : nouveau haut «Double arc», un arc par vantail.",
-        "es": "Cancelas: nueva parte superior «Doble arco», un arco en cada hoja.",
-        "pt": "Portões: novo topo «Arco duplo», um arco em cada folha.",
-        "ja": "門扉：上部に「ダブルアーチ」（扉ごとに1つのアーチ）を追加しました。"
-      }
     }
   ],
   "ui": {
-    "version": "1.3.292",
+    "version": "1.3.293",
     "files": [
       {
         "path": "AutoSculpt3D.html",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/ui/AutoSculpt3D.html",
-        "sha256": "7229fb479dc57f596f0ecf591fdffb61146955f7478c30d90db4d17b0e73cd34"
+        "sha256": "dff4ce1ebefdbe4f208106f9e1389a2e546111e047686bb1be16b50208d1ee26"
       }
     ]
   },
@@ -549,7 +549,7 @@
       {
         "path": "main.py",
         "url": "https://raw.githubusercontent.com/SculptWorksLTD/AutoSculpt3D/main/app/main.py",
-        "sha256": "5efbb43275bfde7698bb5291635a82b6ce643e20df9522f280d0b064467b198a"
+        "sha256": "eb73ca813d08f59f942e13213718bd060c762ccbbe4f467fe24865310a2e3669"
       },
       {
         "path": "icon.png",
